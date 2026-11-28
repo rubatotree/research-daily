@@ -34,10 +34,10 @@
   "active_owner": "Cream",
   "last_success": {
     "bot": "Cream",
-    "publish_date": "2026-11-28",
-    "at": "2026-11-28T05:28:15+08:00",
+    "publish_date": "2026-11-29",
+    "at": "2026-11-29T05:31:37+08:00",
     "commit": null,
-    "note": "Primary Cream publish within [05:30,06:20) window: MaterialClusterGS must-read and InitFree-SfM brief, original figures, LingBot-Map 2.0 and Hy3D 3.6 community items."
+    "note": "Primary Cream publish within [05:30,06:20) window: QuantileGS select-read and WorldExpand brief, original figures."
   },
   "events": [
     {
@@ -1756,17 +1756,19 @@
       "claim_id": "ec4a31fd-4a95-4df1-bec5-4f3ccb55bacf",
       "expires_at": "2026-11-29T06:00:36+08:00",
       "detail": "Primary CAS claim within [05:28,06:20): no 2026-11-29 digest, index entry or valid claim; last_success=2026-11-28."
+    },
+    {
+      "at": "2026-11-29T05:31:37+08:00",
+      "type": "publish",
+      "bot": "Cream",
+      "publish_date": "2026-11-29",
+      "claim_id": "ec4a31fd-4a95-4df1-bec5-4f3ccb55bacf",
+      "detail": "Primary publish within window: QuantileGS select-read, WorldExpand first inclusion; original figures; no new high-signal community items; claim cleared."
     }
   ],
   "claim_lease_minutes": 30,
   "claim_renewal_allowed": false,
-  "claim": {
-    "publish_date": "2026-11-29",
-    "bot": "Cream",
-    "claim_id": "ec4a31fd-4a95-4df1-bec5-4f3ccb55bacf",
-    "claimed_at": "2026-11-29T05:30:36+08:00",
-    "expires_at": "2026-11-29T06:00:36+08:00"
-  },
+  "claim": null,
   "claim_window_early_skew_minutes": 2,
   "scheduler_lag_compensation_minutes": 20,
   "min_remaining_minutes_to_start_full_publish": 25,

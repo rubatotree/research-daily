@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-11-29",
+      "content_day": "2026-11-28 (no independent arXiv announcement; QuantileGS and WorldExpand backfill)",
+      "path": "digests/2026-11-29.md",
+      "title": "冻住三维高斯，用校准后的误差上界标出还信不过的新视角",
+      "figs": "digests/2026-11-29/figs/",
+      "subtitle": "回扫新视角误差上界"
+    },
+    {
       "date": "2026-11-28",
       "content_day": "2026-11-27 (no independent arXiv announcement; MaterialClusterGS and InitFree-SfM backfill)",
       "path": "digests/2026-11-28.md",

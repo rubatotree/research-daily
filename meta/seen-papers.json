@@ -3754,9 +3754,27 @@
       "content_day": "2026-11-27",
       "reappearances": [],
       "note": "Brief first inclusion of 2026-11-24 announcement miss: University of Oxford, TUM, Hanyang University, and Lund University; initialization-free BA with learned correspondences, metric depth, and depth-augmented OSE; abstract and reported ETH3D comparisons."
+    },
+    "2611.21253": {
+      "title": "QuantileGS: Quantile-Based Conformal Bounds on RGB Rendering Errors for Novel View Synthesis with 3D Gaussian Splatting",
+      "short": "QuantileGS",
+      "first_seen": "2026-11-29",
+      "digest": "2026-11-29",
+      "content_day": "2026-11-28",
+      "reappearances": [],
+      "note": "Select-read backfill (no Saturday announcement): Nankai University, Tiangong University, and Beihang University; post-hoc ordered Gaussian error-quantile fields plus scale-normalized conformal calibration of RGB-MAE upper bounds on a frozen 3DGS renderer; full HTML methods, coverage table and limitations read; original Figures 2 and 1 reproduced."
+    },
+    "2611.34810": {
+      "title": "WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion",
+      "short": "WorldExpand",
+      "first_seen": "2026-11-29",
+      "digest": "2026-11-29",
+      "content_day": "2026-11-28",
+      "reappearances": [],
+      "note": "Brief first inclusion of 2026-11-26 announcement miss: Beijing Jiaotong University and Tencent Hunyuan; coverage-guided sparse joint panoramic expansion with Gaussian-splatting warps; abstract and method outline."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "version": 1
 }
