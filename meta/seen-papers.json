@@ -3772,9 +3772,63 @@
       "content_day": "2026-11-28",
       "reappearances": [],
       "note": "Brief first inclusion of 2026-11-26 announcement miss: Beijing Jiaotong University and Tencent Hunyuan; coverage-guided sparse joint panoramic expansion with Gaussian-splatting warps; abstract and method outline."
+    },
+    "2603.01491": {
+      "title": "Radiometrically Consistent Gaussian Surfels for Inverse Rendering",
+      "short": "RadioGS",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Must-read backfill (no Sunday arXiv announcement): KAIST; ICLR 2026 Oral; radiometric consistency between learned surfel radiance and PBR radiance with 2D Gaussian ray tracing; finetune-based relighting."
+    },
+    "2606.28635": {
+      "title": "AEGIR: Modeling Area Emitters for Indoor Inverse Rendering using Gaussian Splatting",
+      "short": "AEGIR",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Must-read backfill (no Sunday arXiv announcement): University of Tübingen; explicit anisotropic area emitters with Super-Gaussian falloff for indoor Gaussian inverse rendering."
+    },
+    "2603.27516": {
+      "title": "SGS-Intrinsic: Semantic-Invariant Gaussian Splatting for Sparse-View Indoor Inverse Rendering",
+      "short": "SGS-Intrinsic",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Select-read backfill: Sun Yat-sen University and Amazon; sparse-view indoor inverse rendering with semantic/normal priors and hybrid point+envmap lighting. arXiv comment says CVPR2026 without stating acceptance."
+    },
+    "2607.02301": {
+      "title": "InvSplat: Inverse Feed-Forward Scene Splatting",
+      "short": "InvSplat",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Brief backfill: University of Tübingen / Tübingen AI Center and ETH Zurich; feed-forward inverse rendering to Gaussians with albedo, metallic and roughness."
+    },
+    "2606.11314": {
+      "title": "TRON: Tracing Rays to Orchestrate a Neural Renderer for 3D Gaussian Reconstructions",
+      "short": "TRON",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Brief backfill: NVIDIA, University of Toronto, Vector Institute; Gaussian ray tracing as radiometric guidance plus a neural renderer for editable relighting."
+    },
+    "2611.32998": {
+      "title": "First-Hit Photoconsistency for Neural Surface Reconstruction",
+      "short": "First-Hit Photoconsistency",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Brief backfill of 2026-11-24 listing: Inria / ENS / NYU; first-hit patch photoconsistency without volumetric rendering or appearance models."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "version": 1
 }

@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-11-30",
+      "content_day": "2026-11-29 (no independent arXiv announcement; RadioGS and AEGIR backfill)",
+      "path": "digests/2026-11-30.md",
+      "title": "用辐射度自洽约束看不见的间接光；室内逆渲染把灯做成有面积的发射体",
+      "figs": "digests/2026-11-30/figs/",
+      "subtitle": "回扫辐射度一致与面积光源"
+    },
+    {
       "date": "2026-11-29",
       "content_day": "2026-11-28 (no independent arXiv announcement; QuantileGS and WorldExpand backfill)",
       "path": "digests/2026-11-29.md",
