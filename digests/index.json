@@ -4,11 +4,11 @@
   "digests": [
     {
       "date": "2026-11-30",
-      "content_day": "2026-11-29 (no independent arXiv announcement; RadioGS and AEGIR backfill)",
+      "content_day": "2026-11-29 (Grove, PRIO, Lab2Sim, Any2Act)",
       "path": "digests/2026-11-30.md",
-      "title": "用辐射度自洽约束看不见的间接光；室内逆渲染把灯做成有面积的发射体",
+      "title": "用并行调度图统一优化光追与 WoS 求解器；单次前向给 3DGS 与点云装上零推理物理基底",
       "figs": "digests/2026-11-30/figs/",
-      "subtitle": "回扫辐射度一致与面积光源"
+      "subtitle": "发散并行编译与 4D 物理基底"
     },
     {
       "date": "2026-11-29",

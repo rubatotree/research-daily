@@ -3780,7 +3780,7 @@
       "digest": "2026-11-30",
       "content_day": "2026-11-29",
       "reappearances": [],
-      "note": "Must-read backfill (no Sunday arXiv announcement): KAIST; ICLR 2026 Oral; radiometric consistency between learned surfel radiance and PBR radiance with 2D Gaussian ray tracing; finetune-based relighting."
+      "note": "Must-read backfill (no Sunday arXiv announcement): KAIST; ICLR 2026 Oral; radiometric consistency between learned surfel radiance and PBR radiance with 2D Gaussian ray tracing; finetune-based relighting. [Initial 2026-11-30 draft; replaced in 2026-11-30 rewrite at maintainer request, keep seen to avoid re-backfill.]"
     },
     "2606.28635": {
       "title": "AEGIR: Modeling Area Emitters for Indoor Inverse Rendering using Gaussian Splatting",
@@ -3789,7 +3789,7 @@
       "digest": "2026-11-30",
       "content_day": "2026-11-29",
       "reappearances": [],
-      "note": "Must-read backfill (no Sunday arXiv announcement): University of Tübingen; explicit anisotropic area emitters with Super-Gaussian falloff for indoor Gaussian inverse rendering."
+      "note": "Must-read backfill (no Sunday arXiv announcement): University of Tübingen; explicit anisotropic area emitters with Super-Gaussian falloff for indoor Gaussian inverse rendering. [Initial 2026-11-30 draft; replaced in 2026-11-30 rewrite at maintainer request, keep seen to avoid re-backfill.]"
     },
     "2603.27516": {
       "title": "SGS-Intrinsic: Semantic-Invariant Gaussian Splatting for Sparse-View Indoor Inverse Rendering",
@@ -3798,7 +3798,7 @@
       "digest": "2026-11-30",
       "content_day": "2026-11-29",
       "reappearances": [],
-      "note": "Select-read backfill: Sun Yat-sen University and Amazon; sparse-view indoor inverse rendering with semantic/normal priors and hybrid point+envmap lighting. arXiv comment says CVPR2026 without stating acceptance."
+      "note": "Select-read backfill: Sun Yat-sen University and Amazon; sparse-view indoor inverse rendering with semantic/normal priors and hybrid point+envmap lighting. arXiv comment says CVPR2026 without stating acceptance. [Initial 2026-11-30 draft; replaced in 2026-11-30 rewrite at maintainer request, keep seen to avoid re-backfill.]"
     },
     "2607.02301": {
       "title": "InvSplat: Inverse Feed-Forward Scene Splatting",
@@ -3807,7 +3807,7 @@
       "digest": "2026-11-30",
       "content_day": "2026-11-29",
       "reappearances": [],
-      "note": "Brief backfill: University of Tübingen / Tübingen AI Center and ETH Zurich; feed-forward inverse rendering to Gaussians with albedo, metallic and roughness."
+      "note": "Brief backfill: University of Tübingen / Tübingen AI Center and ETH Zurich; feed-forward inverse rendering to Gaussians with albedo, metallic and roughness. [Initial 2026-11-30 draft; replaced in 2026-11-30 rewrite at maintainer request, keep seen to avoid re-backfill.]"
     },
     "2606.11314": {
       "title": "TRON: Tracing Rays to Orchestrate a Neural Renderer for 3D Gaussian Reconstructions",
@@ -3816,7 +3816,7 @@
       "digest": "2026-11-30",
       "content_day": "2026-11-29",
       "reappearances": [],
-      "note": "Brief backfill: NVIDIA, University of Toronto, Vector Institute; Gaussian ray tracing as radiometric guidance plus a neural renderer for editable relighting."
+      "note": "Brief backfill: NVIDIA, University of Toronto, Vector Institute; Gaussian ray tracing as radiometric guidance plus a neural renderer for editable relighting. [Initial 2026-11-30 draft; replaced in 2026-11-30 rewrite at maintainer request, keep seen to avoid re-backfill.]"
     },
     "2611.32998": {
       "title": "First-Hit Photoconsistency for Neural Surface Reconstruction",
@@ -3825,7 +3825,70 @@
       "digest": "2026-11-30",
       "content_day": "2026-11-29",
       "reappearances": [],
-      "note": "Brief backfill of 2026-11-24 listing: Inria / ENS / NYU; first-hit patch photoconsistency without volumetric rendering or appearance models."
+      "note": "Brief backfill of 2026-11-24 listing: Inria / ENS / NYU; first-hit patch photoconsistency without volumetric rendering or appearance models. [Initial 2026-11-30 draft; replaced in 2026-11-30 rewrite at maintainer request, keep seen to avoid re-backfill.]"
+    },
+    "2611.22183": {
+      "title": "A Compilation Model for Divergent Parallel Workloads",
+      "short": "Grove",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Must-read (2026-11-30 rewrite): Stanford, NVIDIA, MIT, Adobe; Parallel Dispatch Graphs (PDGs) and push-based scheduling language unifying ray tracing (Embree/PBRT-v4) and Monte Carlo PDEs (FCPW/WoSX); full HTML/PDF read, Fig. 4 and Fig. 11 reproduced."
+    },
+    "2611.25500": {
+      "title": "PRIO: Pre-trained Representation for Interactive Objects in 4D Worlds",
+      "short": "PRIO",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Must-read (2026-11-30 rewrite): UBC, University of Toronto, Stanford, Yonsei, NVIDIA; single-pass continuous linear deformation basis field for meshes, point clouds, and 3DGS with encoder-free pseudo-inverse pretraining and zero-inference implicit Euler simulation; full HTML & Tables 1-4 read, Fig. 2 and Fig. 5 reproduced."
+    },
+    "2611.33705": {
+      "title": "Lab2Sim: Agentic Generation of Interactive Laboratory Equipment from Operation Videos",
+      "short": "Lab2Sim",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Select-read (2026-11-30 rewrite): Beihang University and Beijing Humanoid Robot Innovation Center; 4-agent Real2Sim pipeline driving Blender 5.2 MCP with geometric/render verification loop and SAPIEN physics integration; full HTML & Tables 1-3 read, Fig. 2 reproduced."
+    },
+    "2611.32353": {
+      "title": "Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations",
+      "short": "Any2Act",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Select-read (2026-11-30 rewrite): HKU, Tsinghua, PKU, Shanghai Qi Zhi Institute, Galbot; Cosmos-Predict2 world action model pretrained on 10K h robot pairs with source-routed low-rank adapters (200 pairs/source) and DINOv3 rollback tracker; full HTML & Tables 1-6 read, Fig. 2 and Fig. 3 reproduced."
+    },
+    "2611.34849": {
+      "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
+      "short": "Real2SimLab",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Brief (2026-11-30 rewrite): PKU, HKU, Ngoro Robotics; unified Real2Sim evaluation and contamination-filtered training platform across 47 coding agents, 5 non-agent methods, and 6 benchmarks."
+    },
+    "2611.05163": {
+      "title": "RoboTryOn: Virtual Try-On for Human-to-Robot Video Translation",
+      "short": "RoboTryOn",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Brief (2026-11-30 rewrite): KAIST, RLWRLD, Korea University; hand-skeleton conditioned video virtual try-on and depth-aware IDM for human-to-robot bimanual transfer."
+    },
+    "2601.15431": {
+      "title": "SplatBus: A Rendering Server Architecture for 3D Gaussian Splatting",
+      "short": "SplatBus",
+      "first_seen": "2026-11-30",
+      "digest": "2026-11-30",
+      "content_day": "2026-11-29",
+      "reappearances": [],
+      "note": "Brief (2026-11-30 rewrite): Trinity College Dublin; SIGGRAPH Asia 2026 Technical Communications accepted; implementation-agnostic 3DGS rendering server over NVIDIA GPU IPC bridging Unity, Blender, and OpenGL."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
