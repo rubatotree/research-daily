@@ -1,15 +1,15 @@
 # 如何复现 / 接管「科研日报」Bot
 
-本页是操作清单；**完整可粘贴 Prompt** 见 [`bot-handoff-prompt.md`](./bot-handoff-prompt.md)。  
+本页是操作清单；**完整可粘贴 Prompt** 见 [`bot-handoff-prompt.md`](./bot-handoff-prompt.md)，**可读性与文风心法**见 [`writing-style-guide.md`](./writing-style-guide.md)。  
 **不含任何密钥。** 公开安全见 [`privacy.md`](./privacy.md)。
 
 ## 角色与调度
 - 名称：科研日报；时区：Asia/Hong_Kong
-- 当前名册由 `meta/failover.json` 权威定义（2026-11-17 起）：Cream = order 1 active primary，平台 05:10 触发、名义 05:30、认领窗口 [05:30, 06:20)；Cocoa = order 2 active standby，平台 06:00 触发、名义 06:20 检查、窗口至 06:50，不得在 06:20 前发布（Cream 另 04:45 兴趣笔记同步）。
-- 不要为同一 Bot 默认同时安装主任务和 standby 任务。角色变更时先更新仓库名册，再同步该 Bot 的私有调度器。
+- 当前名册以 `meta/failover.json` 为权威（2026-12-01 起）：**Mint 单 bot 模式**——每日 **05:30 HKT** 发布完整科研日报，**04:45 HKT** 执行每日兴趣笔记同步，不再保留其他备用 standby bot。
+- 若后续恢复多 bot 故障转移，则恢复按 `meta/failover.md` 的 v4 有限租约、CAS claim 与 `claim_window_early_skew_minutes` 执行；角色变更时先更新仓库名册，再同步私有调度器。
 
 ## 必备连接
-- **GitHub**：写入本仓；只读 `rubatotree/notes`、`rubatotree/blog`、`rubatotree/academic`，检查近期 commits 并阅读相关正文
+- **GitHub**：写入本仓；只读 `rubatotree/notes`、`rubatotree/blog`、`rubatotree/academic`，检查近期 commits 并阅读相关正文（不公开搬运工作笔记）
   - 需要：对本仓 `main` 的写权限；Pages 已从 `main` 根目录发布
 - **可选：X**：圈内关键词检索；注意额度；**永不把额度写进仓**
 
@@ -17,12 +17,15 @@
 
 | 路径 | 用途 |
 |------|------|
+| `meta/writing-style-guide.md` | **可读性与写作指南（去翻译腔、白板讲解、范例库）** |
+| `meta/digest-spec.md` | 字段、标题栏、锚点与版式规范 |
 | `meta/LONG_TERM_MEMORY.md` | 产品与策展长期记忆 |
-| `meta/bot-handoff-prompt.md` | 完整接管 Prompt |
-| `meta/digest-spec.md` | 字段、标题栏、版式 |
-| `meta/research-interests.md` | 兴趣加权 |
+| `meta/bot-handoff-prompt.md` | 完整接管 Prompt（可复制给任意模型） |
+| `meta/research-interests.md` | 兴趣加权与校准规则 |
+| `meta/interest-notes.md` | 随手兴趣笔记与可公开讨论摘要 |
 | `meta/privacy.md` | 公开安全红线 |
 | `meta/seen-papers.json` | 已收录论文（去重） |
+| `meta/failover.json` / `meta/failover.md` | 发布名册、事件与故障转移协议 |
 | `meta/bot-repro.md` | 本说明 |
 | `digests/YYYY-MM-DD.md` | 每日正文 |
 | `digests/YYYY-MM-DD/figs/` | 当日配图 |
@@ -30,30 +33,25 @@
 
 ## 生成流水线（意图级）
 0. **轻量守卫（所有任务先做）**：读最新 `failover.json`、`digests/index.json`、当日 digest；综合核验今日是否成功。成功则立即结束。
-1. primary 确认当前名册资格、窗口且今日缺稿，并按 v4 协议成功 CAS claim 后，读完整长期记忆、blog/academic commits 与 `seen-papers.json`。
-2. 扫 arXiv / Ke-Sen / 媒体 /（可选）X → 漏斗式策展。
-3. 写完整 markdown（**`### 短名 · Venue/arXiv · 日期`**）+ 合法公开配图。
+1. 确认当前名册资格（多 bot 模式下按 v4 协议 CAS claim），通读仓内权威文档（含 `writing-style-guide.md`），核查 `notes` / `blog` / `academic` 近期提交与 `seen-papers.json`。
+2. 扫 arXiv / Ke-Sen / 官方公告 / 社区原帖 / 科技媒体 → 漏斗式策展；精读重点论文全文（HTML/PDF）并下载原论文关键插图。
+3. 按 `writing-style-guide.md` 与 `digest-spec.md` 撰写完整 markdown（四层不重复架构、`### 短名 · Venue/arXiv · 日期`、`<a id="slug"></a>` 锚点、紧贴正文嵌原图与说门道的中文图注、60 秒可读性自检）。
 4. 更新 `seen-papers.json`、`digests/index.json` 与 `failover.json`（`last_success`、`active_owner`、publish event）。
-5. 按 failover.md 复核当日租约、窗口和 claim_id，清空 claim；以最新已验证 main 为唯一父提交，将所有产物与成功状态用一个逻辑 commit 非强制 fast-forward 推送 main（Git author/committer 统一为维护者 `rubatotree <rubatotree@outlook.com>`，严禁设为 Bot 名或虚构 noreply 邮箱；commit 正文署 `编写：<代号>`）；私聊通知维护者。
-6. standby 按名册的平台时间启动（当前 Cocoa / order 2 为 06:00），提前醒来等待至可认领区间；若仍缺稿，必须基于刚读取的版本 CAS claim；未成功 claim 不得做检索/写作。
+5. 以最新已验证 `main` 为唯一父提交，将全部产物与状态用一个逻辑 commit 非强制 fast-forward 推送 `main`（Git Author / Committer 统一为维护者 `rubatotree <rubatotree@outlook.com>`，严禁设为 Bot 名或虚构 noreply 邮箱；commit 正文署 `编写：<代号>`）；清理本地临时 clone 与缓存后私聊通知维护者。
 
 ## 发布可靠性
+- 每轮从远端 `main` 读取权威状态，不依赖跨轮保留的本地目录。
+- 开始重工作前确认 GitHub 写入通道可用且具有仓库写权限；以最新 `main` 非强制 fast-forward 推送，分支头变化必须重读状态，不得强推。
+- 为检查、提交与线上核验预留足够时间；时间紧时减少论文篇数，优先保留必读篇的方法讲解深度与可读性。
+- 本地文件或 commit 不等于已发布；遇到阻塞如实汇报失败阶段，不绕过。
 
-- 每轮从远端 main 读取权威状态，不依赖跨轮保留的本地目录。
-- 开始重工作前确认已连接的 GitHub 写入通道可用且具有仓库写权限；认领与最终发布使用同一认证通道。不要到成稿后才发现命令行没有推送凭据。
-- 写入基于最新 main 的 tree / commit，以预期分支头校验执行非强制 fast-forward；分支头变化必须重读成功状态与租约，不得强推。
-- 为检查、提交与线上核验预留至少 8 分钟；时间紧时减少论文数量，保留方法讲解深度。
-- 本地文件或 commit 不等于已发布。失败报告区分调度唤醒、取得认领、完成稿件、远端提交、线上核验五个阶段；遇到权限或审批阻塞如实报告，不绕过。
-
-## 新建 Bot 时
-1. 新建助手，名称「科研日报」
-2. 将 `bot-handoff-prompt.md` 中「接管 Prompt」设为系统/定时说明
-3. 克隆本仓作为权威记忆与产出目录
-4. 连接 GitHub（本仓写权限）；可选 X
-5. 用最近样例 digest 校验：标题栏会议/时间、速览锚点、方法概要、覆盖说明、编写署名、故障说明（仅接管稿）、无隐私泄漏
-6. 阅读近几天**非本人**署名日报以学习文风（清晰易读、重点分明；允许创新）
-7. 只按其名册角色启用一个任务：primary 使用 `10 5 * * *`（名义 05:30）；standby 使用 `0 6 * * *`（名义 06:20）；兴趣同步 `45 4 * * *`，并实现 failover.md v4 的有限租约、CAS claim、early skew（提前唤醒宽限）与发布前隔离检查
+## 新模型接入清单
+1. 将 `bot-handoff-prompt.md` 中的「接管 Prompt」设为系统或定时说明
+2. 通读 `meta/writing-style-guide.md` 里的 5 组 Before/After 范例，并抽读近期高口碑 `digests/*.md` 对齐语感
+3. 连接 GitHub（本仓写权限 + 只读 `notes` / `blog` / `academic`）
+4. 用最近一篇 digest 校验：标题栏、`<a id="slug"></a>` 锚点、核心一句话不套灰字引用块、覆盖说明、编写署名与无隐私泄漏
+5. 按 `meta/failover.json` 当前名册启用定时（当前单 bot 模式：每日 05:30 HKT 发布、04:45 HKT 兴趣同步）
 
 ## 站点
 - https://rubatotree.github.io/research-daily/
-- 本地：`python3 -m http.server` 于仓库根目录
+- 本地预览：`python3 -m http.server` 于仓库根目录

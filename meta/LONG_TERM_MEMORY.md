@@ -28,90 +28,85 @@
 
 | 路径 | 用途 | 公开？ |
 |------|------|--------|
-| `meta/digest-spec.md` | 字段、版式、标题栏、安全红线 | 是 |
+| `meta/writing-style-guide.md` | **可读性与写作指南**（四层不重复架构、白板讲解法、去翻译腔与范例库） | 是 |
+| `meta/digest-spec.md` | 字段、版式、标题栏、锚点、安全红线 | 是 |
 | `meta/research-interests.md` | 兴趣与加权 | 是 |
-| `meta/interest-notes.md` | 随手兴趣笔记 + 当日讨论摘要（05:00 同步） | 是 |
+| `meta/interest-notes.md` | 随手兴趣笔记 + 当日讨论摘要（04:45 同步） | 是 |
 | `meta/LONG_TERM_MEMORY.md` | 本文件：产品记忆 | 是 |
-| `meta/bot-handoff-prompt.md` | **完整接管 prompt**（可粘贴给新 Bot） | 是 |
+| `meta/bot-handoff-prompt.md` | **完整接管 prompt**（可粘贴给任意模型） | 是 |
 | `meta/bot-repro.md` | 复现清单（连接与步骤） | 是 |
 | `meta/seen-papers.json` | 已收录论文去重账本 | 是（仅公开论文元数据） |
 | `meta/privacy.md` | 公开写作红线速查 | 是 |
-| `meta/failover.json` / `meta/failover.md` | 多 Bot 代号顺位、事件、30min 故障转移 | 是 |
+| `meta/failover.json` / `meta/failover.md` | 发布名册、事件日志与多 Bot 故障转移协议 | 是 |
 | `digests/YYYY-MM-DD.md` | 当日正文 | 是 |
 | `digests/YYYY-MM-DD/figs/` | 配图（来自论文公开图） | 是 |
-| `digests/index.json` | 站点日期索引（含 `content_day`） | 是 |
+| `digests/index.json` | 站点日期索引（含 `content_day` 与 `subtitle`） | 是 |
 | `index.html` + `assets/` | 白底站点、侧栏日历、折叠目录、KaTeX | 是 |
 
 Bot 侧还可有一份本地 ledger 与仓内 `seen-papers.json` 同步；**同步内容仅限公开论文字段**（id、title、arxiv、首次收录日、可选 venue）。
 
+## 3b. 发布名册与故障转移协议
 
-## 3b. 多 Bot 故障转移（自动维护）
-
-- **状态表：** `meta/failover.json`（人读说明：`meta/failover.md`）
-- **名册：** Cream = order 1 active primary；Cocoa = order 2 active standby（2026-11-17 起接替 Neon）。
-- **定时：** Cream **名义** 05:30 主发布，平台 cron **05:10**（提前醒来等到 05:30）；认领窗 [05:30, 06:20)。Cocoa standby 检查名义 **06:20**、平台 cron **06:00**，窗 [06:20, 06:50)。Cream 兴趣同步平台 cron **04:45**。
-- **通知：** Cream 兴趣同步与 Cocoa standby failover 检查结束后均须私聊发简报（无改仓也要说）。
-- **公开代号 / 私有认领：** 仓内只列代号与顺序；「我是谁」仅存在各 Bot 私有记忆。禁止在公开接管文案里写死某个读者的代号。
+- **状态表：** `meta/failover.json`（协议说明：`meta/failover.md`）
+- **当前名册（2026-12-01 起）：** **Mint 单 bot 模式**——Mint 为唯一 active primary，每日 **05:30 HKT** 发布完整科研日报，**04:45 HKT** 执行每日兴趣笔记同步；不再保留其他备用 standby bot，故障转移检查例程保持暂停。
+- **公开代号 / 私有认领：** 仓内只列代号与状态；「我是谁」仅存在各 Bot 私有记忆。禁止在公开接管文案里写死某个读者的代号。
 - **轻量守卫：** 任何任务先综合核验当日 digest、索引、`last_success.publish_date`、publish event；已成功即安静结束，不做检索/读 PDF/重复提交。
-- **有限租约：** 所有发布者先 CAS claim（日期、代号、随机 claim_id、认领与过期时间）；最长 30 分钟且截断到本级窗口末端，不续租。过期不阻止下一级；发布前复核租约，并将全部产物和成功状态原子提交。详见 failover.md v4。
-- **提前唤醒宽限：** `claim_window_early_skew_minutes`（默认 2）允许在名义 `claim_window_start` 之前最多该分钟数内认领，避免 cron 早唤醒 1 分钟导致 standby 误退出；窗口结束时刻不延长。
-- **无竞态接管：** failover 检查时刻的 standby 必须基于刚读版本做 compare-and-swap claim，成功后才可开始重工作；写入冲突则重读重判。存在 active standby 时，primary 不在 06:30 后并发 self-heal。
+- **多 Bot 恢复条件：** 若未来恢复多 Bot 协作，仍按 `meta/failover.md` v4 有限租约（CAS claim、最长 30 分钟且截断至窗口末端、`claim_window_early_skew_minutes` 默认 2 分钟）与故障说明规则执行。
 - **发布状态：** 每次成功发布更新 `last_success`、`active_owner` 并追加 `events`；不删除历史。
 - **署名：** Git 提交的 Author / Committer 身份统一使用维护者 `rubatotree`（`rubatotree <rubatotree@outlook.com>`），严禁使用 Bot 名称或虚构 `@users.noreply.github.com` 邮箱作为 Git author/committer；日报文末覆盖说明与 git commit 正文（description）署实际执笔代号。
-- **故障说明：** 若因前序 Bot 窗口内未成功出稿而由后顺位接管发布，须在日报**最下方**（`**编写：**` 之后）备注故障情况（接管者、时间、失效顺位与可核验依据）；正常按时发布不写。详见 `digest-spec.md` / `failover.md`。
+- **故障说明：** 仅在多 Bot 模式下因前序 Bot 窗口内未出稿而由后顺位接管发布时，在日报**最下方**（`**编写：**` 之后）备注故障情况；正常按时发布不写。详见 `digest-spec.md` / `failover.md`。
 - 调度器实际唤醒与仓库配置若 drift，只在私聊提示维护者，绝不把内部 scheduler 信息写入公开仓。
 
 ## 4. 日期与节奏
 
-- **定时：** 名义每天 `05:30`，平台 cron `10 5 * * *`（提前 20 分钟触发，提前醒来须等到 05:30 认领窗；2026-10-22 起 primary 为 Cream），时区 Asia/Hong_Kong
+- **定时：** 每日 **05:30 HKT** 主发布（当前由 Mint 单 bot 执行），每日 **04:45 HKT** 兴趣笔记同步，时区 Asia/Hong_Kong
 - **自 2026-09-08 起**须每日执行
 - **发布日** = 文件名日期 = 站点选日 = 早上跑任务的「今天」
 - **内容覆盖日** = **前一自然日**（例：`2026-09-07.md` 写 2026-09-06 的新稿）
-- 周末 / 无独立 arXiv 公告日：可纳入相邻公告日积压，但文件名仍用发布日；在文末「覆盖说明」写清
+- 周末 / 无独立 arXiv 公告日：优先跨类目挖掘近期未读高信号新文或纳入相邻公告日积压，避免堆砌数月前已读旧文；文件名仍用发布日，在文末「覆盖说明」写清
 - 聊天通知附上 `#发布日` 的 Pages 链接
 
-## 5. 策展原则（稳定偏好）
+## 5. 策展与可读性原则（稳定偏好）
 
 **近期首要研究主线（2026-10-08 起，直至维护者明确调整）：** 真实场景 3DGS 逆向渲染、可重光照资产质量与渲染效率，替代此前 MiracleAug / Agent 驱动 Real2Sim2Real 主线。优先关注无可靠深度/法线先验的几何鲁棒性、室内不完整场景的目标物体重建、几何/材质/光照解耦、高斯光追与可微逆渲染效率。按原文核实先验、机制、偏差/方差、质量与成本，区分新视角拟合和可重光照资产的证据。绑定、动态资产与具身数据增强降为次要跟踪，已有策略训练相关进展与四领域新闻继续精选。公开文档不记录未公开研究方案、实验观察或投稿安排。完整加权与证据要求以 `research-interests.md` 为准。
 
-
-0. **协同文风：** 动笔前读近几天非本人署名的日报，学基本写法与优点；允许创新，目标是清晰易读、重点分明（详见 `digest-spec.md`）
-1. **有判断：** 今日速览先点名必读，并说明「为何值得读」，不要纯罗列
-2. **对照阅读：** 相对公开课题焦点（真实场景逆渲染、几何/材质/光照解耦、可重光照资产、光追与优化效率）写「值得关注」，不编造未读全文的方法细节
+0. **可读性与白板讲解法（2026-12-01 升级）：** 所有模型写稿前必读 `meta/writing-style-guide.md`。采用「今日速览（30 秒串线）→ 一句话带走（普通粗体段，不套灰字引用块）→ 摘要精译（自然意译去翻译腔）→ 正文主体（方法、实验与局限、锋利对照）」四层不重复架构；控制段落呼吸感（80–160 字/段），因文定形组织方法而不机械套死固定模板小标题，拒绝括号数字粥与空洞套话。
+1. **有判断：** 今日速览先串主题脉络、点名必读，并一句说清「为何值得读」，不要纯罗列或提前塞入整篇细节
+2. **对照阅读：** 相对公开课题焦点（真实场景逆渲染、几何/材质/光照解耦、可重光照资产、光追与优化效率等）写锋利、克制的「值得关注」，不编造未读全文的方法细节
 3. **圈内新闻与社区反应：** 每日检查 LLM、Agent、图形学、具身智能四领域，不限于主课题；独立栏目精选，事实附原始来源、社区反馈附实际原帖，区分事实/观点/编辑判断，呈现认可、质疑与使用反馈，不将零散帖子当共识。无可靠反馈如实说明，完整规则见 `digest-spec.md`
 4. **诚实投稿状态：** 未标明勿写成已中；推测必须写依据
 5. **去重默认严格；** 「新兴趣」与版本/录用/开源/圈内新影响可例外，并写明原因
-6. **图文一体（2026-09-23）：** 论文含 pipeline（方法流程）图时，优先展示原论文 pipeline 图并附图号与来源链接；只有论文没有 pipeline 图，或原图不够清晰、确有必要改善原理展示时，才补充自绘示意图。自绘图尽量使用中文标注，必要的模型名、缩写和公式保留原文；标明「据论文整理的示意图」及依据，不冒充原图。 必读文尽量嵌图，原图配中文解读；自绘仅依据公开资料。
-7. **中文可读、学术准确：** 作者不中译姓名；单位仅在确定时用中文机构名
-8. **名词解释与方法深度（2026-09-22）：** 每期独立可读，陌生名词/缩写首次使用即解释含义及本文作用，模型与基准先说明身份。重点讲清「问题与瓶颈 → 输入/输出/前提 → 关键步骤及数据流 → 为什么有效 → 训练与部署区别」，必要时用逐项解释的核心公式或具体例子。先讲方法，再讲实验、成本与边界；篇幅不足时少收论文，不把方法压缩成术语清单。全文依据、术语和指标自检按 `digest-spec.md`「可读性与方法讲解」执行。
+6. **图文一体：** 论文含 pipeline（方法流程）图时，优先展示原论文 pipeline 图，紧贴方法段落放置并配“说门道”的中文图注与图号来源；效果/误差图贴在实验结论旁补充；仅无图或极不清时补中文自绘图并标明自绘身份与依据。
+7. **中文可读、学术准确：** 作者不中译姓名；单位仅在确定时用中文机构简称
+8. **名词解释与方法深度：** 每期独立可读，陌生名词/缩写首次使用即轻巧就地解释含义及本文作用，模型与基准先说明身份。重点讲清「问题与瓶颈 → 输入/输出/前提 → 关键步骤及数据流 → 为什么有效 → 训练与部署区别」，必要时用「直觉 → 公式 → 逐项人话拆解」呈现核心式子。先讲懂方法，再集中报账实验、成本与边界；篇幅不足时宁可少收论文，也不压缩方法深度或牺牲阅读流畅度。
 
 ## 6. 信息源优先级
 
-1. arXiv（cs.GR 及关键词漏斗）+ [Ke-Sen](https://kesen.realtimerendering.com/) 类会议页
+1. arXiv（cs.GR / cs.RO / cs.CV / cs.PL 及关键词漏斗）+ [Ke-Sen](https://kesen.realtimerendering.com/) 类会议页
 2. `rubatotree/notes` 与 `rubatotree/blog` 同等每日重点检查 **git commits 与相关变更正文**；`academic` 核验公开身份与成果。所有维护 Bot 执行 `research-interests.md`「notes 与 blog 联合校准」。
 3. 公开搜索 / Scholar
-4. 中文科技媒体（机器之心、量子位、新智元等）与 PaperWeekly 类
-5. X 关键词检索（可选；**额度与过程永不入库**）
-
+4. 官方公告、开源仓库、X / Hacker News / Reddit / GitHub / Hugging Face 讨论及中文科技媒体（机器之心、量子位、新智元、PaperWeekly 等）
 
 ## 7. 站点 UX 约定（已实现）
 
-- 白底极简；左侧可折叠：日历 + 时间轴 + 上/下篇
+- 白底极简（最大内容宽 820px）；左侧可折叠：日历 + 时间轴 + 上/下篇
 - 移动端顶栏：日期 + 上/下篇
-- **目录**挂在 H1 下，默认折叠；收录 `h2`/`h3`，故论文 **venue·日期必须写进 `###` 标题**
-- KaTeX：支持 `$…$` / `$$…$$` / `\(...\)` / `\[...\]`
+- **目录**挂在 H1 下，默认折叠；收录 `h2`/`h3`，故论文 **venue·日期必须写进 `###` 标题**，论文内部不再开 `###`
+- **锚点解析：** 页内锚点写 `<a id="slug"></a>`（不带日期前缀），速览链接写 `[短名](#YYYY-MM-DD--slug)`
+- **引用块样式：** `blockquote` 渲染为弱化灰字，不用于包裹核心「一句话带走」
+- KaTeX：支持 `$…$` / `$$…$$` / `\\(...\\)` / `\\[...\\]`
 - 无「AI 助手」式装饰文案
 
 ## 8. 发布流水线（意图级）
 
-0. **写作前检查长期记忆：** 读 `LONG_TERM_MEMORY` / `digest-spec` / `research-interests` / `interest-notes` / `failover` / `privacy` / `seen-papers`；有变先更新 `meta/` 再写稿
+0. **写作前检查长期记忆：** 读 `writing-style-guide` / `digest-spec` / `LONG_TERM_MEMORY` / `research-interests` / `interest-notes` / `failover` / `privacy` / `seen-papers`；有变先更新 `meta/` 再写稿
 1. 读兴趣文件 + `interest-notes.md` + 近几日 notes/blog/academic commits 与相关正文；按联合校准规则调整兴趣，遵守工作笔记的公开边界
 2. 读 `seen-papers.json` 去重
-3. 按覆盖窗口搜集候选；策展、下载公开配图
-4. 写 `digests/发布日.md`（标题栏含 venue·时间）
-5. 更新 `seen-papers.json`、`digests/index.json`
-6. `git commit` + `push` 到 `rubatotree/research-daily` 的 `main`
-7. 向用户发送简报 + 站点链接
+3. 按覆盖窗口搜集候选；精读全文（HTML/PDF），下载原论文公开配图
+4. 按 `writing-style-guide.md` 与 `digest-spec.md` 写 `digests/发布日.md`（标题栏含 venue·时间，锚点 `<a id="slug"></a>`，过一遍 60 秒可读性自检）
+5. 更新 `seen-papers.json`、`digests/index.json`、`meta/failover.json`
+6. 使用维护者身份 `rubatotree <rubatotree@outlook.com>` 提交（commit 正文署 `编写：<代号>`）并推送到 `rubatotree/research-daily` 的 `main`
+7. 清理本地临时 clone 与缓存，向用户发送简报 + 站点链接
 
 失败时：宁可少收、标明数据完备性，**禁止编造**论文或录用状态。
 
@@ -122,14 +117,16 @@ Bot 侧还可有一份本地 ledger 与仓内 `seen-papers.json` 同步；**同�
 
 ## 10. 接手清单
 
-1. 阅读并遵守：`digest-spec.md`、`privacy.md`、`failover.json`、`failover.md` 与本文件
+1. 阅读并遵守：`writing-style-guide.md`、`digest-spec.md`、`privacy.md`、`failover.json`、`failover.md` 与本文件
 2. 将 `bot-handoff-prompt.md` 全文设为新 Bot 的系统/定时任务说明（或按其裁剪）
-3. 按 `bot-repro.md` 连接 GitHub（本仓写权限）
-4. 确认私有代号，并只按当前名册的角色安装任务：primary 平台 05:10／窗至 06:20；standby 06:20
-5. 用最近一篇 `digests/*.md` 做字段对照自检
+3. 按 `bot-repro.md` 连接 GitHub（本仓写权限 + 只读兴趣源仓）
+4. 确认私有代号，并按 `failover.json` 当前名册安装任务（当前单 bot 模式：每日 05:30 HKT 发布、04:45 HKT 兴趣同步）
+5. 用 `writing-style-guide.md` 范例与最近一篇 `digests/*.md` 做文风、锚点与字段对照自检
 6. 确认 Pages 仍从 `main` 根目录发布，base path `/research-daily/`
 
 ## 11. 变更日志（公开记忆）
+
+- 2026-12-01（可读性与提示升级）：新增 [`meta/writing-style-guide.md`](./writing-style-guide.md)，系统沉淀“四层不重复信息架构、白板讲解法、中文去翻译腔 6 条铁律、5 组 Before/After 范例库、站点排版贴士（含 `<a id="slug"></a>` 锚点规则与不套灰字引用块）及 60 秒出稿前可读性自检”；同步精炼并统一 `digest-spec.md`、`bot-handoff-prompt.md`、`bot-repro.md`、`research-interests.md` 与本文件，消除历史补丁重叠与过期名册文案，便于自身及任意接手模型稳定产出高可读性日报。
 
 - 2026-12-01：维护者确认将日报发布者代号改为 **Mint**，且改为 **Mint 单 bot 发布**（每日 05:30 HKT 发布科研日报、04:45 HKT 同步兴趣笔记，不再保留其他备用 standby bot）；历史名册与发布记录保留。
 
