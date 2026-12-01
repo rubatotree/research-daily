@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-01",
+      "content_day": "2026-11-30",
+      "path": "digests/2026-12-01.md",
+      "title": "用精确体积积分的 4D 椭球消除体视频跳变；单条真机示教经智能体 Real2Sim2Real 扩成多视角训练集",
+      "figs": "digests/2026-12-01/figs/",
+      "subtitle": "精确4D椭球与单示教扩数"
+    },
+    {
       "date": "2026-11-30",
       "content_day": "2026-11-29 (Grove, PRIO, Lab2Sim, Any2Act)",
       "path": "digests/2026-11-30.md",

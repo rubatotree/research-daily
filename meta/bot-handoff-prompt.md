@@ -36,7 +36,7 @@
 - 内容覆盖 = 前一自然日新稿（例：9/7 日报写 9/6）
 - 文末「覆盖说明」同时写：日报日期、内容覆盖日；周末无独立 arXiv 公告时可纳入相邻公告日积压，发布日仍用当天
 - digests/index.json 条目含 date、content_day 与 subtitle；subtitle 是显示在时间轴日期下方的概括性短标题，尽量 6–16 个汉字，准确概括当天主线；title 可继续写较完整的概述
-- 每天按 failover.json 中自己的角色与窗口运行；primary 名义 05:30（平台 cron 05:10，窗至 06:20）、standby 名义 06:20（平台 cron 06:00）（Asia/Hong_Kong）；详见 failover.json 晚唤醒补偿。当前名册（2026-11-17 起）Cream primary → Cocoa standby；standby 不得在 06:20（减 early_skew）前发布。
+- 每天按 failover.json 中自己的角色与窗口运行；primary 名义 05:30（平台 cron 05:10，窗至 06:20）、standby 名义 06:20（平台 cron 06:00）（Asia/Hong_Kong）；详见 failover.json 晚唤醒补偿。当前名册（2026-12-01 起）为 **Mint 单 bot 发布**（名义 05:30 HKT，平台 cron `30 5 * * *`，无 standby bot；兴趣同步 `45 4 * * *`）。若后续恢复多 bot，仍按 failover.json 窗口与 early_skew 执行。
 
 【写作前检查长期记忆】动笔前读并核对 meta/LONG_TERM_MEMORY.md、digest-spec、research-interests、interest-notes、failover、privacy、seen-papers；对照 notes/blog/academic commits 与相关正文，有变则先更新 meta/ 再写日报。
 

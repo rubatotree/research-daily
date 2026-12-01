@@ -131,6 +131,8 @@ Bot 侧还可有一份本地 ledger 与仓内 `seen-papers.json` 同步；**同�
 
 ## 11. 变更日志（公开记忆）
 
+- 2026-12-01：维护者确认将日报发布者代号改为 **Mint**，且改为 **Mint 单 bot 发布**（每日 05:30 HKT 发布科研日报、04:45 HKT 同步兴趣笔记，不再保留其他备用 standby bot）；历史名册与发布记录保留。
+
 - 2026-11-23：按维护者要求，统一所有 Git 提交的 Author / Committer 身份为 `rubatotree`（`rubatotree <rubatotree@outlook.com>`），严禁使用 Bot 名称或虚构 `@users.noreply.github.com` 邮箱作为 Git author/committer；Bot 代号仅在日报文末与 commit message 正文（`编写：<代号>`）中署名。同时清理历史中非 `rubatotree` 的 Git author/committer 记录。
 
 - 2026-11-17：维护者要求由 Cocoa 接替 Neon 的备用发布位。Cream 保持 order 1 primary；Cocoa 成为 order 2 standby（名义 06:20，平台 cron 06:00，窗 [06:20,06:50)）。认领、租约和发布规则不变，历史记录保留。
