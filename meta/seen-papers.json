@@ -3961,9 +3961,99 @@
       "content_day": "2026-11-30",
       "reappearances": [],
       "note": "Brief: Arizona State University and Johns Hopkins University; plug-and-play steady-state filter withholding transient gradient spikes in 3DGS adaptive density control."
+    },
+    "2611.40342": {
+      "title": "Fast 3D Gaussian Ray Tracing for Wide-Angle Reconstruction",
+      "short": "Fast-3DGRT",
+      "first_seen": "2026-12-02",
+      "digest": "2026-12-02",
+      "content_day": "2026-12-01",
+      "reappearances": [],
+      "note": "Must-read: Universite Laval & Inria; differentiable hit-count regularization, cost-aware leave-one-out pruning, and non-central entrance-pupil ray tracing matching 3DGS quality/speed (327 FPS, 4m51s on RTX 4090)."
+    },
+    "2611.39801": {
+      "title": "JADE: Translucency Needs a Medium — Editable Subsurface Scattering on Radiant Foam",
+      "short": "JADE",
+      "first_seen": "2026-12-02",
+      "digest": "2026-12-02",
+      "content_day": "2026-12-01",
+      "reappearances": [],
+      "note": "Must-read: CENIA, TUM/MCML, SFU, UofT; unified Radiant Foam for NeuS SDF wall + finite-volume light diffusion PDE on dual Delaunay graph, enabling 0.2s retraining-free extinction edits."
+    },
+    "2611.40152": {
+      "title": "Warp-2DGS: Learnable Warped Kernels for 2D Gaussian Splatting",
+      "short": "Warp-2DGS",
+      "first_seen": "2026-12-02",
+      "digest": "2026-12-02",
+      "content_day": "2026-12-01",
+      "reappearances": [],
+      "note": "Select-read: University of Waterloo; Accepted to NeurIPS 2026 (Spotlight); 4-parameter monotonic tangent-plane coordinate warp suppressing Gibbs ringing and sharpening planar geometry."
+    },
+    "2611.38391": {
+      "title": "SHrank: A Memory-Efficient Optimizer for Spherical Harmonics in 3D Gaussian Splatting",
+      "short": "SHrank",
+      "first_seen": "2026-12-02",
+      "digest": "2026-12-02",
+      "content_day": "2026-12-01",
+      "reappearances": [],
+      "note": "Select-read: MIT CSAIL; rank-1 SH gradient reconstruction + Unsold's theorem scalar second moment + fp16 specular SH, cutting 3DGS peak VRAM 1.7-2.5x and training time 1.5-2.5x with unchanged PLY format."
+    },
+    "2611.41603": {
+      "title": "Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models",
+      "short": "TwoBitOneDemo",
+      "first_seen": "2026-12-02",
+      "digest": "2026-12-02",
+      "content_day": "2026-12-01",
+      "reappearances": [],
+      "note": "Select-read: Southeast University, Monash University, HKUST; 3-stage W2A4 quantization via frozen W4A4 teacher + folded QA-LoRA using 1 demo/task, cutting OpenVLA-OFT peak VRAM to 4.99 GB with 74.67% LIBERO AVG."
+    },
+    "2611.39225": {
+      "title": "Per-Light Reshading: Single-Image Indoor Luminaire Decomposition from Single-Illumination Photos",
+      "short": "Per-Light Reshading",
+      "first_seen": "2026-12-02",
+      "digest": "2026-12-02",
+      "content_day": "2026-12-01",
+      "reappearances": [],
+      "note": "Brief: UIUC; per-luminaire single-image reshading learned from single-illumination real indoor photos (~0.1 ms per light edit)."
+    },
+    "2611.39802": {
+      "title": "B-IPC: Batched Incremental Potential Contact for GPU-Parallel Deformable Simulation",
+      "short": "B-IPC",
+      "first_seen": "2026-12-02",
+      "digest": "2026-12-02",
+      "content_day": "2026-12-01",
+      "reappearances": [],
+      "note": "Brief: CMU & Genesis AI; batched GPU IPC contact solver reaching up to 36,000 env steps/s on a single H100."
+    },
+    "2611.39165": {
+      "title": "SimpleTet: Differentiable Volumetric Rendering with Dynamic Tetrahedral Meshes",
+      "short": "SimpleTet",
+      "first_seen": "2026-12-02",
+      "digest": "2026-12-02",
+      "content_day": "2026-12-01",
+      "reappearances": [],
+      "note": "Brief: Czech Technical University in Prague & Southeast University; free-moving vertex tetrahedral mesh NVS with dynamic retriangulation."
+    },
+    "2611.41455": {
+      "title": "Zetta-RSR: Autonomous Multi-Round Real-Sim-Real VLA Post-Training",
+      "short": "Zetta-RSR",
+      "first_seen": "2026-12-02",
+      "digest": "2026-12-02",
+      "content_day": "2026-12-01",
+      "reappearances": [],
+      "note": "Brief: Tsinghua AIR & USTC; autonomous multi-round Real-Sim-Real VLA post-training improving OOD success by +51.6 pp on ARX Lift."
+    },
+    "2611.38676": {
+      "title": "Success Rates Are Not Model Properties",
+      "short": "Success Rates Are Not Model Properties",
+      "first_seen": "2026-12-02",
+      "digest": "2026-12-02",
+      "content_day": "2026-12-01",
+      "reappearances": [],
+      "note": "Brief: AIST, University of Tsukuba, Waseda University et al.; controlled VLA evaluation diagnostic showing initial placement, prompt formatting, and action horizon flip LIBERO rankings."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "version": 1
 }

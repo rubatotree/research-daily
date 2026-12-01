@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-02",
+      "content_day": "2026-12-01",
+      "path": "digests/2026-12-02.md",
+      "title": "命中次数正则让 3D 高斯光追追平光栅化速度；Radiant Foam 泡沫网格上直接解光扩散实现免重训半透明编辑",
+      "figs": "digests/2026-12-02/figs/",
+      "subtitle": "平速高斯光追与可编辑次表面"
+    },
+    {
       "date": "2026-12-01",
       "content_day": "2026-11-30",
       "path": "digests/2026-12-01.md",

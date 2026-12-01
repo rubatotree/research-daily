@@ -23,10 +23,10 @@
   "active_owner": "Mint",
   "last_success": {
     "bot": "Mint",
-    "publish_date": "2026-12-01",
-    "at": "2026-12-01T11:17:00+08:00",
+    "publish_date": "2026-12-02",
+    "at": "2026-12-02T05:53:52+08:00",
     "commit": null,
-    "note": "Mint sole-publisher backfill publish for 2026-12-01 (Mon 2026-11-30 arXiv): 4EVER and RoboExpand must-read, MeRM (SIGGRAPH Asia 2026 TOG) and EgoMirror select-read, Real2Worlds2Real/TESLA/MeshAxiom/SSF-GS brief; 8 original figures."
+    "note": "Mint sole-publisher daily publish for 2026-12-02 (Tue 2026-12-01 arXiv): Fast-3DGRT and JADE must-read, Warp-2DGS (NeurIPS 2026 Spotlight), SHrank, and TwoBitOneDemo select-read, 5 brief items, 4 community news items; 9 original figures."
   },
   "events": [
     {
@@ -1783,6 +1783,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-01",
       "detail": "Published digests/2026-12-01.md (4EVER, RoboExpand, MeRM, EgoMirror + 4 brief items) with 8 original figures and updated index/seen-papers/meta."
+    },
+    {
+      "at": "2026-12-02T05:53:52+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-02",
+      "detail": "Published digests/2026-12-02.md (Fast-3DGRT, JADE, Warp-2DGS, SHrank, TwoBitOneDemo + 5 brief items) with 9 original figures and updated index/seen-papers/failover."
     }
   ],
   "claim_lease_minutes": 30,
