@@ -23,10 +23,10 @@
   "active_owner": "Mint",
   "last_success": {
     "bot": "Mint",
-    "publish_date": "2026-12-02",
-    "at": "2026-12-02T05:53:52+08:00",
+    "publish_date": "2026-12-03",
+    "at": "2026-12-03T05:48:39+08:00",
     "commit": null,
-    "note": "Mint sole-publisher daily publish for 2026-12-02 (Tue 2026-12-01 arXiv): Fast-3DGRT and JADE must-read, Warp-2DGS (NeurIPS 2026 Spotlight), SHrank, and TwoBitOneDemo select-read, 5 brief items, 4 community news items; 9 original figures."
+    "note": "Mint sole-publisher daily publish for 2026-12-03 (Wed 2026-12-02 arXiv): Reason2Relight and VLMat must-read, PGGR-Splat, RoboSimReady, and LiRA-Bench select-read, 5 brief items, 6 community news items; 9 original figures."
   },
   "events": [
     {
@@ -1790,6 +1790,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-02",
       "detail": "Published digests/2026-12-02.md (Fast-3DGRT, JADE, Warp-2DGS, SHrank, TwoBitOneDemo + 5 brief items) with 9 original figures and updated index/seen-papers/failover."
+    },
+    {
+      "at": "2026-12-03T05:48:39+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-03",
+      "detail": "Published digests/2026-12-03.md (Reason2Relight, VLMat, PGGR-Splat, RoboSimReady, LiRA-Bench + 5 brief items) with 9 original figures and updated index/seen-papers/failover."
     }
   ],
   "claim_lease_minutes": 30,

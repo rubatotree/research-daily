@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-03",
+      "content_day": "2026-12-02",
+      "path": "digests/2026-12-03.md",
+      "title": "VLM 常识推理破局 3DGS 免逆渲染换光与前馈 PBR 歧义；编码智能体 Real2Sim 与具身光照鲁棒性迎细粒度体检",
+      "figs": "digests/2026-12-03/figs/",
+      "subtitle": "VLM材质重光照与仿真体检"
+    },
+    {
       "date": "2026-12-02",
       "content_day": "2026-12-01",
       "path": "digests/2026-12-02.md",

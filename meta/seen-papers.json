@@ -4051,9 +4051,99 @@
       "content_day": "2026-12-01",
       "reappearances": [],
       "note": "Brief: AIST, University of Tsukuba, Waseda University et al.; controlled VLA evaluation diagnostic showing initial placement, prompt formatting, and action horizon flip LIBERO rankings."
+    },
+    "2612.02417": {
+      "title": "Reason2Relight: Relighting Gaussian Scenes with VLM Priors",
+      "short": "Reason2Relight",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "reappearances": [],
+      "note": "Must-read: TUM (Matthias Nießner group); inverse-rendering-free 3DGS material estimation via VLM mask audit, per-part roughness/metallicity reasoning, per-region affine leveling fusion, and PTIR-GS path-traced relighting."
+    },
+    "2612.00713": {
+      "title": "VLMat: VLM-Guided Multi-View Material Estimation for Complex Scenes",
+      "short": "VLMat",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "reappearances": [],
+      "note": "Must-read: HDU, NCEPU, ZSTU, Brown, ZJU; feed-forward sparse multi-view PBR estimation fusing frozen Pi3 geometric correspondence and Qwen-VL coarse classes via patch/subpatch area-weighted cross-attention."
+    },
+    "2612.01184": {
+      "title": "PGGR-Splat: Differentiable Polarization Guidance for Feed-Forward Gaussian Geometry Refinement",
+      "short": "PGGR-Splat",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "reappearances": [],
+      "note": "Select-read: Northeastern University (China); two-stage polarization-guided test-time 2DGS geometry refinement with frozen RGB backbone input perturbations, shared 3D displacement grid, and bounded quaternion updates."
+    },
+    "2612.00957": {
+      "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+      "short": "RoboSimReady",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "reappearances": [],
+      "note": "Select-read: UIUC; simulation-ready Real2Sim benchmark across Scene/Object/Demo tracks in MuJoCo and Isaac Sim; top composite score across 6 frontier coding agents is 43/100."
+    },
+    "2612.02179": {
+      "title": "LiRA-Bench: Fine-Grained Evaluation of Lighting Robustness and Augmentation for Robotic Manipulation",
+      "short": "LiRA-Bench",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "reappearances": [],
+      "note": "Select-read: Peking University; fine-grained two-stage lighting robustness and augmentation benchmark (7 tasks, 31 single factors, 9 compound lighting conditions) with real PiPER validation."
+    },
+    "2612.01532": {
+      "title": "Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance",
+      "short": "Mat-PMG",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "reappearances": [],
+      "note": "Brief: object-centric diffusion PBR estimation with bottom-up material-aware segmentation (BM-SAM) and masked cross-attention PP-Adapter; code released."
+    },
+    "2612.01299": {
+      "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+      "short": "4K4World",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "reappearances": [],
+      "note": "Brief: Huawei 2012 Labs et al.; ~2s feed-forward 4K 3DGS reconstruction from <10 views via sparse non-uniform frustum voxel grid and progressive 2K/4K feature refinement."
+    },
+    "2612.01342": {
+      "title": "GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation",
+      "short": "GSWAM",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "reappearances": [],
+      "note": "Brief: HIT Shenzhen & Tsinghua SIGS (CoRL 2026); unified 3DGS world action model combining GSVAE latent compression and 3D-anchor spatial diffusion transformer with decoupled flow timesteps."
+    },
+    "2612.00289": {
+      "title": "Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene",
+      "short": "Proxy2Policy",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "reappearances": [],
+      "note": "Brief: SUSTech & Samsung Robotics eXperience; decouples single-image demo synthesis into VLM-refined 3D physics proxy for trajectories (99% sim replay) and video generation for photorealistic observations (73.8% real-robot success)."
+    },
+    "2612.01180": {
+      "title": "LumiBench: Benchmarking Illumination Robustness in Robotic Manipulation Policies",
+      "short": "LumiBench",
+      "first_seen": "2026-12-03",
+      "digest": "2026-12-03",
+      "content_day": "2026-12-02",
+      "reappearances": [],
+      "note": "Brief: HKUST (Guangzhou); mechanism-organized illumination diagnostic benchmark in RoboTwin 2.0 (10 tasks, 5 policy families) with within-condition severity sweeps and real-robot spot-light validation."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "version": 1
 }
