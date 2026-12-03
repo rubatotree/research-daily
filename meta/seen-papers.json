@@ -4141,9 +4141,99 @@
       "content_day": "2026-12-02",
       "reappearances": [],
       "note": "Brief: HKUST (Guangzhou); mechanism-organized illumination diagnostic benchmark in RoboTwin 2.0 (10 tasks, 5 policy families) with within-condition severity sweeps and real-robot spot-light validation."
+    },
+    "2612.02776": {
+      "title": "HoliLight: Holistic Lighting Understanding, Estimation, and Editing",
+      "short": "HoliLight",
+      "first_seen": "2026-12-04",
+      "digest": "2026-12-04",
+      "content_day": "2026-12-03",
+      "reappearances": [],
+      "note": "Must-read: Université Laval & Adobe Research (cs.GR); unifies ASG light understanding, HDR env-map estimation, and in/out-of-frame relighting via SpheRoPE spherical space and 9-sphere rendering loss."
+    },
+    "2612.03104": {
+      "title": "VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction",
+      "short": "VFOM-GS",
+      "first_seen": "2026-12-04",
+      "digest": "2026-12-04",
+      "content_day": "2026-12-03",
+      "reappearances": [],
+      "note": "Must-read: ECNU, LIGHTSPEED & TUT; analytic Gaussian Fourier opacity maps with per-pixel depth normalization and differentiable dual-pass rendering for relightable 4D smoke (645 FPS on RTX 5060 Ti, UE 5.8 plugin)."
+    },
+    "2612.03164": {
+      "title": "TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering",
+      "short": "TrustGS",
+      "first_seen": "2026-12-04",
+      "digest": "2026-12-04",
+      "content_day": "2026-12-03",
+      "reappearances": [],
+      "note": "Select-read: HKUST (Guangzhou); interprets 3DGS alpha-compositing mixture variance as parameter-free ensemble uncertainty, derives complete transmittance-recursion gradients, and calibrates via stop-gradient heteroscedastic NLL."
+    },
+    "2612.03163": {
+      "title": "CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting",
+      "short": "CalibGS",
+      "first_seen": "2026-12-04",
+      "digest": "2026-12-04",
+      "content_day": "2026-12-03",
+      "reappearances": [],
+      "note": "Select-read: Henan Institute of Science and Technology (WACV 2027); isotonic-calibrated risk three-action densification (propagate / local planar constraint / abstain), cutting sparse DTU Chamfer distance by 31.4%."
+    },
+    "2612.03496": {
+      "title": "EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments",
+      "short": "EPGS-World",
+      "first_seen": "2026-12-04",
+      "digest": "2026-12-04",
+      "content_day": "2026-12-03",
+      "reappearances": [],
+      "note": "Select-read: HKUST & SCUT; unifies rendering and contact on one evolving Gaussian ellipsoid (0.00-0.54 mm median error) with elastic fabric law and windowed multi-GPU MPM achieving RTF 1.04-1.18 on consumer RTX 4090."
+    },
+    "2612.04156": {
+      "title": "SimSure: Towards Behavior Guarantees for Interactive 3D Assets",
+      "short": "SimSure",
+      "first_seen": "2026-12-04",
+      "digest": "2026-12-04",
+      "content_day": "2026-12-03",
+      "reappearances": [],
+      "note": "Brief: TUM (cs.GR); tests 145K public 3D assets in MuJoCo/Newton (36% pass -> 80% after targeted refinement), releasing SimSure-100K and an image-to-3D simulatable articulated asset generator."
+    },
+    "2612.03433": {
+      "title": "SplatAtlas: A Reusable State-Level Benchmark for Gaussian Splatting",
+      "short": "SplatAtlas",
+      "first_seen": "2026-12-04",
+      "digest": "2026-12-04",
+      "content_day": "2026-12-03",
+      "reappearances": [],
+      "note": "Brief: CUG, USTC, ShanghaiTech & HUST; benchmarks 30 Gaussian splatting methods across 31 scenes (930 trained states), revealing method-specific structural representation patterns hidden behind similar NVS scores."
+    },
+    "2612.03233": {
+      "title": "Articulating Static Splats: Skill-Evolving Agents for Parameterized 3DGS via Replay-based Policy Improvement",
+      "short": "ARISE-GS",
+      "first_seen": "2026-12-04",
+      "digest": "2026-12-04",
+      "content_day": "2026-12-03",
+      "reappearances": [],
+      "note": "Brief: UNSW & AIML Adelaide; skill-evolving LLM agents with native 3D structural evaluator and DQN curator converting static 3DGS assets into Part-Joint-Motion parameterized Gaussian assets."
+    },
+    "2612.03734": {
+      "title": "Splagent: 3DGS-Guided Agentic Discovery and Reconstruction of Compositional Indoor Scenes",
+      "short": "Splagent",
+      "first_seen": "2026-12-04",
+      "digest": "2026-12-04",
+      "content_day": "2026-12-03",
+      "reappearances": [],
+      "note": "Brief: Tampere Univ. & NTU; shared-3DGS VLM agentic discovery and measured 3D inventory for compositional indoor object-level reconstruction, improving ScanNet++ small-object recall and geometry."
+    },
+    "2612.03480": {
+      "title": "Cumulative Monte Carlo estimators for Robin boundary conditions",
+      "short": "Cumulative MC Robin BC",
+      "first_seen": "2026-12-04",
+      "digest": "2026-12-04",
+      "content_day": "2026-12-03",
+      "reappearances": [],
+      "note": "Brief: Sorbonne Univ. / CNRS / École Polytechnique (math.NA); multiplicative Feynman-Kac cumulative Monte Carlo estimators for Robin boundary conditions with uniformly bounded cost in the weak-absorption limit."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "version": 1
 }

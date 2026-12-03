@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-04",
+      "content_day": "2026-12-03",
+      "path": "digests/2026-12-04.md",
+      "title": "球面统一框架打通画外光源编辑；解析傅里叶高斯体阴影与消费卡可接触弹塑性物理世界落地",
+      "figs": "digests/2026-12-04/figs/",
+      "subtitle": "统一光源编辑与体阴影高斯"
+    },
+    {
       "date": "2026-12-03",
       "content_day": "2026-12-02",
       "path": "digests/2026-12-03.md",
