@@ -67,6 +67,7 @@
 - **阅读加权（轻 · 2026-10-04）：** notes tip `207a3b2` 校准——3DGS 部件修复在运动学/接触约束与完好参考条件生成上的文献缺口；批渲染（splat 栅格 vs Cycles/EEVEE）数量级对照加固卡点②；SO-101 公开 URDF 作低成本臂运动学入口。细节见 [`interest-notes.md`](./interest-notes.md)；勿复制 notes 正文或私有外推数字。
 - **阅读加权（2026-10-14）：** notes tip `82e3952` 校准——可微路径追踪 × Radiance Cache（Zhang et al. TOG 2026）、高斯光追效率与免排序梯度（GRay / Stoch3DGS）、室内困难场景平面几何先验（PGSR 族）、批渲染光传输复用（残差路径积分 / 控制变量 / 神经缓存）；圈内跟 LLM/Agent 重建 vs 3DGS 讨论。细节见 [`interest-notes.md`](./interest-notes.md)；勿复制 notes 正文、实验指标或投稿排期。
 - **阅读加权（2026-12-02）：** 结合近期精读线索，进一步强化真实场景 3DGS 逆渲染主线下的四个细分切口——高反光/镜面物体几何防塌陷与随机几何表面理论（RGS / Unbiased Depth 2DGS / 随机固体与定向高斯族）、室内显式局部面积发光体与亚秒级 GI 编辑（LiveRelight / GHPT / AEGIR / EAG-PT / IRIS）、物理一致插物与材质正则/SVBRDF 频域不确定性（GraftRay / DiffRegPBIR / SVBRDF Uncertainty / GANG），以及前馈多视角逆渲染对照族（MVInverse / MVID）。细节见 [`interest-notes.md`](./interest-notes.md)。
+- **阅读加权（2026-12-05）：** 结合近期精读线索，将真实场景 3DGS 困难材质几何重建的关注范围从高反光/镜面进一步扩展至**透明/半透明与玻璃器皿表面**（线索：[TSGS](https://arxiv.org/abs/2504.12799)，ACM MM 2025，针对透明度–深度困境提出法线/去高光先验两阶段几何–外观解耦与滑窗首表面深度提取，对照 PGSR / 2DGS / GOF）。细节见 [`interest-notes.md`](./interest-notes.md)。
 - **blog 草稿（勿引用正文）：** 维护者在写 SIGGRAPH Asia 2026 论文笔记 I（`draft: true`，tip 仍 `8d722e0`）。日报只可跟文中已公开的论文本身，不得复述未发布草稿判断。
 
 ## 相关开源（维护者）
