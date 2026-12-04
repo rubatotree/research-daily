@@ -4231,9 +4231,99 @@
       "content_day": "2026-12-03",
       "reappearances": [],
       "note": "Brief: Sorbonne Univ. / CNRS / École Polytechnique (math.NA); multiplicative Feynman-Kac cumulative Monte Carlo estimators for Robin boundary conditions with uniformly bounded cost in the weak-absorption limit."
+    },
+    "2612.06237": {
+      "title": "QAPT: Question-Aware Path Tracing for Vision-Language Models",
+      "short": "QAPT",
+      "first_seen": "2026-12-05",
+      "digest": "2026-12-05",
+      "content_day": "2026-12-04",
+      "reappearances": [],
+      "note": "Must-read: TUM (Jiahui Fan, Matthias Nießner); question-aware path tracing allocating pixels and diffuse/glossy/transmission components + sample-aware VLM achieving ~0.8 spp and ~10 FPS on RTX 4090."
+    },
+    "2612.05662": {
+      "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
+      "short": "CoReSplat",
+      "first_seen": "2026-12-05",
+      "digest": "2026-12-05",
+      "content_day": "2026-12-04",
+      "reappearances": [],
+      "note": "Must-read: Zhejiang University; Angular Coverage Sampling (ACS) + Scene-Ray Geometric Attention (SR-RoPE) for fixed-budget feed-forward 3DGS (+1.19–1.72 dB PSNR on DL3DV)."
+    },
+    "2612.05541": {
+      "title": "EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting",
+      "short": "EGSplat",
+      "first_seen": "2026-12-05",
+      "digest": "2026-12-05",
+      "content_day": "2026-12-04",
+      "reappearances": [],
+      "note": "Select-read: SIAT/UCAS; primitive-level Angular Support Score with post-Adam update gating and support-aware densification/pruning for sparse-view 3DGS."
+    },
+    "2612.06252": {
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "short": "Agentic Data Curation",
+      "first_seen": "2026-12-05",
+      "digest": "2026-12-05",
+      "content_day": "2026-12-04",
+      "reappearances": [],
+      "note": "Select-read: UC Berkeley & NVIDIA; autonomous coding-agent closed loop with node-aligned failure analysis lifting single-task success from 34.5% to 98.0% and boosting SmolVLA / pi0.5."
+    },
+    "2612.06280": {
+      "title": "IPE: Inverse Physics Engine for Video",
+      "short": "IPE",
+      "first_seen": "2026-12-05",
+      "digest": "2026-12-05",
+      "content_day": "2026-12-04",
+      "reappearances": [],
+      "note": "Select-read: TAMU/UT Austin/Stanford/SFU/Abaka AI; feed-forward inverse physics engine via counterfactual video mid-training and precision-weighted latent Bayesian fusion."
+    },
+    "2612.05650": {
+      "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
+      "short": "SmolVLA vs Diffusion Policy",
+      "first_seen": "2026-12-05",
+      "digest": "2026-12-05",
+      "content_day": "2026-12-04",
+      "reappearances": [],
+      "note": "Brief: controlled consumer-GPU PushT study comparing 450M SmolVLA (frozen vs adapted vision encoder) and Diffusion Policy."
+    },
+    "2612.04905": {
+      "title": "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
+      "short": "GAMMA",
+      "first_seen": "2026-12-05",
+      "digest": "2026-12-05",
+      "content_day": "2026-12-04",
+      "reappearances": [],
+      "note": "Brief: Tsinghua & Li Auto (NeurIPS 2026); feed-forward monocular video 4D Gaussian reconstruction within seconds."
+    },
+    "2612.05042": {
+      "title": "Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion",
+      "short": "Objects Have Consequences",
+      "first_seen": "2026-12-05",
+      "digest": "2026-12-05",
+      "content_day": "2026-12-04",
+      "reappearances": [],
+      "note": "Brief: ASU & Amazon; effect-aware layered decomposition separating objects together with cast shadows and reflections."
+    },
+    "2612.06233": {
+      "title": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+      "short": "CADRoom3D",
+      "first_seen": "2026-12-05",
+      "digest": "2026-12-05",
+      "content_day": "2026-12-04",
+      "reappearances": [],
+      "note": "Brief: TUM; feed-forward single-image room planes and CAD object retrieval/pose alignment in 63 ms."
+    },
+    "2612.06199": {
+      "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+      "short": "Toccata",
+      "first_seen": "2026-12-05",
+      "digest": "2026-12-05",
+      "content_day": "2026-12-04",
+      "reappearances": [],
+      "note": "Brief: UMD/NUS/EIT; generalist dexterous hand-object tracking via smoothed contact-wrench world-model gradients (28x less compute than PPO)."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "version": 1
 }

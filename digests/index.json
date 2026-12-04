@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-05",
+      "content_day": "2026-12-04",
+      "path": "digests/2026-12-05.md",
+      "title": "0.8 spp 按问路径追踪打通 10 FPS 具身 VLM 闭环；角隙前馈与证据门控双向稳住稀疏 3DGS，编码智能体闭环将策略成功率推至 98%",
+      "figs": "digests/2026-12-05/figs/",
+      "subtitle": "按问路径追踪与闭环造数"
+    },
+    {
       "date": "2026-12-04",
       "content_day": "2026-12-03",
       "path": "digests/2026-12-04.md",

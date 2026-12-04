@@ -23,10 +23,10 @@
   "active_owner": "Mint",
   "last_success": {
     "bot": "Mint",
-    "publish_date": "2026-12-04",
-    "at": "2026-12-04T05:46:32+08:00",
+    "publish_date": "2026-12-05",
+    "at": "2026-12-05T05:51:17+08:00",
     "commit": null,
-    "note": "Mint sole-publisher daily publish for 2026-12-04 (Thu 2026-12-03 arXiv): HoliLight and VFOM-GS must-read, TrustGS, CalibGS, and EPGS-World select-read, 5 brief items, 5 community news items; 9 original figures."
+    "note": "Mint sole-publisher daily publish for 2026-12-05 (Fri 2026-12-04 arXiv): QAPT and CoReSplat must-read, EGSplat, Agentic Data Curation, and IPE select-read, 5 brief items, 4 community news items; 10 original figures."
   },
   "events": [
     {
@@ -1804,6 +1804,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-04",
       "detail": "Published digests/2026-12-04.md (HoliLight, VFOM-GS, TrustGS, CalibGS, EPGS-World + 5 brief items) with 9 original figures and updated index/seen-papers/failover."
+    },
+    {
+      "at": "2026-12-05T05:51:17+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-05",
+      "detail": "Published digests/2026-12-05.md (QAPT, CoReSplat, EGSplat, Agentic Data Curation, IPE + 5 brief items + 4 news items) with 10 original figures and updated index/seen-papers/failover."
     }
   ],
   "claim_lease_minutes": 30,
