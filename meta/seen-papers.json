@@ -4190,11 +4190,11 @@
     "2612.04156": {
       "title": "SimSure: Towards Behavior Guarantees for Interactive 3D Assets",
       "short": "SimSure",
-      "first_seen": "2026-12-04",
-      "digest": "2026-12-04",
-      "content_day": "2026-12-03",
+      "first_seen": "2026-12-06",
+      "digest": "2026-12-06",
+      "content_day": "2026-12-05",
       "reappearances": [],
-      "note": "Brief: TUM (cs.GR); tests 145K public 3D assets in MuJoCo/Newton (36% pass -> 80% after targeted refinement), releasing SimSure-100K and an image-to-3D simulatable articulated asset generator."
+      "note": "Select-read: TUM; simulation behavior specification, targeted refinement (36%->80% pass rate), and SimSure-100K verified asset dataset."
     },
     "2612.03433": {
       "title": "SplatAtlas: A Reusable State-Level Benchmark for Gaussian Splatting",
@@ -4217,11 +4217,11 @@
     "2612.03734": {
       "title": "Splagent: 3DGS-Guided Agentic Discovery and Reconstruction of Compositional Indoor Scenes",
       "short": "Splagent",
-      "first_seen": "2026-12-04",
-      "digest": "2026-12-04",
-      "content_day": "2026-12-03",
+      "first_seen": "2026-12-06",
+      "digest": "2026-12-06",
+      "content_day": "2026-12-05",
       "reappearances": [],
-      "note": "Brief: Tampere Univ. & NTU; shared-3DGS VLM agentic discovery and measured 3D inventory for compositional indoor object-level reconstruction, improving ScanNet++ small-object recall and geometry."
+      "note": "Select-read: NTU S-Lab et al.; shared 3DGS-guided VLM agents for compositional indoor object recovery and closed-loop view regeneration."
     },
     "2612.03480": {
       "title": "Cumulative Monte Carlo estimators for Robin boundary conditions",
@@ -4321,9 +4321,81 @@
       "content_day": "2026-12-04",
       "reappearances": [],
       "note": "Brief: UMD/NUS/EIT; generalist dexterous hand-object tracking via smoothed contact-wrench world-model gradients (28x less compute than PPO)."
+    },
+    "2611.33157": {
+      "title": "PointX: Multi-View Consistent Intrinsics by Querying Surface Points",
+      "short": "PointX",
+      "first_seen": "2026-12-06",
+      "digest": "2026-12-06",
+      "content_day": "2026-12-05",
+      "reappearances": [],
+      "note": "Must-read: Adobe Research & Oxford; feed-forward multi-view consistent intrinsics by pooling surface-point tracks once."
+    },
+    "2611.41893": {
+      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "short": "FlowSplat",
+      "first_seen": "2026-12-06",
+      "digest": "2026-12-06",
+      "content_day": "2026-12-05",
+      "reappearances": [],
+      "note": "Must-read: TAU & Google DeepMind; scene-conditioned normalizing flow for variable-budget feed-forward 3DGS allocation without 3D supervision."
+    },
+    "2612.01495": {
+      "title": "PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes",
+      "short": "PhysMap",
+      "first_seen": "2026-12-06",
+      "digest": "2026-12-06",
+      "content_day": "2026-12-05",
+      "reappearances": [],
+      "note": "Select-read: SKKU; 15 FPS online 3DGS SLAM estimating density/Young's modulus/Poisson's ratio with GP active measurement propagation."
+    },
+    "2611.37846": {
+      "title": "Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion",
+      "short": "Intrinsic Layers",
+      "first_seen": "2026-12-06",
+      "digest": "2026-12-06",
+      "content_day": "2026-12-05",
+      "reappearances": [],
+      "note": "Brief: unified amodal layering & intrinsic decomposition supporting transparent/emissive object reinsertion."
+    },
+    "2611.37510": {
+      "title": "Albedo Drift: Measuring the Illumination-Dependent Error of Intrinsic Image Decomposition",
+      "short": "Albedo Drift",
+      "first_seen": "2026-12-06",
+      "digest": "2026-12-06",
+      "content_day": "2026-12-05",
+      "reappearances": [],
+      "note": "Brief: measuring illumination-dependent albedo drift and showing naive cross-lighting consistency loss flattens albedo."
+    },
+    "2612.00753": {
+      "title": "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
+      "short": "InvisiSplat",
+      "first_seen": "2026-12-06",
+      "digest": "2026-12-06",
+      "content_day": "2026-12-05",
+      "reappearances": [],
+      "note": "Brief: NeurIPS 2026; 3D sparse point-cloud latent flow model for sparse-view 3DGS geometry & appearance completion."
+    },
+    "2612.04098": {
+      "title": "U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting",
+      "short": "U-MVP",
+      "first_seen": "2026-12-06",
+      "digest": "2026-12-06",
+      "content_day": "2026-12-05",
+      "reappearances": [],
+      "note": "Brief: NeurIPS 2026; U-shaped multi-view transformer decoupling per-frame encoding and cross-view decoding for feed-forward 3DGS."
+    },
+    "2611.39035": {
+      "title": "Reconstructing High-Fidelity 3D Part Assemblies via Gaussian Splatting",
+      "short": "AssemblyGS",
+      "first_seen": "2026-12-06",
+      "digest": "2026-12-06",
+      "content_day": "2026-12-05",
+      "reappearances": [],
+      "note": "Brief: Gaussian Assembly Tree (GAT) reconstructing 3D part assemblies and kinematics from demonstration videos."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "version": 1
 }

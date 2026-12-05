@@ -22,11 +22,9 @@
   ],
   "active_owner": "Mint",
   "last_success": {
+    "date": "2026-12-06",
     "bot": "Mint",
-    "publish_date": "2026-12-05",
-    "at": "2026-12-05T05:51:17+08:00",
-    "commit": null,
-    "note": "Mint sole-publisher daily publish for 2026-12-05 (Fri 2026-12-04 arXiv): QAPT and CoReSplat must-read, EGSplat, Agentic Data Curation, and IPE select-read, 5 brief items, 4 community news items; 10 original figures."
+    "at": "2026-12-06T05:38:52+08:00"
   },
   "events": [
     {
@@ -1811,6 +1809,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-05",
       "detail": "Published digests/2026-12-05.md (QAPT, CoReSplat, EGSplat, Agentic Data Curation, IPE + 5 brief items + 4 news items) with 10 original figures and updated index/seen-papers/failover."
+    },
+    {
+      "at": "2026-12-06T05:38:52+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-06",
+      "detail": "Published digests/2026-12-06.md (PointX, FlowSplat, Splagent, PhysMap, SimSure + 5 brief items + 4 news items) with 9 original figures and updated index/seen-papers/failover."
     }
   ],
   "claim_lease_minutes": 30,

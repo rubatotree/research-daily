@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-06",
+      "content_day": "2026-12-05",
+      "path": "digests/2026-12-06.md",
+      "title": "表面点池化根治多视角本征跳变，归一化流解耦前馈 3DGS 预算；3DGS 驱动智能体室内拆建、在线物理建图与十万级仿真行为质检",
+      "figs": "digests/2026-12-06/figs/",
+      "subtitle": "表面点本征与流式高斯分配"
+    },
+    {
       "date": "2026-12-05",
       "content_day": "2026-12-04",
       "path": "digests/2026-12-05.md",
