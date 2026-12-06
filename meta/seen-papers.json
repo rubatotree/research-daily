@@ -4393,9 +4393,90 @@
       "content_day": "2026-12-05",
       "reappearances": [],
       "note": "Brief: Gaussian Assembly Tree (GAT) reconstructing 3D part assemblies and kinematics from demonstration videos."
+    },
+    "2601.18336": {
+      "title": "PPISP: Physically-Plausible Compensation and Control of Photometric Variations in Radiance Field Reconstruction",
+      "short": "PPISP",
+      "first_seen": "2026-12-07",
+      "digest": "2026-12-07",
+      "content_day": "2026-12-06",
+      "reappearances": [],
+      "note": "Must-read (from 2026-12-07 notes calibration): differentiable 4-stage physical ISP (exposure, chromatic vignetting, white-balance homography, piecewise-power CRF) + novel-view controller for 3DGS/3DGUT."
+    },
+    "2612.03196": {
+      "title": "LoopT3: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction",
+      "short": "LoopT3",
+      "first_seen": "2026-12-07",
+      "digest": "2026-12-07",
+      "content_day": "2026-12-06",
+      "reappearances": [],
+      "note": "Must-read: linear-time looped TTT neural optimizer reusing fast weights with leave-one-view rendering residuals, surpassing 3DGS/Scaffold-GS at 64 views (>30x faster)."
+    },
+    "2611.40149": {
+      "title": "UniHDR: Universal HDR Reconstruction from a Single Image",
+      "short": "UniHDR",
+      "first_seen": "2026-12-07",
+      "digest": "2026-12-07",
+      "content_day": "2026-12-06",
+      "reappearances": [],
+      "note": "Recommended: single diffusion transformer for perspective & 360 panorama HDR with noise-adaptive anchoring on unclipped pixels and 2-step self-extracted inverse CRF."
+    },
+    "2612.06147": {
+      "title": "LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts",
+      "short": "LoopEngine",
+      "first_seen": "2026-12-07",
+      "digest": "2026-12-07",
+      "content_day": "2026-12-06",
+      "reappearances": [],
+      "note": "Recommended: binary-outcome recursive post-training combining success self-imitation and cross-round group-relative feedback via flow-matching ratio proxy."
+    },
+    "2612.03423": {
+      "title": "iPAD: Intrinsic Harmonization with Physically Anchored Diffusion for Realistic Image Compositing",
+      "short": "iPAD",
+      "first_seen": "2026-12-07",
+      "digest": "2026-12-07",
+      "content_day": "2026-12-06",
+      "reappearances": [],
+      "note": "Brief: physically anchored diffusion jointly resolving foreground relighting and geometry-consistent cast shadows."
+    },
+    "2612.05606": {
+      "title": "TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation",
+      "short": "TopoRefine",
+      "first_seen": "2026-12-07",
+      "digest": "2026-12-07",
+      "content_day": "2026-12-06",
+      "reappearances": [],
+      "note": "Brief: geometry-guided joint vertex and connectivity refinement for native 3D mesh generation."
+    },
+    "2612.05635": {
+      "title": "Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements",
+      "short": "Fail Between Contacts",
+      "first_seen": "2026-12-07",
+      "digest": "2026-12-07",
+      "content_day": "2026-12-06",
+      "reappearances": [],
+      "note": "Brief: diagnostic study across 784 policies showing 74-95% of imitation failures occur between contacts rather than at contact."
+    },
+    "2612.06308": {
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "short": "VLA Introspective Failure",
+      "first_seen": "2026-12-07",
+      "digest": "2026-12-07",
+      "content_day": "2026-12-06",
+      "reappearances": [],
+      "note": "Brief: leveraging internal attention, value vectors, and hidden-state dynamics for early VLA failure prediction."
+    },
+    "2612.03474": {
+      "title": "GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization",
+      "short": "GLOSS-Relight",
+      "first_seen": "2026-12-07",
+      "digest": "2026-12-07",
+      "content_day": "2026-12-06",
+      "reappearances": [],
+      "note": "Brief: text-guided one-step video relighting with geometry-anchored lighting conditioning and source-guided temporal stabilization."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "version": 1
 }

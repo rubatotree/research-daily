@@ -22,9 +22,9 @@
   ],
   "active_owner": "Mint",
   "last_success": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "bot": "Mint",
-    "at": "2026-12-06T05:38:52+08:00"
+    "at": "2026-12-07T05:38:15+08:00"
   },
   "events": [
     {
@@ -1816,6 +1816,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-06",
       "detail": "Published digests/2026-12-06.md (PointX, FlowSplat, Splagent, PhysMap, SimSure + 5 brief items + 4 news items) with 9 original figures and updated index/seen-papers/failover."
+    },
+    {
+      "at": "2026-12-07T05:38:15+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-07",
+      "detail": "Single-bot Mint published digests/2026-12-07.md covering 2026-12-06 (PPISP, LoopT3, UniHDR, LoopEngine + 5 briefs + 3 news items, 6 original figures; aligned with 2026-12-07 notes calibration)."
     }
   ],
   "claim_lease_minutes": 30,

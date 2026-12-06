@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-07",
+      "content_day": "2026-12-06",
+      "path": "digests/2026-12-07.md",
+      "title": "可微物理 ISP 剥离随意采集曝光色偏，循环 TTT 神经优化器让前馈 3DGS 首超逐场景优化；单图物理锚定 HDR 恢复与二值成败递归自提升闭环",
+      "figs": "digests/2026-12-07/figs/",
+      "subtitle": "物理ISP校准与循环前馈高斯"
+    },
+    {
       "date": "2026-12-06",
       "content_day": "2026-12-05",
       "path": "digests/2026-12-06.md",
