@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-08",
+      "content_day": "2026-12-07",
+      "path": "digests/2026-12-08.md",
+      "title": "重渲染校准反演视野外光源实现 3DGS 物理插物，高斯水平集行走将无网格 MC PDE 推进至高阶动力学扩散；单卡节俭训练 Frugal-GS 与 9.5M 实时具身策略 LiteVA",
+      "figs": "digests/2026-12-08/figs/",
+      "subtitle": "重渲染校准插物与高斯水平集行走"
+    },
+    {
       "date": "2026-12-07",
       "content_day": "2026-12-06",
       "path": "digests/2026-12-07.md",

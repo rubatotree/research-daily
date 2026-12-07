@@ -4474,9 +4474,90 @@
       "content_day": "2026-12-06",
       "reappearances": [],
       "note": "Brief: text-guided one-step video relighting with geometry-anchored lighting conditioning and source-guided temporal stabilization."
+    },
+    "2603.29209": {
+      "title": "LightHarmony3D: Harmonizing Illumination and Shadows for Physically Based Object Insertion into Gaussian Splatting Scenes",
+      "short": "LightHarmony3D",
+      "first_seen": "2026-12-08",
+      "digest": "2026-12-08",
+      "content_day": "2026-12-07",
+      "reappearances": [],
+      "note": "Must-read: re-rendering lighting calibration with group-scale invariant log residual and near/far transport for physically based object and emitter insertion into 3DGS scenes."
+    },
+    "2612.06344": {
+      "title": "Beyond Spheres and Stars: Unified Gaussian Level-Set Walks for Higher-Order Kinetic Diffusion",
+      "short": "WoGLS / WoGSt",
+      "first_seen": "2026-12-08",
+      "digest": "2026-12-08",
+      "content_day": "2026-12-07",
+      "reappearances": [],
+      "note": "Must-read: Walk on Gaussian Level Sets and Walk on Gaussian Stars extending grid-free Monte Carlo PDE solvers to higher-order kinetic diffusion with BVH-accelerated cubic characteristic intersections."
+    },
+    "2612.06914": {
+      "title": "Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam",
+      "short": "Frugal-GS",
+      "first_seen": "2026-12-08",
+      "digest": "2026-12-08",
+      "content_day": "2026-12-07",
+      "reappearances": [],
+      "note": "Optional-read (AAAI 2027): locality-diversity aware image reordering and attribute-wise sparse Adam (dense geometry, sparse opacity/SH) accelerating CPU-offloaded large-scale 3DGS training on single consumer GPUs."
+    },
+    "2612.07734": {
+      "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+      "short": "LiteVA",
+      "first_seen": "2026-12-08",
+      "digest": "2026-12-08",
+      "content_day": "2026-12-07",
+      "reappearances": [],
+      "note": "Optional-read: 9.54M task-ID conditioned vision-action policy with pretrained ConvNeXt V2 Atto, PrefixMoT, and per-step proprioceptive flow-matching prior running 50-action chunks in 14.2 ms on Jetson AGX Orin."
+    },
+    "2611.32786": {
+      "title": "Simulator-as-Proxy World Model for Robot Manipulation",
+      "short": "SimPWM",
+      "first_seen": "2026-12-08",
+      "digest": "2026-12-08",
+      "content_day": "2026-12-07",
+      "reappearances": [],
+      "note": "Brief: rule-based simulator proxy for manipulation video world models with frozen-object counterfactual diagnostic."
+    },
+    "2612.07225": {
+      "title": "GSteeR: Steering Feed-Forward Gaussian Splatting with Ray-Space Gradient Feedback",
+      "short": "GSteeR",
+      "first_seen": "2026-12-08",
+      "digest": "2026-12-08",
+      "content_day": "2026-12-07",
+      "reappearances": [],
+      "note": "Brief: backbone-agnostic recurrent feed-forward 3DGS refiner in anchor-view ray space."
+    },
+    "2612.06543": {
+      "title": "GraLagGS: Physics-Aware Graph Lagrangian Dynamics for Predictive 3D Gaussian Splatting",
+      "short": "GraLagGS",
+      "first_seen": "2026-12-08",
+      "digest": "2026-12-08",
+      "content_day": "2026-12-07",
+      "reappearances": [],
+      "note": "Brief (WACV 2027): physics-aware graph Lagrangian dynamics for predictive extrapolation in dynamic 3DGS."
+    },
+    "2612.07945": {
+      "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+      "short": "CutTex",
+      "first_seen": "2026-12-08",
+      "digest": "2026-12-08",
+      "content_day": "2026-12-07",
+      "reappearances": [],
+      "note": "Brief: learnable cut lines and virtual heights for sharp UV-free heat kernel surface textures."
+    },
+    "2612.07122": {
+      "title": "Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation",
+      "short": "AP-SysID",
+      "first_seen": "2026-12-08",
+      "digest": "2026-12-08",
+      "content_day": "2026-12-07",
+      "reappearances": [],
+      "note": "Brief: <60K-parameter modular active-probing system identification for friction and planar CoM estimation."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "version": 1
 }
