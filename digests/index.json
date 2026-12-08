@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-09",
+      "content_day": "2026-12-08",
+      "path": "digests/2026-12-09.md",
+      "title": "VLM 语义事实协同物理测量工具攻克室内玻璃与小灯逆渲染，大视差三角化选角与双边 NCC 刷新无先验 3DGS 表面重建；时空三次 B 样条折射光追与 6 GB 显存边缘世界动作模型 EdgeWAM",
+      "figs": "digests/2026-12-09/figs/",
+      "subtitle": "智能体逆渲染与大视差高斯重建"
+    },
+    {
       "date": "2026-12-08",
       "content_day": "2026-12-07",
       "path": "digests/2026-12-08.md",

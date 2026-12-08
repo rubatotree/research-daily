@@ -22,9 +22,11 @@
   ],
   "active_owner": "Mint",
   "last_success": {
-    "date": "2026-12-08",
+    "publish_date": "2026-12-09",
+    "content_day": "2026-12-08",
     "bot": "Mint",
-    "at": "2026-12-08T05:37:12+08:00"
+    "published_at": "2026-12-09T05:38:36+08:00",
+    "digest_path": "digests/2026-12-09.md"
   },
   "events": [
     {
@@ -1830,6 +1832,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-08",
       "detail": "Single-bot Mint published digests/2026-12-08.md covering 2026-12-07 arXiv new listings (LightHarmony3D, WoGLS/WoGSt, Frugal-GS, LiteVA + 5 briefs + 3 news items, 9 original figures)."
+    },
+    {
+      "at": "2026-12-09T05:38:36+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-09",
+      "detail": "Single-bot Mint published digests/2026-12-09.md covering 2026-12-08 arXiv new listings (AIR, TGAM-GS, Eikonal Splines, EdgeWAM + 5 briefs + 4 news items, 8 original figures)."
     }
   ],
   "claim_lease_minutes": 30,

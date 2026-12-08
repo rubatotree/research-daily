@@ -4555,6 +4555,87 @@
       "content_day": "2026-12-07",
       "reappearances": [],
       "note": "Brief: <60K-parameter modular active-probing system identification for friction and planar CoM estimation."
+    },
+    "2612.08726": {
+      "title": "AIR: Agentic Inverse Rendering of Indoor Lighting and Materials",
+      "short": "AIR",
+      "first_seen": "2026-12-09",
+      "digest": "2026-12-09",
+      "content_day": "2026-12-08",
+      "reappearances": [],
+      "note": "Must-read; VLM agent outlines regions/material facts (metal/glass/translucent/uniform) and places lights while Mitsuba 3 + PyTorch measurement tools fit light strengths via indirect-light-anchored uniform regions and closed-form per-texel diffuse; +7.5 dB relighting over FIPT; full HTML/PDF read with Fig. 2 & Fig. 4."
+    },
+    "2612.08286": {
+      "title": "Triangulation-Guided and Adaptive Matching for 3DGS Surface Reconstruction",
+      "short": "TGAM-GS",
+      "first_seen": "2026-12-09",
+      "digest": "2026-12-09",
+      "content_day": "2026-12-08",
+      "reappearances": [],
+      "note": "Must-read; adapts MVS triangulation-angle greedy coverage view selection and wide-to-narrow bilateral NCC window to evolving 3DGS geometry on GGGS; SOTA prior-free surface reconstruction on DTU/TnT/ScanNet++ and improves RaDe-GS & GeoSVR; full HTML/PDF read with Fig. 2 & Fig. 4."
+    },
+    "2612.09289": {
+      "title": "Eikonal Splines: Efficient Inverse Rendering of Time-Varying Refractive Media",
+      "short": "Eikonal Splines",
+      "first_seen": "2026-12-09",
+      "digest": "2026-12-09",
+      "content_day": "2026-12-08",
+      "reappearances": [],
+      "note": "Select-read; spatiotemporal feature planes + fused MLP generate cubic B-spline coefficients for C2-smooth adjoint nonlinear eikonal ray tracing; validated on air/water BOS, shape through moving water, and dynamic GRIN optics; full HTML read with Fig. 2 & Fig. 3."
+    },
+    "2612.08581": {
+      "title": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
+      "short": "EdgeWAM",
+      "first_seen": "2026-12-09",
+      "digest": "2026-12-09",
+      "content_day": "2026-12-08",
+      "reappearances": [],
+      "note": "Select-read; prunes Wan2.2-5B from 30 to 16 DiT blocks at inference, adds GDLM readout, training-only pseudo-RGB pointmap supervision, and FK-aware one-step MLP action decoder; 6.0 GB & 122 ms/chunk on Jetson Orin NX; full HTML read with Fig. 2 & Fig. 5."
+    },
+    "2612.08678": {
+      "title": "Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim",
+      "short": "Harness4D",
+      "first_seen": "2026-12-09",
+      "digest": "2026-12-09",
+      "content_day": "2026-12-08",
+      "reappearances": [],
+      "note": "Brief item; closed-loop agentic monocular video-to-Blender 4D Real2Sim with VGGT-1B/SAM2.1/CoTracker3 and BVH collision/containment verification."
+    },
+    "2612.10270": {
+      "title": "IntrinsicGrid: Fast Material-Aware 3D Intrinsic Decomposition and Editing on Sparse Voxel Grids",
+      "short": "IntrinsicGrid",
+      "first_seen": "2026-12-09",
+      "digest": "2026-12-09",
+      "content_day": "2026-12-08",
+      "reappearances": [],
+      "note": "Brief item; ICASSP 2026 journal extension; network-free sparse voxel grid 3D intrinsic decomposition and direct material/region editing in 3.7-8.9 min."
+    },
+    "2612.08438": {
+      "title": "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
+      "short": "GeoFix",
+      "first_seen": "2026-12-09",
+      "digest": "2026-12-09",
+      "content_day": "2026-12-08",
+      "reappearances": [],
+      "note": "Brief item; refines sparse-view 3DGS renders in the latent space of a multi-view 3D geometric foundation model guided by warped training views."
+    },
+    "2612.10725": {
+      "title": "InRaST: Accelerating Gaussian-Splatting SLAM with In-Rasteriser Second-Order Tracking",
+      "short": "InRaST",
+      "first_seen": "2026-12-09",
+      "digest": "2026-12-09",
+      "content_day": "2026-12-08",
+      "reappearances": [],
+      "note": "Brief item; in-rasterizer Levenberg-Marquardt second-order camera tracking for 2D surfel and 3DGS SLAM without backward passes."
+    },
+    "2612.09540": {
+      "title": "A Crop Is a Camera Change: Auditing Preprocessing-Induced Geometry Drift in Feed-Forward 3D Reconstruction",
+      "short": "A Crop Is a Camera Change",
+      "first_seen": "2026-12-09",
+      "digest": "2026-12-09",
+      "content_day": "2026-12-08",
+      "reappearances": [],
+      "note": "Brief item; 3DV 2027; shows off-center per-view cropping induces 3-5 degree camera orientation drift in feed-forward 3D reconstruction."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
