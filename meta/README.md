@@ -4,7 +4,7 @@
 
 | 文件 | 说明 |
 |------|------|
-| [writing-style-guide.md](./writing-style-guide.md) | **可读性与写作指南**（四层不重复结构、白板讲解法、去翻译腔、Before/After 范例） |
+| [writing-style-guide.md](./writing-style-guide.md) | **可读性与写作指南**（篇幅预算、三层不重复结构、白板讲解法、去翻译腔、Before/After 范例） |
 | [digest-spec.md](./digest-spec.md) | 日报字段、标题栏、锚点、配图与版式规范 |
 | [LONG_TERM_MEMORY.md](./LONG_TERM_MEMORY.md) | 产品长期记忆主文档 |
 | [bot-handoff-prompt.md](./bot-handoff-prompt.md) | 完整接管 / 复现 Prompt（适配任意模型） |

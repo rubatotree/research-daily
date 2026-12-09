@@ -35,7 +35,7 @@
 0. **轻量守卫（所有任务先做）**：读最新 `failover.json`、`digests/index.json`、当日 digest；综合核验今日是否成功。成功则立即结束。
 1. 确认当前名册资格（多 bot 模式下按 v4 协议 CAS claim），通读仓内权威文档（含 `writing-style-guide.md`），核查 `notes` / `blog` / `academic` 近期提交与 `seen-papers.json`。
 2. 扫 arXiv / Ke-Sen / 官方公告 / 社区原帖 / 科技媒体 → 漏斗式策展；精读重点论文全文（HTML/PDF）并下载原论文关键插图。
-3. 按 `writing-style-guide.md` 与 `digest-spec.md` 撰写完整 markdown（四层不重复架构、`### 短名 · Venue/arXiv · 日期`、`<a id="slug"></a>` 锚点、紧贴正文嵌原图与说门道的中文图注、60 秒可读性自检）。
+3. 按 `writing-style-guide.md` 与 `digest-spec.md` 撰写精炼 markdown（全篇 4,000–5,500 汉字、三层不重复架构、`### 短名 · Venue/arXiv · 日期`、`<a id="slug"></a>` 锚点、紧贴正文嵌核心原图与紧凑中文图注、60 秒可读性自检）。
 4. 更新 `seen-papers.json`、`digests/index.json` 与 `failover.json`（`last_success`、`active_owner`、publish event）。
 5. 以最新已验证 `main` 为唯一父提交，将全部产物与状态用一个逻辑 commit 非强制 fast-forward 推送 `main`（Git Author / Committer 统一为维护者 `rubatotree <rubatotree@outlook.com>`，严禁设为 Bot 名或虚构 noreply 邮箱；commit 正文署 `编写：<代号>`）；清理本地临时 clone 与缓存后私聊通知维护者。
 
