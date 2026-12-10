@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-11",
+      "content_day": "2026-12-10",
+      "path": "digests/2026-12-11.md",
+      "title": "AutoLight 用 256 方向实测代理把黑盒引擎变成可微布光器反演原生灯具，BVI 借主导面片哈希残差 SH 场将网格 NVS 均值 LPIPS 压低 16.1%；参考图一步扩散渲染器 RobotDLSS 与真实 ScanNet++ 智能体五维基准 AgentReconArena",
+      "figs": "digests/2026-12-11/figs/",
+      "subtitle": "可微引擎布光与网格残差外观"
+    },
+    {
       "date": "2026-12-10",
       "content_day": "2026-12-09",
       "path": "digests/2026-12-10.md",

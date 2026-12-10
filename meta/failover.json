@@ -22,11 +22,11 @@
   ],
   "active_owner": "Mint",
   "last_success": {
-    "publish_date": "2026-12-10",
-    "content_day": "2026-12-09",
+    "publish_date": "2026-12-11",
+    "content_day": "2026-12-10",
     "bot": "Mint",
-    "published_at": "2026-12-10T14:12:50+08:00",
-    "digest_path": "digests/2026-12-10.md"
+    "published_at": "2026-12-11T05:37:28+08:00",
+    "digest_path": "digests/2026-12-11.md"
   },
   "events": [
     {
@@ -1846,6 +1846,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-10",
       "detail": "Single-bot Mint backfilled digests/2026-12-10.md (first tightened ~4.6k-char edition) after morning upstream outage: Dr.Agent, Sample&Fuse, Evolving Gaussian Subspace, NablaEngine + 4 briefs + 3 news items, 6 original figures."
+    },
+    {
+      "at": "2026-12-11T05:37:28+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-11",
+      "detail": "Single-bot Mint published digests/2026-12-11.md covering 2026-12-10 arXiv listings (AutoLight, BVI, RobotDLSS, AgentReconArena + 4 briefs + 3 news items, 5 original figures)."
     }
   ],
   "claim_lease_minutes": 30,

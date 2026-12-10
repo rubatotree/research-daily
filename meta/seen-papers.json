@@ -4708,9 +4708,81 @@
       "content_day": "2026-12-09",
       "reappearances": [],
       "note": "Brief: University of Bonn; deterministic O(N log^2 N) radiosity with FMM+ACA and provably mesh-uniform convergent negative-light occlusion."
+    },
+    "2612.12511": {
+      "title": "AutoLight: Automating Scene Lighting from a Single Target Image",
+      "short": "AutoLight",
+      "first_seen": "2026-12-11",
+      "digest": "2026-12-11",
+      "content_day": "2026-12-10",
+      "reappearances": [],
+      "note": "Must-read: HKUST & LIGHTSPEED & HUST & Tsinghua; 256-basis measured differentiable proxy in display space + interleaved insertion/refinement/reduction to recover native Unity/UE lights from a single target image."
+    },
+    "2612.14535": {
+      "title": "Beyond Vertex Interpolation: Mesh-Coupled Residual Appearance for Novel View Synthesis",
+      "short": "BVI",
+      "first_seen": "2026-12-11",
+      "digest": "2026-12-11",
+      "content_day": "2026-12-10",
+      "reappearances": [],
+      "note": "Must-read: Shanghai University & Tsinghua SIGS; dominant alpha-weight triangle barycentric addressing + Instant-NGP residual degree-3 SH field on connected MeshSplatting meshes (-16.1% mean LPIPS)."
+    },
+    "2612.14021": {
+      "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+      "short": "RobotDLSS",
+      "first_seen": "2026-12-11",
+      "digest": "2026-12-11",
+      "content_day": "2026-12-10",
+      "reappearances": [],
+      "note": "Select-read: AI2 & UTN & Stanford & NUS; reference-conditioned VGGT-style backbone with ray/instance attention modulation + one-step FLUX.2 LoRA rendering head at 14.5 FPS on H100."
+    },
+    "2612.15179": {
+      "title": "AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction",
+      "short": "AgentReconArena",
+      "first_seen": "2026-12-11",
+      "digest": "2026-12-11",
+      "content_day": "2026-12-10",
+      "reappearances": [],
+      "note": "Select-read: TUM & AUDI & UVA; 5-aspect real ScanNet++ benchmark with 3D GT and MuJoCo stability + controlled ablation of 21 reusable agent harness components."
+    },
+    "2612.13621": {
+      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+      "short": "SimNet++",
+      "first_seen": "2026-12-11",
+      "digest": "2026-12-11",
+      "content_day": "2026-12-10",
+      "reappearances": [],
+      "note": "Brief: TUM; 1,006 ScanNet++ scenes reconstructed as physically interactive part-based scene programs with articulation and material annotations."
+    },
+    "2612.15485": {
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "short": "DiFF3R",
+      "first_seen": "2026-12-11",
+      "digest": "2026-12-11",
+      "content_day": "2026-12-10",
+      "reappearances": [],
+      "note": "Brief: KAIST & POSTECH; mask-free distractor localization via frozen Depth Anything features and cross-view feature completion for feed-forward 3D reconstruction."
+    },
+    "2612.12680": {
+      "title": "GS-Filter: Neural Filtering for Anti-Aliased 3D Gaussian Splatting",
+      "short": "GS-Filter",
+      "first_seen": "2026-12-11",
+      "digest": "2026-12-11",
+      "content_day": "2026-12-10",
+      "reappearances": [],
+      "note": "Brief: Nanjing University; lightweight plug-and-play screen-space neural residual filter using RGB, depth, and entropy maps for anti-aliased 3DGS."
+    },
+    "2612.15426": {
+      "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "short": "Conformal 3DGS",
+      "first_seen": "2026-12-11",
+      "digest": "2026-12-11",
+      "content_day": "2026-12-10",
+      "reappearances": [],
+      "note": "Brief: distribution-free conformal prediction uncertainty calibration for 3DGS under sparse views and occlusions with public code."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "version": 1
 }
