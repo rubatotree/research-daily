@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-10",
+      "content_day": "2026-12-09",
+      "path": "digests/2026-12-10.md",
+      "title": "Dr.Agent 用可微路径追踪牵手 VLM 攻克实拍室内逆渲染，Sample&Fuse 借逐射线权重深度分布零幻觉救回前馈 3DGS 4K 细节；自适应高斯子空间提速可变形物理反演与 GPU 凸软接触引擎 NablaEngine",
+      "figs": "digests/2026-12-10/figs/",
+      "subtitle": "可微光追智能体与深度分布融合"
+    },
+    {
       "date": "2026-12-09",
       "content_day": "2026-12-08",
       "path": "digests/2026-12-09.md",

@@ -4636,9 +4636,81 @@
       "content_day": "2026-12-08",
       "reappearances": [],
       "note": "Brief item; 3DV 2027; shows off-center per-view cropping induces 3-5 degree camera orientation drift in feed-forward 3D reconstruction."
+    },
+    "2612.14084": {
+      "title": "Dr.Agent: Agentic Scene Reconstruction Using Differentiable Rendering",
+      "short": "Dr.Agent",
+      "first_seen": "2026-12-10",
+      "digest": "2026-12-10",
+      "content_day": "2026-12-09",
+      "reappearances": [],
+      "note": "Must-read: UIUC & NVIDIA Research; Coordinator/Specialist/Reviewer VLM agents author differentiable Blender shape/shader programs while Falcor2+PSDR path tracer fits continuous params and returns residuals/gradients/template feedback."
+    },
+    "2612.13496": {
+      "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
+      "short": "Sample&Fuse",
+      "first_seen": "2026-12-10",
+      "digest": "2026-12-10",
+      "content_day": "2026-12-09",
+      "reappearances": [],
+      "note": "Must-read: Amazon Prime Video & Hebrew Univ.; samples nearby input views at quantiles of frozen 3DGS per-ray alpha compositing weight distributions and learns convex fusion + bounded correction, plug-and-play across backbones up to 4K."
+    },
+    "2612.14247": {
+      "title": "Evolving Gaussian Subspace: Physics-Based Deformation Reconstruction with Adaptive Skinning Weights",
+      "short": "Evolving Gaussian Subspace",
+      "first_seen": "2026-12-10",
+      "digest": "2026-12-10",
+      "content_day": "2026-12-09",
+      "reappearances": [],
+      "note": "Select-read: UTokyo/CMU/Genesis AI/Science Tokyo; per-frame adaptive log-covariance Gaussian skinning subspace + frozen reduced implicit adjoint material ID (~30x faster than FEM, zero-refit FEM transfer, PokeRTrace benchmark)."
+    },
+    "2612.14423": {
+      "title": "NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics",
+      "short": "NablaEngine",
+      "first_seen": "2026-12-10",
+      "digest": "2026-12-10",
+      "content_day": "2026-12-09",
+      "reappearances": [],
+      "note": "Select-read: UC Davis & UIUC; GPU MuJoCo-aligned convex soft-contact engine with one-warp-per-world forward, converged-point implicit adjoint reusing Cholesky factors, bitwise collision replay, and stiffness boundary study."
+    },
+    "2612.14445": {
+      "title": "Artisan3D: Reconstructing 3D Indoor Scenes with Agents that Disambiguate Geometry, Materials, and Lighting",
+      "short": "Artisan3D",
+      "first_seen": "2026-12-10",
+      "digest": "2026-12-10",
+      "content_day": "2026-12-09",
+      "reappearances": [],
+      "note": "Brief: UCSD & POSTECH; measurement-driven adaptive agentic indoor inverse rendering and ambiguity taxonomy."
+    },
+    "2612.15487": {
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "short": "AHa-3D",
+      "first_seen": "2026-12-10",
+      "digest": "2026-12-10",
+      "content_day": "2026-12-09",
+      "reappearances": [],
+      "note": "Brief: University of Michigan; 3D priority queues, X-Ray depth/edge overlay, and numerical pose/light solvers for GPT-6 Astra Blender Real2Sim."
+    },
+    "2612.15337": {
+      "title": "VolGauss: Learning Compact Gaussian Representations for Interactive Volume Visualization",
+      "short": "VolGauss",
+      "first_seen": "2026-12-10",
+      "digest": "2026-12-10",
+      "content_day": "2026-12-09",
+      "reappearances": [],
+      "note": "Brief: USTC (Ligang Liu group); feed-forward 8,192 compact 3D Gaussians for interactive volume visualization with editable transfer functions (~52 ms)."
+    },
+    "2612.14693": {
+      "title": "A N log^2 N Radiosity Method for Global Illumination with Provably Convergent Negative-Light Occlusion",
+      "short": "N log^2 N Radiosity",
+      "first_seen": "2026-12-10",
+      "digest": "2026-12-10",
+      "content_day": "2026-12-09",
+      "reappearances": [],
+      "note": "Brief: University of Bonn; deterministic O(N log^2 N) radiosity with FMM+ACA and provably mesh-uniform convergent negative-light occlusion."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "version": 1
 }

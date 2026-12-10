@@ -22,11 +22,11 @@
   ],
   "active_owner": "Mint",
   "last_success": {
-    "publish_date": "2026-12-09",
-    "content_day": "2026-12-08",
+    "publish_date": "2026-12-10",
+    "content_day": "2026-12-09",
     "bot": "Mint",
-    "published_at": "2026-12-09T05:38:36+08:00",
-    "digest_path": "digests/2026-12-09.md"
+    "published_at": "2026-12-10T14:12:50+08:00",
+    "digest_path": "digests/2026-12-10.md"
   },
   "events": [
     {
@@ -1839,6 +1839,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-09",
       "detail": "Single-bot Mint published digests/2026-12-09.md covering 2026-12-08 arXiv new listings (AIR, TGAM-GS, Eikonal Splines, EdgeWAM + 5 briefs + 4 news items, 8 original figures)."
+    },
+    {
+      "at": "2026-12-10T14:12:50+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-10",
+      "detail": "Single-bot Mint backfilled digests/2026-12-10.md (first tightened ~4.6k-char edition) after morning upstream outage: Dr.Agent, Sample&Fuse, Evolving Gaussian Subspace, NablaEngine + 4 briefs + 3 news items, 6 original figures."
     }
   ],
   "claim_lease_minutes": 30,
