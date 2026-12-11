@@ -4780,9 +4780,81 @@
       "content_day": "2026-12-10",
       "reappearances": [],
       "note": "Brief: distribution-free conformal prediction uncertainty calibration for 3DGS under sparse views and occlusions with public code."
+    },
+    "2612.17345": {
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "short": "VITRO",
+      "first_seen": "2026-12-12",
+      "digest": "2026-12-12",
+      "content_day": "2026-12-11",
+      "reappearances": [],
+      "note": "Must-read: NYCU & Boston University; closed-container refractive 3DGRT with confined participating medium, Refracted Visual Hull, and Ref-IDU diffusion haze removal; extracts objects to 394 FPS and halves Chamfer distance."
+    },
+    "2612.16139": {
+      "title": "MirR3R: Enabling Mirror Reflection Understanding in Feed-Forward 3D Reconstruction",
+      "short": "MirR3R",
+      "first_seen": "2026-12-12",
+      "digest": "2026-12-12",
+      "content_day": "2026-12-11",
+      "reappearances": [],
+      "note": "Must-read: Stony Brook University; plug-and-play two-pass inference (original for transmitted, mirror-masked for mirror plane) recovering reflected 3D geometry analytically across MoGe-2/MASt3R/pi3 with MirRooms-Syn & MirRooms-Real."
+    },
+    "2612.16948": {
+      "title": "MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing",
+      "short": "MoG",
+      "first_seen": "2026-12-12",
+      "digest": "2026-12-12",
+      "content_day": "2026-12-11",
+      "reappearances": [],
+      "note": "Optional: SJTU & Shanghai Qi Zhi Institute; 16-byte per-Gaussian view-aware dynamic routing with STE and on-demand attribute loading achieving 2.59x speedup and 43% GPU memory on RTX 3090."
+    },
+    "2612.16566": {
+      "title": "PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery",
+      "short": "PhysCoder",
+      "first_seen": "2026-12-12",
+      "digest": "2026-12-12",
+      "content_day": "2026-12-11",
+      "reappearances": [],
+      "note": "Optional: University of Bristol & University of Oxford; coding agent searches over structured reconstruction algorithm graphs with fine-grained numerical feedback and node memory caching for monocular video-to-simulation."
+    },
+    "2612.16464": {
+      "title": "AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning",
+      "short": "AssetWeave",
+      "first_seen": "2026-12-12",
+      "digest": "2026-12-12",
+      "content_day": "2026-12-11",
+      "reappearances": [],
+      "note": "Brief: HUST & Geely; closes asset-to-data loop for contact-rich manipulation via parameterized physical experiments, decoupled tactile rendering (TacForge), and adaptive sampling (WeaveLab)."
+    },
+    "2612.16913": {
+      "title": "SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes",
+      "short": "SculptGS",
+      "first_seen": "2026-12-12",
+      "digest": "2026-12-12",
+      "content_day": "2026-12-11",
+      "reappearances": [],
+      "note": "Brief: translates 2D-prior-guided 3DGS appearance edits into explicit geometric sculpting and refined meshes for game assets and 3D printing."
+    },
+    "2612.17335": {
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "short": "ReMemSplat",
+      "first_seen": "2026-12-12",
+      "digest": "2026-12-12",
+      "content_day": "2026-12-11",
+      "reappearances": [],
+      "note": "Brief: KAIST, ETH Zurich & Sony; query-based streaming feed-forward 3DGS with dual spatial Gaussian and token memories to avoid overlapping-chunk redundancy."
+    },
+    "2612.16584": {
+      "title": "Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware",
+      "short": "ASRC",
+      "first_seen": "2026-12-12",
+      "digest": "2026-12-12",
+      "content_day": "2026-12-11",
+      "reappearances": [],
+      "note": "Brief: asynchronous sim-real co-training decoupling slow/interrupted single-robot physical collection from parallel simulation rollouts and on-policy PPO optimization."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "version": 1
 }

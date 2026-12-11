@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-12",
+      "content_day": "2026-12-11",
+      "path": "digests/2026-12-12.md",
+      "title": "VITRO 以封闭容器折射高斯光追与折射视觉壳提取液封标本并达 394 FPS，MirR3R 免改架构两遍前向推理将真实镜面深度误差压低 60–84%；16 字节视角动态路由 MoG 与编码智能体算法发现 PhysCoder",
+      "figs": "digests/2026-12-12/figs/",
+      "subtitle": "折射光追提取与镜面两遍前馈"
+    },
+    {
       "date": "2026-12-11",
       "content_day": "2026-12-10",
       "path": "digests/2026-12-11.md",
