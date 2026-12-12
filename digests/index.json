@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-13",
+      "content_day": "2026-12-12",
+      "path": "digests/2026-12-13.md",
+      "title": "UDH 以跨视角高斯不确定性与双随机深度假设将稀疏表面 F1 相对 PGSR 再提超 20%，PhysDuo 拆解自运动与动量守恒成对接触零样本模拟 1,219 刚体碰撞；1.2 秒前馈背面编辑 VersoGS 与单 token 边缘多视角 EE-VLA",
+      "figs": "digests/2026-12-13/figs/",
+      "subtitle": "稀疏高斯假设与组合刚体仿真"
+    },
+    {
       "date": "2026-12-12",
       "content_day": "2026-12-11",
       "path": "digests/2026-12-12.md",

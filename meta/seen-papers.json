@@ -4852,9 +4852,81 @@
       "content_day": "2026-12-11",
       "reappearances": [],
       "note": "Brief: asynchronous sim-real co-training decoupling slow/interrupted single-robot physical collection from parallel simulation rollouts and on-policy PPO optimization."
+    },
+    "2612.15805": {
+      "title": "UDH: Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting",
+      "short": "UDH",
+      "first_seen": "2026-12-13",
+      "digest": "2026-12-13",
+      "content_day": "2026-12-12",
+      "reappearances": [],
+      "note": "Must-read: Stevens Institute of Technology; aggregates VCURF uncertainty per Gaussian and runs uncertainty-guided randomized pixel/splat sampling with homography NCC depth hypotheses to escape sparse-view 3DGS local minima (+20% F1 over PGSR on TnT)."
+    },
+    "2612.16958": {
+      "title": "PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation",
+      "short": "PhysDuo",
+      "first_seen": "2026-12-13",
+      "digest": "2026-12-13",
+      "content_day": "2026-12-12",
+      "reappearances": [],
+      "note": "Must-read: UPenn & University of Utah; decomposes multi-object rigid dynamics into timestep-conditioned flow-matching self-dynamics and mass-weighted momentum-projected pairwise contact responses, generalizing zero-shot to 1,219 objects."
+    },
+    "2612.02267": {
+      "title": "VersoGS: Editing the Hidden Side of a 3D Gaussian Scene from a Single Image",
+      "short": "VersoGS",
+      "first_seen": "2026-12-13",
+      "digest": "2026-12-13",
+      "content_day": "2026-12-12",
+      "reappearances": [],
+      "note": "Optional read: University of Sydney; uses unchanged pixels as negative seeds for 3-stage feed-forward 3DGS editing (1.2s per edit after encoding, +3.7 dB PSNR on VersoBench, code released)."
+    },
+    "2612.15996": {
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "short": "EE-VLA",
+      "first_seen": "2026-12-13",
+      "digest": "2026-12-13",
+      "content_day": "2026-12-12",
+      "reappearances": [],
+      "note": "Optional read: Meta Reality Labs & UCLA; bypasses the large VLM for auxiliary cameras using lightweight DINOv3 single-CLS-token edge experts injected at the action head (+25.0% vs +214.5% 5-cam FLOPs, 2.61x Orin speedup)."
+    },
+    "2612.17132": {
+      "title": "Real-Time VLAs with World Model Foresight",
+      "short": "WM4VLA",
+      "first_seen": "2026-12-13",
+      "digest": "2026-12-13",
+      "content_day": "2026-12-12",
+      "reappearances": [],
+      "note": "Brief: horizon-conditioned world model directly forecasts execution-time observations for asynchronous VLA chunking, accelerated from 4.18s to 31.3ms on a single RTX 4090."
+    },
+    "2612.12666": {
+      "title": "Compressing the Compression: Byte-Compressible Feature Grids for Neural Texture Compression",
+      "short": "BC-NTC",
+      "first_seen": "2026-12-13",
+      "digest": "2026-12-13",
+      "content_day": "2026-12-12",
+      "reappearances": [],
+      "note": "Brief: Nanjing University; byte-compressible feature grids for PBR neural texture compression targeting BC7 streaming and Oodle Kraken lossless compression."
+    },
+    "2612.16687": {
+      "title": "Lifting 2D Stylizers to 3D: Plug-and-Play Style Transfer for Gaussian Splatting",
+      "short": "StyleLift3D",
+      "first_seen": "2026-12-13",
+      "digest": "2026-12-13",
+      "content_day": "2026-12-12",
+      "reappearances": [],
+      "note": "Brief: USTC (Ligang Liu group); plug-and-play single-forward 3DGS style transfer lifting arbitrary 2D stylizers via geometry-aligned lifting and octree-local cross-attention."
+    },
+    "2612.17181": {
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "short": "3D Coding",
+      "first_seen": "2026-12-13",
+      "digest": "2026-12-13",
+      "content_day": "2026-12-12",
+      "reappearances": [],
+      "note": "Brief: 115-page survey unifying parametric CAD, procedural geometry, shaders, articulated physics, and interactive scene scripts as executable 3D programs."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "version": 1
 }
