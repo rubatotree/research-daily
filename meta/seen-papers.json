@@ -4924,9 +4924,81 @@
       "content_day": "2026-12-12",
       "reappearances": [],
       "note": "Brief: 115-page survey unifying parametric CAD, procedural geometry, shaders, articulated physics, and interactive scene scripts as executable 3D programs."
+    },
+    "2612.07147": {
+      "title": "RIM-Hash: Retrievable Information Maximization Based Multiresolution Hash Encoding for Efficient Signal Fitting",
+      "short": "RIM-Hash",
+      "first_seen": "2026-12-14",
+      "digest": "2026-12-14",
+      "content_day": "2026-12-13",
+      "reappearances": [],
+      "note": "Must-read: formulates multiresolution hash-grid layout as Retrievable Information Maximization under a Poisson collision-erasure surrogate with DP resolution scheduling and block-wise soft gating; matches gigapixel SOTA with 11.43% params and saves 17.3% params on 3D SDF."
+    },
+    "2612.16209": {
+      "title": "Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting",
+      "short": "Splat2View",
+      "first_seen": "2026-12-14",
+      "digest": "2026-12-14",
+      "content_day": "2026-12-13",
+      "reappearances": [],
+      "note": "Must-read: feed-forward Viewpoint Utility Field from optimized 3DGS without training images/poses via TraceNet (observation traces) and IconNet (VLM representativeness distilled to degree-2 SH), cutting trajectory memory by 37x."
+    },
+    "2612.16838": {
+      "title": "TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video",
+      "short": "TimeResGS",
+      "first_seen": "2026-12-14",
+      "digest": "2026-12-14",
+      "content_day": "2026-12-13",
+      "reappearances": [],
+      "note": "Optional-read: Tsinghua / CIOMP; temporally local canonical anchors, HexPlane nonlinear motion field, and compactly supported Beta-kernel temporal visibility for arbitrary sub-frame 4DGS volumetric video resampling."
+    },
+    "2612.14407": {
+      "title": "Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers",
+      "short": "PAD",
+      "first_seen": "2026-12-14",
+      "digest": "2026-12-14",
+      "content_day": "2026-12-13",
+      "reappearances": [],
+      "note": "Optional-read: NVIDIA; teacher-agnostic VLA on-policy distillation using only black-box physical action chunks normalized by student statistics, lifting vanilla pi0.5 from 0.2% to 91.9% on LIBERO-Long across heterogeneous teachers."
+    },
+    "2612.11164": {
+      "title": "TaskPart: Downstream-Oriented Part Decomposition of 3D Assets",
+      "short": "TaskPart",
+      "first_seen": "2026-12-14",
+      "digest": "2026-12-14",
+      "content_day": "2026-12-13",
+      "reappearances": [],
+      "note": "Brief: task-conditioned decomposition of fused generated 3D assets into named parts with hidden interior completion (TexFuse + PartFill) for articulation, rigging, and 3D printing."
+    },
+    "2612.11034": {
+      "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
+      "short": "VibeShaping",
+      "first_seen": "2026-12-14",
+      "digest": "2026-12-14",
+      "content_day": "2026-12-13",
+      "reappearances": [],
+      "note": "Brief: PolyU (Bo Yang group); resolves visual alignment vs physical interpenetration/stability dilemma in single-image compositional 3D scene reconstruction via causal scene anchoring and in-scene geometric shaping."
+    },
+    "2612.14840": {
+      "title": "DUO: Detailing Unknown Objects via Active Mapping on Online Semantic Gaussian Splatting",
+      "short": "DUO",
+      "first_seen": "2026-12-14",
+      "digest": "2026-12-14",
+      "content_day": "2026-12-13",
+      "reappearances": [],
+      "note": "Brief: Sapienza University of Rome; online semantic 3DGS active mapping using multi-view semantic lifting and Gaussian painting to score candidate viewpoints for detailing unknown objects."
+    },
+    "2612.14294": {
+      "title": "The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real",
+      "short": "Wearable-Free Human Real2Sim2Real",
+      "first_seen": "2026-12-14",
+      "digest": "2026-12-14",
+      "content_day": "2026-12-13",
+      "reappearances": [],
+      "note": "Brief: Affordance Inc.; multi-camera wearable-free capture of multi-human interaction reconstructing rendered first-person views for all participants and digital-twin Unitree G1 HRI data."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "version": 1
 }

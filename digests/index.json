@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-14",
+      "content_day": "2026-12-13",
+      "path": "digests/2026-12-14.md",
+      "title": "RIM-Hash 以泊松碰撞–擦除可检索信息最大化重写多分辨率哈希布局用 11.43% 参数打平巨像素 SOTA，Splat2View 免训练图前馈推理 3DGS 连续视角效用场；紧支集 Beta 核 4DGS 重采样 TimeResGS 与黑盒异构 VLA 蒸馏 PAD",
+      "figs": "digests/2026-12-14/figs/",
+      "subtitle": "神经场信息哈希与3DGS视角效用"
+    },
+    {
       "date": "2026-12-13",
       "content_day": "2026-12-12",
       "path": "digests/2026-12-13.md",

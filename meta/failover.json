@@ -22,11 +22,11 @@
   ],
   "active_owner": "Mint",
   "last_success": {
-    "publish_date": "2026-12-13",
-    "content_day": "2026-12-12",
+    "publish_date": "2026-12-14",
+    "content_day": "2026-12-13",
     "bot": "Mint",
-    "published_at": "2026-12-13T05:37:00+08:00",
-    "digest_path": "digests/2026-12-13.md"
+    "published_at": "2026-12-14T05:37:18+08:00",
+    "digest_path": "digests/2026-12-14.md"
   },
   "events": [
     {
@@ -1867,6 +1867,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-13",
       "detail": "Single-bot Mint published digests/2026-12-13.md (weekend cross-category unseen December scan: UDH, PhysDuo, VersoGS, EE-VLA + 4 briefs + 2 news items, 4 original figures)."
+    },
+    {
+      "at": "2026-12-14T05:37:18+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-14",
+      "detail": "Single-bot Mint published digests/2026-12-14.md (pre-announcement Monday cross-category unseen December scan: RIM-Hash, Splat2View, TimeResGS, PAD + 4 briefs + 2 news items, 4 original figures)."
     }
   ],
   "claim_lease_minutes": 30,
