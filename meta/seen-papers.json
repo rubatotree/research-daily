@@ -4996,9 +4996,81 @@
       "content_day": "2026-12-13",
       "reappearances": [],
       "note": "Brief: Affordance Inc.; multi-camera wearable-free capture of multi-human interaction reconstructing rendered first-person views for all participants and digital-twin Unitree G1 HRI data."
+    },
+    "2612.18122": {
+      "title": "Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting",
+      "short": "ProbProj",
+      "first_seen": "2026-12-15",
+      "digest": "2026-12-15",
+      "content_day": "2026-12-14",
+      "reappearances": [],
+      "note": "Must-read: Moore Threads AI; models learnable camera pose covariance propagated via projection Jacobian into closed-form marginalized Gaussian splat coverage, adapting smoothing automatically for large pose errors and motion blur."
+    },
+    "2612.17945": {
+      "title": "Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction",
+      "short": "Look Again",
+      "first_seen": "2026-12-15",
+      "digest": "2026-12-15",
+      "content_day": "2026-12-14",
+      "reappearances": [],
+      "note": "Must-read: University of Waterloo, SYSU, ECNU; lifts frozen DINOv3 descriptors via hard 2DGS ownership to jointly predict 3D primitive probabilities and dense 2D masks, paired with a visual agent that inspects cameras and issues GT-free primitive-anchored clicks."
+    },
+    "2612.17375": {
+      "title": "Green Reciprocity for Globally Consistent Normal Orientation",
+      "short": "Green Reciprocity",
+      "first_seen": "2026-12-15",
+      "digest": "2026-12-15",
+      "content_day": "2026-12-14",
+      "reappearances": [],
+      "note": "Optional: Zuoqiang Shi (Tsinghua YMSC / BIMSA); continuous well-posedness theory for global normal orientation via Gauss formula plus weak antisymmetric Green reciprocity, proving L+3 probes suffice for nesting depth L."
+    },
+    "2612.18100": {
+      "title": "EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation",
+      "short": "EgoReal2Sim",
+      "first_seen": "2026-12-15",
+      "digest": "2026-12-15",
+      "content_day": "2026-12-14",
+      "reappearances": [],
+      "note": "Optional: Southeast University, Bosch, Monash University; self-improving Simulation Agent + Verifier + Experience Library + Meta-Agent tool revision generating Newton-scale MANO hand force labels from real captures and text prompts."
+    },
+    "2612.17522": {
+      "title": "What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?",
+      "short": "starRoboEval",
+      "first_seen": "2026-12-15",
+      "digest": "2026-12-15",
+      "content_day": "2026-12-14",
+      "reappearances": [],
+      "note": "Brief: StarVLA Community; isolated remote-service evaluation of GPT-6-Astra across 14 robotics simulation benchmarks without privileged simulator state or benchmark-specific harnesses."
+    },
+    "2612.17894": {
+      "title": "RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation",
+      "short": "RigSplat",
+      "first_seen": "2026-12-15",
+      "digest": "2026-12-15",
+      "content_day": "2026-12-14",
+      "reappearances": [],
+      "note": "Brief: dynamic Gaussian driving simulator jointly refining scene representation and multi-sensor rig calibration across asynchronous camera, lidar, and radar observations."
+    },
+    "2612.18685": {
+      "title": "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+      "short": "Mosaic4D",
+      "first_seen": "2026-12-15",
+      "digest": "2026-12-15",
+      "content_day": "2026-12-14",
+      "reappearances": [],
+      "note": "Brief: TUM (Matthias Nießner group); ray-anchored per-frame tight-box 4D mesh generation avoiding canonical-box resolution loss under large translations and deformations."
+    },
+    "2612.18795": {
+      "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+      "short": "KCert",
+      "first_seen": "2026-12-15",
+      "digest": "2026-12-15",
+      "content_day": "2026-12-14",
+      "reappearances": [],
+      "note": "Brief: verified MLIR-to-MLIR GPU kernel optimizing compiler addressing correctness verification of agent-generated GPU kernels across arbitrary problem sizes."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "version": 1
 }

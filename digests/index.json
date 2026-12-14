@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-15",
+      "content_day": "2026-12-14",
+      "path": "digests/2026-12-15.md",
+      "title": "ProbProj 以可学习相机位姿协方差与解析边际覆盖救活大误差 3DGS 光度梯度，Look Again 借共享高斯目标与视觉智能体实现免真值跨视角分割纠错；格林互易全局法向定向理论与自改进物理力标注 EgoReal2Sim",
+      "figs": "digests/2026-12-15/figs/",
+      "subtitle": "概率投影位姿优化与智能体分割"
+    },
+    {
       "date": "2026-12-14",
       "content_day": "2026-12-13",
       "path": "digests/2026-12-14.md",
