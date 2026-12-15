@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-16",
+      "content_day": "2026-12-15",
+      "path": "digests/2026-12-16.md",
+      "title": "Constellations of Clusters 以多路最大耦合与飞行中调度同时压低蒙特卡洛 PDE 算力与方差，CC-GS（NeurIPS 2026）借分块上下文合成将 3DGS 训练峰值显存全线压进 2 GB；各向异性反射表面 ShinySDF 与策略条件化智能体教学 PCAT",
+      "figs": "digests/2026-12-16/figs/",
+      "subtitle": "PDE游走耦合与2GB低显存3DGS"
+    },
+    {
       "date": "2026-12-15",
       "content_day": "2026-12-14",
       "path": "digests/2026-12-15.md",

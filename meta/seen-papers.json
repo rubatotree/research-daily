@@ -5068,9 +5068,81 @@
       "content_day": "2026-12-14",
       "reappearances": [],
       "note": "Brief: verified MLIR-to-MLIR GPU kernel optimizing compiler addressing correctness verification of agent-generated GPU kernels across arbitrary problem sizes."
+    },
+    "2612.21450": {
+      "title": "Constellations of Clusters: Coupling Random Walks for Multi-Query Monte Carlo PDE Solvers",
+      "short": "Constellations of Clusters",
+      "first_seen": "2026-12-16",
+      "digest": "2026-12-16",
+      "content_day": "2026-12-15",
+      "reappearances": [],
+      "note": "Must-read: HIT Shenzhen; multiway maximal coupling within clusters, pilot-selected CRN long edges, and bitmask-guarded in-flight coupling scheduler for multi-query grid-free Monte Carlo PDE solvers."
+    },
+    "2612.21286": {
+      "title": "CC-GS: Low-Memory 3D Gaussian Splatting Training via CPU-GPU Block-Wise Context Compositing",
+      "short": "CC-GS",
+      "first_seen": "2026-12-16",
+      "digest": "2026-12-16",
+      "content_day": "2026-12-15",
+      "reappearances": [],
+      "note": "Must-read (NeurIPS 2026): UTA/UTD/Temple/UGA/ANL; two-pass block-wise context compositing and asynchronous CPU-GPU pipeline keeping 3DGS peak GPU training memory below 2 GB across all 13 benchmark scenes."
+    },
+    "2612.22592": {
+      "title": "ShinySDF: Neural Surface Rendering for Anisotropic Reflectance",
+      "short": "ShinySDF",
+      "first_seen": "2026-12-16",
+      "digest": "2026-12-16",
+      "content_day": "2026-12-15",
+      "reappearances": [],
+      "note": "Optional-read: Eurecat/UPF/UVic; interpretable ASG2vMF anisotropic directional encoding coupled with coarse-to-fine SDF normals achieving lowest normal MAE across synthetic anisotropic reflectance benchmarks."
+    },
+    "2612.21809": {
+      "title": "Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier",
+      "short": "PCAT",
+      "first_seen": "2026-12-16",
+      "digest": "2026-12-16",
+      "content_day": "2026-12-15",
+      "reappearances": [],
+      "note": "Optional-read: BUPT/CAS/LZU/UD/Tsinghua; LLM teacher FTA repairs student VLA rollouts at the competence frontier via clean re-execution, replay verification, and multi-solution collection."
+    },
+    "2612.21400": {
+      "title": "Better Starts, Better Splats: Rethinking Initialization during 3D Gaussian Densification",
+      "short": "Better Starts, Better Splats",
+      "first_seen": "2026-12-16",
+      "digest": "2026-12-16",
+      "content_day": "2026-12-15",
+      "reappearances": [],
+      "note": "Brief: Shenzhen University; diagnoses optimization redundancy during 3DGS densification and proposes local-gradient-guided initialization for newly added Gaussians."
+    },
+    "2612.19785": {
+      "title": "BlenderArena: A Professional-Pipeline Benchmark for 3D Agents",
+      "short": "BlenderArena",
+      "first_seen": "2026-12-16",
+      "digest": "2026-12-16",
+      "content_day": "2026-12-15",
+      "reappearances": [],
+      "note": "Brief: SeeleAI; 7-domain, 20-track, 202-task Blender benchmark grading 3D agents on production handoff constraints including topology, UV, materials, rigging, and deformation."
+    },
+    "2612.21930": {
+      "title": "InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation",
+      "short": "InSpatio-R2S2R",
+      "first_seen": "2026-12-16",
+      "digest": "2026-12-16",
+      "content_day": "2026-12-15",
+      "reappearances": [],
+      "note": "Brief: InSpatio Team; open-source real-to-sim-to-real manipulation system with automated arm-base/camera calibration, calibrated workcell twins, and zero-shot real deployment."
+    },
+    "2612.19715": {
+      "title": "EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity",
+      "short": "EASE",
+      "first_seen": "2026-12-16",
+      "digest": "2026-12-16",
+      "content_day": "2026-12-15",
+      "reappearances": [],
+      "note": "Brief: mixed-precision post-training quantization for VLA models guided by execution-aware sensitivity rather than purely numerical distortion."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "version": 1
 }
