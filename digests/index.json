@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-17",
+      "content_day": "2026-12-16",
+      "path": "digests/2026-12-17.md",
+      "title": "ScatterFoam 以自适应 Voronoi 网格统一 SDF 表面与有限体积次表面扩散实现免网络跨光源重光照，PNFSurf 以渲染感知强凸投影法线场大幅压低室内弱纹理高斯表面误差；无位姿流式逆渲染 Invers3R 与 59 万参数极小具身策略 STAR",
+      "figs": "digests/2026-12-17/figs/",
+      "subtitle": "半透明扩散重建与投影法线高斯"
+    },
+    {
       "date": "2026-12-16",
       "content_day": "2026-12-15",
       "path": "digests/2026-12-16.md",
