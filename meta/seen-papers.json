@@ -5212,9 +5212,81 @@
       "content_day": "2026-12-16",
       "reappearances": [],
       "note": "Brief: Independent Researcher; end-to-end 2.82B 1.58-bit ternary BitVLA on AMD Kria KV260 edge FPGA with four DDR streaming fabric engines and custom integer attention."
+    },
+    "2612.25430": {
+      "title": "ReCache-GPIS: Realization Caching for Fast GPU Path Tracing of Stochastic Geometry",
+      "short": "ReCache-GPIS",
+      "first_seen": "2026-12-18",
+      "digest": "2026-12-18",
+      "content_day": "2026-12-17",
+      "reappearances": [],
+      "note": "Must-read: ACM TOG under revision; shares one 3D sparse-convolution realization per sample across all paths with narrow-band adaptive noise-tile caching, exact interval empty-space skipping and Lipschitz root finding on GPU; full HTML read, original Fig. 4 included."
+    },
+    "2612.26152": {
+      "title": "PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting",
+      "short": "PuzzleGS",
+      "first_seen": "2026-12-18",
+      "digest": "2026-12-18",
+      "content_day": "2026-12-17",
+      "reappearances": [],
+      "note": "Must-read: AAAI 2027 accepted (CUHK); bidirectional distortion-regularized neural UV from frozen 3DGS + Jacobian per-pixel shared albedo atlas, per-surfel alpha/shading textures and dual-layer residual surfels for training-free editing; full HTML read, original Fig. 2 included."
+    },
+    "2612.25372": {
+      "title": "AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting",
+      "short": "AutoCOLMAP",
+      "first_seen": "2026-12-18",
+      "digest": "2026-12-18",
+      "content_day": "2026-12-17",
+      "reappearances": [],
+      "note": "Optional-read: General Robotics / Purdue; capture diagnosis narrows COLMAP options to <=14 params and an open-weight LLM tunes via 7k-step 3DGS validation PSNR, registering >91% frames on handheld indoor captures; full HTML read, original Fig. 2 included."
+    },
+    "2612.25847": {
+      "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
+      "short": "3DSceneBench",
+      "first_seen": "2026-12-18",
+      "digest": "2026-12-18",
+      "content_day": "2026-12-17",
+      "reappearances": [],
+      "note": "Optional-read: Prana Labs / UC Berkeley; 49 whole-room scenes and 36,871 hidden MuJoCo/Genesis physical tests evaluating coding agents on appearance, geometry and multi-use functionality; full HTML read, original Fig. 8 included."
+    },
+    "2612.25379": {
+      "title": "LeafAlias: real-time importance sampling of dynamic emissive textures for video-based lighting",
+      "short": "LeafAlias",
+      "first_seen": "2026-12-18",
+      "digest": "2026-12-18",
+      "content_day": "2026-12-17",
+      "reappearances": [],
+      "note": "Brief: Universidad de la República (ACM TOG major revision phase 2); variance-driven budgeted quadtree + alias table fitting in GPU L1 cache (plus codec-metadata variant) for real-time dynamic HDR emissive textures."
+    },
+    "2612.26984": {
+      "title": "Ω-GS: Learned Directional Culling for 3D Gaussian Splatting",
+      "short": "Ω-GS",
+      "first_seen": "2026-12-18",
+      "digest": "2026-12-18",
+      "content_day": "2026-12-17",
+      "reappearances": [],
+      "note": "Brief: HKU / TUT / HIT; learned first-order SH directional visibility cone gate per Gaussian for pre-projection per-view culling, averaging 1.50x 8K speedup over global pruning."
+    },
+    "2612.26114": {
+      "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+      "short": "Narcissus",
+      "first_seen": "2026-12-18",
+      "digest": "2026-12-18",
+      "content_day": "2026-12-17",
+      "reappearances": [],
+      "note": "Brief: NVIDIA; open-source any-video, any-robot Real2Sim framework decoupling fast physics from path-traced camera optics with unified rigid/elastic/cable/cloth friction solver and zero-shot pi0.5 transfer."
+    },
+    "2612.25825": {
+      "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
+      "short": "SHARP",
+      "first_seen": "2026-12-18",
+      "digest": "2026-12-18",
+      "content_day": "2026-12-17",
+      "reappearances": [],
+      "note": "Brief: University of Tokyo; online random 2D homography augmentation on third-person views (preserving wrist views and actions) during VLA finetuning as a lightweight alternative to 3D novel-view synthesis."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "version": 1
 }

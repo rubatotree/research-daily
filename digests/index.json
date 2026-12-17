@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-18",
+      "content_day": "2026-12-17",
+      "path": "digests/2026-12-18.md",
+      "title": "ReCache-GPIS 以逐采样共享实现缓存实现 GPU 无偏随机几何路径追踪，PuzzleGS（AAAI 2027）借保角双向神经 UV 与双层拼图面元解锁免重训 3DGS 纹理编辑；手机室内采集调参智能体 AutoCOLMAP 与整屋物理功能基准 3DSceneBench",
+      "figs": "digests/2026-12-18/figs/",
+      "subtitle": "随机几何光追缓存与可编辑拼图高斯"
+    },
+    {
       "date": "2026-12-17",
       "content_day": "2026-12-16",
       "path": "digests/2026-12-17.md",
