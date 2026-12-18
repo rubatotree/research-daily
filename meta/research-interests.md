@@ -70,6 +70,7 @@
 - **阅读加权（2026-12-05）：** 结合近期精读线索，将真实场景 3DGS 困难材质几何重建的关注范围从高反光/镜面进一步扩展至**透明/半透明与玻璃器皿表面**（线索：[TSGS](https://arxiv.org/abs/2504.12799)，ACM MM 2025，针对透明度–深度困境提出法线/去高光先验两阶段几何–外观解耦与滑窗首表面深度提取，对照 PGSR / 2DGS / GOF）。细节见 [`interest-notes.md`](./interest-notes.md)。
 - **阅读加权（2026-12-07）：** `notes` tip `87777c8` 校准——新增**逐帧自动曝光与物理 ISP 补偿**（线索：[PPISP](https://arxiv.org/abs/2601.18336)，面向手机随意室内采集的曝光/白平衡漂移）与**实时交互 3DGS 路径追踪的正向辐射缓存/降噪**（ReSTIR PT 时域滞后、时域降噪、正向 NRC，区分于可微逆渲染缓存），并加固平面正则高斯的法线朝向一致性关注。细节见 [`interest-notes.md`](./interest-notes.md)；勿复制 notes 正文或未公开实验细节。
 - **阅读加权（2026-12-14）：** 结合近期精读线索，在光传输与实时路径追踪效率方向新增关注 **Wavefront 路径追踪的神经俄罗斯轮盘与分裂（Neural RRS）**（线索：[NRRS](https://arxiv.org/abs/2510.07868)，归一化有界路径数 RRS + 神经因子预测与深度自适应调度）以及**神经实时体积渲染与参与介质多次散射**（线索：[MRPNN](https://dl.acm.org/doi/10.1145/3588432.3591493)，ACM TOG / SIGGRAPH 2023，多特征融合神经体积代理）。细节见 [`interest-notes.md`](./interest-notes.md)。
+- **阅读加权（2026-12-19）：** 结合近期精读线索，在神经光传输与辐射缓存方向进一步补充关注 **重要性采样/路径引导 × 神经辐射度联合优化与方差缩减**（线索：[Importance Sampling Guided Neural Radiosity](https://doi.org/10.1016/j.cag.2025.104472)，*Computers & Graphics* 2025，时空方向采样分布与神经辐射度联合训练、缓解 KL 散度梯度冲突以加速并稳定渲染方程神经求解）。细节见 [`interest-notes.md`](./interest-notes.md)。
 - **blog 草稿（勿引用正文）：** 维护者在写 SIGGRAPH Asia 2026 论文笔记 I（`draft: true`，tip 仍 `8d722e0`）。日报只可跟文中已公开的论文本身，不得复述未发布草稿判断。
 
 ## 相关开源（维护者）
