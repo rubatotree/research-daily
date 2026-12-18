@@ -5284,9 +5284,81 @@
       "content_day": "2026-12-17",
       "reappearances": [],
       "note": "Brief: University of Tokyo; online random 2D homography augmentation on third-person views (preserving wrist views and actions) during VLA finetuning as a lightweight alternative to 3D novel-view synthesis."
+    },
+    "2612.27394": {
+      "title": "Compositional Inverse Rendering: Objects as Imperfect Light Probes",
+      "short": "CIR",
+      "first_seen": "2026-12-19",
+      "digest": "2026-12-19",
+      "content_day": "2026-12-18",
+      "reappearances": [],
+      "note": "Must-read: CentraleSupelec / Kyoto University (Ko Nishino); parameter-free frequency-direction inverse-variance log-pyramid fusion across arbitrary numbers of objects in reflectance-map diffusion + real COD dataset."
+    },
+    "2612.27441": {
+      "title": "Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission",
+      "short": "PBR-to-Triplane 3DGS",
+      "first_seen": "2026-12-19",
+      "digest": "2026-12-19",
+      "content_day": "2026-12-18",
+      "reappearances": [],
+      "note": "Optional: Dolby Laboratories (CVPR 2026 Workshop AIGENS); mesh-intersecting ray supervision of view-invariant surface/BRDF triplane Gaussians + VVC YUV compression (1-1.5 MB, +4-8 dB over Mesh2Splat)."
+    },
+    "2612.29429": {
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "short": "Differentiable MJWarp",
+      "first_seen": "2026-12-19",
+      "digest": "2026-12-19",
+      "content_day": "2026-12-18",
+      "reappearances": [],
+      "note": "Must-read: CMU / NVIDIA (Eliot Xing, Eric Heiden, Miles Macklin); opt-in bit-identical backward pass for MuJoCo Warp combining implicit differentiation (single linear solve reusing forward Hessian), Warp autodiff, and analytic RNE tree derivatives (40.6x faster than MJX on RTX 5090)."
+    },
+    "2612.29053": {
+      "title": "NePO: Matrix-Free Multilevel Preconditioning and Learned Optimization for Injective Surface Parameterization",
+      "short": "NePO",
+      "first_seen": "2026-12-19",
+      "digest": "2026-12-19",
+      "content_day": "2026-12-18",
+      "reappearances": [],
+      "note": "Optional: Leyi Zhu (Independent Researcher); O(F) matrix-free seam-triangle diagonal Galerkin BPX preconditioner from translation invariance + 113.7K-param SO(2)-equivariant V-cycle with Local-LIT/Planar-DAT (823s training on Apple M4 GPU, zero-shot on 245 real meshes)."
+    },
+    "2612.29337": {
+      "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+      "short": "Metamorphysics",
+      "first_seen": "2026-12-19",
+      "digest": "2026-12-19",
+      "content_day": "2026-12-18",
+      "reappearances": [],
+      "note": "Brief: NVIDIA (Erwin Coumans, Eric Heiden, Stan Birchfield); GPU physics engine combining Bullet 4, Tiny Differentiable Simulator, penetration-resistant contact, and online-calibrated digital twin for Real2Sim2Real."
+    },
+    "2612.29009": {
+      "title": "Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling",
+      "short": "MP-TVGS",
+      "first_seen": "2026-12-19",
+      "digest": "2026-12-19",
+      "content_day": "2026-12-18",
+      "reappearances": [],
+      "note": "Brief: Dolby Laboratories; canonical multi-part triplane Gaussian representation jointly learning prismatic/revolute joint types and part kinematics for compact articulable object modeling."
+    },
+    "2612.28265": {
+      "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
+      "short": "AOE",
+      "first_seen": "2026-12-19",
+      "digest": "2026-12-19",
+      "content_day": "2026-12-18",
+      "reappearances": [],
+      "note": "Brief: Tsinghua University et al.; dynamics-grounded Real2Sim2Real deformable manipulation co-evolving action-conditioned 4D physics assets and policies via real-world feedback (69.2% to 84.6% across 4 real tasks)."
+    },
+    "2612.27871": {
+      "title": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
+      "short": "PVD",
+      "first_seen": "2026-12-19",
+      "digest": "2026-12-19",
+      "content_day": "2026-12-18",
+      "reappearances": [],
+      "note": "Brief: UPenn / Synthoid.ai; Path-wise Velocity Distillation regressing frozen teacher velocity along student solver trajectory beats action-chunk DAgger by 9.9-12.0 pp on ManiSkill and Meta-World (fails at 2-step deployment)."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "version": 1
 }

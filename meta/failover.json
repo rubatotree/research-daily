@@ -22,11 +22,11 @@
   ],
   "active_owner": "Mint",
   "last_success": {
-    "publish_date": "2026-12-18",
-    "content_day": "2026-12-17",
+    "publish_date": "2026-12-19",
+    "content_day": "2026-12-18",
     "bot": "Mint",
-    "published_at": "2026-12-18T05:38:05+08:00",
-    "digest_path": "digests/2026-12-18.md"
+    "published_at": "2026-12-19T05:39:18+08:00",
+    "digest_path": "digests/2026-12-19.md"
   },
   "events": [
     {
@@ -1902,6 +1902,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-18",
       "detail": "Single-bot Mint published digests/2026-12-18.md covering 2026-12-17 arXiv listings (ReCache-GPIS, PuzzleGS, AutoCOLMAP, 3DSceneBench + 4 briefs + 3 news items, 4 original figures)."
+    },
+    {
+      "at": "2026-12-19T05:39:18+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-19",
+      "detail": "Single-bot Mint published digests/2026-12-19.md covering 2026-12-18 arXiv listings (CIR, Differentiable MJWarp, PBR-to-Triplane 3DGS, NePO + 4 briefs + 3 news items, 4 original figures)."
     }
   ],
   "claim_lease_minutes": 30,

@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-19",
+      "content_day": "2026-12-18",
+      "path": "digests/2026-12-19.md",
+      "title": "CIR 从辐射度第一性原理把任意多物体合成为无参互补光探针，Differentiable MJWarp 以隐式/自动/解析三路混合可微实现前向逐比特等价且较 MJX 快 40.6 倍；PBR 网格直转三平面可重光照高斯与无矩阵缝三角形多级 UV 展开 NePO",
+      "figs": "digests/2026-12-19/figs/",
+      "subtitle": "多物光探针逆渲染与混合可微物理"
+    },
+    {
       "date": "2026-12-18",
       "content_day": "2026-12-17",
       "path": "digests/2026-12-18.md",
