@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-20",
+      "content_day": "2026-12-19",
+      "path": "digests/2026-12-20.md",
+      "title": "ReSurf-Endo（AAAI 2027）借双频渐进法向残差与光栅化跨面元耦合攻克近场强高光可重光照 2DGS，MixedMG 以动态共旋插值更新与刚体岛降维在单卡 RTX 3090 上提速百万四面体摩擦接触求解 12.9 倍；UV 容差聚类毫秒级 PBR 材质编辑与单卡 RTX 4090 30 Hz 具身世界动作模型 SwiftWAM",
+      "figs": "digests/2026-12-20/figs/",
+      "subtitle": "近场可重光照2DGS与接触多重网格"
+    },
+    {
       "date": "2026-12-19",
       "content_day": "2026-12-18",
       "path": "digests/2026-12-19.md",

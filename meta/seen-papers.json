@@ -5356,9 +5356,82 @@
       "content_day": "2026-12-18",
       "reappearances": [],
       "note": "Brief: UPenn / Synthoid.ai; Path-wise Velocity Distillation regressing frozen teacher velocity along student solver trajectory beats action-chunk DAgger by 9.9-12.0 pp on ManiSkill and Meta-World (fails at 2-step deployment)."
+    },
+    "2612.25685": {
+      "title": "ReSurf-Endo: Relightable 2D Gaussian Splatting with Progressive Normal Refinement and Cross-Surfel Coupling for Endoscopy",
+      "short": "ReSurf-Endo",
+      "first_seen": "2026-12-20",
+      "digest": "2026-12-20",
+      "content_day": "2026-12-19",
+      "venue": "AAAI 2027",
+      "reappearances": [],
+      "note": "Must-read: Shaanxi Univ. of Science & Tech. / Fuzhou Univ. (AAAI 2027); relightable 2DGS under near-field co-located specular lighting with 4-stage frequency-progressive normal residuals (FPNRF) and rasterization-native cross-surfel coupling (SurfelLink); 34.54 dB on C3VD, 22.84 dB on RotateColon, 26.7 FPS on RTX 3090."
+    },
+    "2612.25265": {
+      "title": "View-Consistent 3D Material Editing with Physically Based Inverse Rendering",
+      "short": "PBIR-MatEdit",
+      "first_seen": "2026-12-20",
+      "digest": "2026-12-20",
+      "content_day": "2026-12-19",
+      "reappearances": [],
+      "note": "Optional: Linköping University (Jonas Unger et al.); DiffReg-style SDF+UV Mitsuba 3 PBIR with tolerance-scaled PBR descriptor clustering for single-click 1.56-1.72 ms cross-view/occluded material selection (95.78-99.29% IoU, 630-1294x faster than SAMa; +42.63 pp IoU from metallic+roughness over base color alone at K=16)."
+    },
+    "2612.25334": {
+      "title": "GPU Multigrid Preconditioning for Mixed Variational FEM with Frictional Contact",
+      "short": "MixedMG",
+      "first_seen": "2026-12-20",
+      "digest": "2026-12-20",
+      "content_day": "2026-12-19",
+      "reappearances": [],
+      "note": "Must-read: UCLA / University of Utah (Yin Yang, Chenfanfu Jiang et al.); GPU Galerkin multigrid preconditioner for Mixed-Stretch FEM + IPC frictional contact reusing element polar rotations to update interpolation weights on fixed anchors + stiff-island rigid-mode deflation; 12.91x over CHOLMOD on 1M-tet Armadillo, 7.45x over Stiff-GIPC (16.3x when plugged into Stiff-GIPC) on 10 GPa card stack on RTX 3090."
+    },
+    "2612.29342": {
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "short": "SwiftWAM",
+      "first_seen": "2026-12-20",
+      "digest": "2026-12-20",
+      "content_day": "2026-12-19",
+      "reappearances": [],
+      "note": "Optional: Peking University (DAGroup-PKU); from-scratch 1-NFE rolling multi-horizon latent flow-matching WAM on frozen DINOv2/v3-S + language-blind wrist Flow-IDM; 78.73% on RoboTwin 2.0 C2R 3D (+14.9 pp over 3B pi0.5), 80.7%/97.1% LIBERO-Para, 66.4% MIKASA hidden-cue, 30 Hz (7.5 ms TRT FP8) real COBOT MAGIC closed-loop on single RTX 4090."
+    },
+    "2612.22321": {
+      "title": "DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting",
+      "short": "DAMN-GS",
+      "first_seen": "2026-12-20",
+      "digest": "2026-12-20",
+      "content_day": "2026-12-19",
+      "reappearances": [],
+      "note": "Brief: Univ. of Genoa / IIT / Leibniz Univ. Hannover; deformable Quad parents with nested local Gaussians reduce deformation queries 13.5x vs Grid4D on D-NeRF and support retraining-free pose editing."
+    },
+    "2612.20963": {
+      "title": "Dust: Small Open Models That Write 3D Assets as Code",
+      "short": "Dust",
+      "first_seen": "2026-12-20",
+      "digest": "2026-12-20",
+      "content_day": "2026-12-19",
+      "reappearances": [],
+      "note": "Brief: Sandflow; compact Sand3D Python modeling language + 110k corpus + validity/connectivity/scale RL trains 2B-9B open models matching frontier LLMs on 3DCodeBench with 2.8x shorter code than Blender Python."
+    },
+    "2612.20801": {
+      "title": "Seeing Is Not Repairing: Benchmarking Feedback for 3D Programs",
+      "short": "SeeFixBench",
+      "first_seen": "2026-12-20",
+      "digest": "2026-12-20",
+      "content_day": "2026-12-19",
+      "reappearances": [],
+      "note": "Brief: Univ. of Alberta / Southeast Univ. / Henan Univ. et al.; 900-pair 3D program defect repair benchmark showing single-view joint motion exposes 43/44 defects while zero-shot 8B VLM verifiers drop repair rate from 37.1% to 24.2%."
+    },
+    "2612.26425": {
+      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+      "short": "TwinTrial",
+      "first_seen": "2026-12-20",
+      "digest": "2026-12-20",
+      "content_day": "2026-12-19",
+      "reappearances": [],
+      "note": "Brief: Zhejiang Univ. / Ant Group / SJTU / Nanjing Univ. / HKU; 419 paired Franka DROID trials reveal world models with tau=1 policy ranking still misjudge 46% of individual trials (48-52% closed-loop agreement)."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "version": 1
 }
