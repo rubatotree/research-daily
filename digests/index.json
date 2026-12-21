@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-21",
+      "content_day": "2026-12-20",
+      "path": "digests/2026-12-21.md",
+      "title": "InstantGS 以探针选点、二阶矩零成本剪枝与单 CUDA Graph 在单卡 RTX 5090 将免预训练 3DGS 压进 0.31–0.60 秒，Memento 解耦可形变数字孪生中的物体与受力瞬间并绑定 Power Foam 横扫 PhysTwin 与 PGRD；验证门控 1,841 FPS 4DGS（ICLR 2027）与形状继承无缝补洞 GraftGS",
+      "figs": "digests/2026-12-21/figs/",
+      "subtitle": "亚秒级3DGS与可形变孪生"
+    },
+    {
       "date": "2026-12-20",
       "content_day": "2026-12-19",
       "path": "digests/2026-12-20.md",

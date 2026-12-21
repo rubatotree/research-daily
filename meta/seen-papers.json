@@ -5429,9 +5429,81 @@
       "content_day": "2026-12-19",
       "reappearances": [],
       "note": "Brief: Zhejiang Univ. / Ant Group / SJTU / Nanjing Univ. / HKU; 419 paired Franka DROID trials reveal world models with tau=1 policy ranking still misjudge 46% of individual trials (48-52% closed-loop agreement)."
+    },
+    "2612.29510": {
+      "title": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training",
+      "short": "InstantGS",
+      "first_seen": "2026-12-21",
+      "digest": "2026-12-21",
+      "content_day": "2026-12-20",
+      "reappearances": [],
+      "note": "Must-read: Seoul National Univ.; evidence-guided density control (probe-point splitting + Adam second-moment zero-render pruning) + single CUDA Graph + MXINT8/MXFP8 + multi-view batched rasterization train 3DGS in 0.31-0.60s on RTX 5090 (960-2900x over 3DGS) and enable 24ms/frame streaming 4D."
+    },
+    "2612.30011": {
+      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+      "short": "Flash4DGS",
+      "first_seen": "2026-12-21",
+      "digest": "2026-12-21",
+      "content_day": "2026-12-20",
+      "reappearances": [],
+      "note": "Recommended (ICLR 2027, code & weights released): Univ. of Bristol / Aston / XYZ Embodied AI / HKUST(GZ); verification-gated prefix 4DSH growth via zero-point probing, cross-view gradient agreement, and two disjoint rendering audits achieves 1841 FPS, 4.8x smaller models, +0.86 dB PSNR on N3DV with 6.4% active non-DC rows."
+    },
+    "2612.30480": {
+      "title": "GraftGS: Grafting Gaussians by Shape Inheritance and Color Harmonization for 3D Scene Inpainting",
+      "short": "GraftGS",
+      "first_seen": "2026-12-21",
+      "digest": "2026-12-21",
+      "content_day": "2026-12-20",
+      "reappearances": [],
+      "note": "Recommended (code released): NWPU / Chang'an Univ.; Shape Inheritance transfers local coplanar Gaussian scales/rotations with selective updates and soft surface constraints, followed by surface-graph smoothing of additive DC color increments; leads Inpaint360 & 360-USID (+5.3%/+3.9% PSNR, -27.1%/-12.5% LPIPS)."
+    },
+    "2612.29875": {
+      "title": "Memento: Separating the Object from the Moment in Deformable Digital Twins",
+      "short": "Memento",
+      "first_seen": "2026-12-21",
+      "digest": "2026-12-21",
+      "content_day": "2026-12-20",
+      "reappearances": [],
+      "note": "Must-read: NTU / A*STAR; separates persistent object material & shared appearance law from per-interaction rest offsets (refined via simulator TTT), contacts, and initial look; binds rebuilt Power Foam to Voronoi spring carrier; cuts tracking error by 61% (PhysTwin) and 12% (PGRD) and achieves 56/90 real Franka shaping goals."
+    },
+    "2612.30187": {
+      "title": "VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting",
+      "short": "VanishGS",
+      "first_seen": "2026-12-21",
+      "digest": "2026-12-21",
+      "content_day": "2026-12-20",
+      "reappearances": [],
+      "note": "Brief (ICLR 2027): NWPU / CityU HK / Xidian Univ.; models Gaussian removal via opacity dissolution and geometric collapse with randomized-projection Gauss-Newton diagonal estimation for plug-and-play 3DGS post-pruning."
+    },
+    "2612.31255": {
+      "title": "WebSfM: photogrammetry in a browser tab",
+      "short": "WebSfM",
+      "first_seen": "2026-12-21",
+      "digest": "2026-12-21",
+      "content_day": "2026-12-20",
+      "reappearances": [],
+      "note": "Brief (open-source + live app): TU Delft; Rust+WASM+WebGPU full SfM & MVS photogrammetry pipeline inside a single browser tab handling up to 1,940 images, beating COLMAP pose error on ETH3D."
+    },
+    "2612.31059": {
+      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+      "short": "ExecWorld",
+      "first_seen": "2026-12-21",
+      "digest": "2026-12-21",
+      "content_day": "2026-12-20",
+      "reappearances": [],
+      "note": "Brief: HIT; multimodal code agent executes demonstrated and probing manipulation tasks in simulation to extract visual, physical, and constraint feedback for world-model refinement (68.14 V2WScore)."
+    },
+    "2612.30834": {
+      "title": "ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing",
+      "short": "ManiCycle",
+      "first_seen": "2026-12-21",
+      "digest": "2026-12-21",
+      "content_day": "2026-12-20",
+      "reappearances": [],
+      "note": "Brief: Tsinghua Univ.; coding agent builds task/reset programs, gathers verified demos, and chooses between targeted fine-tuning and direct weight editing from rollout evidence (LIBERO 64.5%->84.7%, real cup handover 15.4%->76.9%)."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "version": 1
 }
