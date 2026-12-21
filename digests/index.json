@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-22",
+      "content_day": "2026-12-21",
+      "path": "digests/2026-12-22.md",
+      "title": "LoCoSplat（ICLR 2027）以无参双尺度局部均值取代 17M 稀疏 3D U-Net 将 6 视角前馈 3DGS 压进 33 ms 单 CUDA Graph 并破解 24 视角崩塌，RefSift-GS（AAAI 2027）在图像与高斯双空间保守筛选含遮挡正常曝光参考图；128 节点双表示 4D 生成 ActionMeshV2 与视力联合去噪世界仿真器 ForceWorld（ICLR 2027）",
+      "figs": "digests/2026-12-22/figs/",
+      "subtitle": "极简前馈3DGS与光照筛选"
+    },
+    {
       "date": "2026-12-21",
       "content_day": "2026-12-20",
       "path": "digests/2026-12-21.md",
