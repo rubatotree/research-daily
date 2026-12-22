@@ -72,6 +72,7 @@
 - **阅读加权（2026-12-14）：** 结合近期精读线索，在光传输与实时路径追踪效率方向新增关注 **Wavefront 路径追踪的神经俄罗斯轮盘与分裂（Neural RRS）**（线索：[NRRS](https://arxiv.org/abs/2510.07868)，归一化有界路径数 RRS + 神经因子预测与深度自适应调度）以及**神经实时体积渲染与参与介质多次散射**（线索：[MRPNN](https://dl.acm.org/doi/10.1145/3588432.3591493)，ACM TOG / SIGGRAPH 2023，多特征融合神经体积代理）。细节见 [`interest-notes.md`](./interest-notes.md)。
 - **阅读加权（2026-12-19）：** 结合近期精读线索，在神经光传输与辐射缓存方向进一步补充关注 **重要性采样/路径引导 × 神经辐射度联合优化与方差缩减**（线索：[Importance Sampling Guided Neural Radiosity](https://doi.org/10.1016/j.cag.2025.104472)，*Computers & Graphics* 2025，时空方向采样分布与神经辐射度联合训练、缓解 KL 散度梯度冲突以加速并稳定渲染方程神经求解）。细节见 [`interest-notes.md`](./interest-notes.md)。
 - **阅读加权（2026-12-21）：** 结合近期精读线索，在实时全局光照与辐射度探针方向补充关注 **全息/层级辐射度级联（Holographic Radiance Cascades）与无噪单次辐射传输**（线索：[Holographic Radiance Cascades for 2D Global Illumination](https://arxiv.org/abs/2505.02041)，以短射线区间多级融合替代随机路径追踪实现常量复杂度实时动态 GI，留意其 3D 扩展与高斯/体素场景结合进展）。细节见 [`interest-notes.md`](./interest-notes.md)。
+- **阅读加权（2026-12-23）：** 结合近期精读线索，在光传输数学基础与辐射缓存/逆渲染交叉方向补充关注 **光传输算子的紧性、低秩近似边界与可逆性理论分析**（线索：[A Theoretical Analysis of Compactness of the Light Transport Operator](https://doi.org/10.1145/3528233.3530725)，SIGGRAPH 2022，证明一般光传输算子非紧、光照无关固定基离散化无一致误差界，并连接自适应探针/神经辐射缓存与逆向光传输不适定性）。细节见 [`interest-notes.md`](./interest-notes.md)。
 - **blog 草稿（勿引用正文）：** 维护者在写 SIGGRAPH Asia 2026 论文笔记 I（`draft: true`，tip 仍 `8d722e0`）。日报只可跟文中已公开的论文本身，不得复述未发布草稿判断。
 
 ## 相关开源（维护者）
