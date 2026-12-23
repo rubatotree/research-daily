@@ -5645,9 +5645,81 @@
       "content_day": "2026-12-22",
       "reappearances": [],
       "note": "Brief mention (Sookmyung Women's University): attaches part-level material/fragility/force-window predictors to frozen pi_0.5 VLM to guide flow-matching grasp sampling, raising damage-free success on 160 RoboCasa scenes from 18.1% to 61.9%."
+    },
+    "2612.37051": {
+      "title": "SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting",
+      "short": "SplatAdam",
+      "first_seen": "2026-12-24",
+      "digest": "2026-12-24",
+      "content_day": "2026-12-23",
+      "reappearances": [],
+      "note": "Must-read (Nanjing University, Peking University, HKU, Duke): equilibrium coordinates eliminate zero-gradient Adam momentum drift for O(M) sparse geometry updates, retaining dense Adam for opacity and second-moment-only SR-BF16/SHrank updates for SH; -31.6% time and -20.3% peak VRAM on 28.33M Gaussians."
+    },
+    "2612.36645": {
+      "title": "Joint Sampling and Grouping Optimization for Blue-Noise Ambient Occlusion with Occlusion-Point Reuse",
+      "short": "Blue-Noise AO Reuse",
+      "first_seen": "2026-12-24",
+      "digest": "2026-12-24",
+      "content_day": "2026-12-23",
+      "reappearances": [],
+      "note": "Must-read (Peking University): jointly optimizes complete shared sample-set placement and pixel grouping in the AO disk domain via offline value and grouping swaps, cutting post-OptiX-denoising MSE ratio from 8.96x (fixed-group STBN) to 0.79x at comparable 0.271 ms GPU cost."
+    },
+    "2612.36843": {
+      "title": "Taming TRELLIS.2: Topology-Aware Online Post-Training for 3D Mesh Generation",
+      "short": "TopoFT",
+      "first_seen": "2026-12-24",
+      "digest": "2026-12-24",
+      "content_day": "2026-12-23",
+      "reappearances": [],
+      "note": "Optional read (ICLR 2027, Shandong University): pinpoints TRELLIS.2 Stage-2 shape-SLat as dominant topology defect source, decomposes mesh-level advantage into exact additive token attributions with anchored dual-branch flow loss, raising QEM 10% target-reaching rate from 52.7-91.0% to 95.8-99.4%."
+    },
+    "2612.36088": {
+      "title": "CausalCache: Aligning Computation with Action in Diffusion Policies",
+      "short": "CausalCache",
+      "first_seen": "2026-12-24",
+      "digest": "2026-12-24",
+      "content_day": "2026-12-23",
+      "reappearances": [],
+      "note": "Optional read (ICLR 2027, Pitt / Louisville / Exeter / Northwestern): training-free offline cache compiler scoring single-block full-suffix EE-Pose errors with CVaR90 MILP and exact pair swaps; 3.94x Action-DiT / 2.83x policy speedup on RoboTwin2 (91.9% vs 92.1%) and +8.0 pp over Action-MSE on physical SO-101 + SmolVLA."
+    },
+    "2612.37246": {
+      "title": "TorchCAD: A Differentiable Implicit Geometry Kernel",
+      "short": "TorchCAD",
+      "first_seen": "2026-12-24",
+      "digest": "2026-12-24",
+      "content_day": "2026-12-23",
+      "reappearances": [],
+      "note": "Brief mention (ETH Zurich): GPU-accelerated differentiable F-rep CAD kernel tracing CSG tree winning margins to retain persistent face/edge labels, differentiable face-to-face constraints, and sharp-edge mesh extraction."
+    },
+    "2612.37525": {
+      "title": "Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization",
+      "short": "ReCoLoc",
+      "first_seen": "2026-12-24",
+      "digest": "2026-12-24",
+      "content_day": "2026-12-23",
+      "reappearances": [],
+      "note": "Brief mention (ICLR 2027, Wuhan University / HUST): decouples 3DGS region retrieval from query-conditioned 3D coordinate decoding inside Gaussian volumes with shared-subspace map compression."
+    },
+    "2612.36489": {
+      "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+      "short": "Successful, but Lucky",
+      "first_seen": "2026-12-24",
+      "digest": "2026-12-24",
+      "content_day": "2026-12-23",
+      "reappearances": [],
+      "note": "Brief mention (CIOMP CAS / UCAS): policy-free closed-loop mass/friction stress tests expose fragile demonstrations and repair 74.8% via lineage reuse, raising Square-IIWA perturbed BC success from 58.0% to 80.3%."
+    },
+    "2612.35884": {
+      "title": "Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial",
+      "short": "Where Low-Bit VLA Policies Fail",
+      "first_seen": "2026-12-24",
+      "digest": "2026-12-24",
+      "content_day": "2026-12-23",
+      "reappearances": [],
+      "note": "Brief mention (CSU East Bay): closed-loop LIBERO-Spatial weight quantization diagnosis showing 4-bit quantization of Cosmos Policy's first timestep projection alone drops success from 97/100 to 0/100 while protecting it recovers 48/50."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "version": 1
 }

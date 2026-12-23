@@ -22,11 +22,11 @@
   ],
   "active_owner": "Mint",
   "last_success": {
-    "publish_date": "2026-12-23",
-    "content_day": "2026-12-22",
+    "publish_date": "2026-12-24",
+    "content_day": "2026-12-23",
     "bot": "Mint",
-    "published_at": "2026-12-23T05:44:31+08:00",
-    "digest_path": "digests/2026-12-23.md"
+    "published_at": "2026-12-24T05:43:32+08:00",
+    "digest_path": "digests/2026-12-24.md"
   },
   "events": [
     {
@@ -1937,6 +1937,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-23",
       "detail": "Published digests/2026-12-23.md covering 2026-12-22 arXiv & news (3DIS, R²-PolGS [AAAI 2027] must-reads; GAIN-GS [AAAI 2027], CoSiT optional; 4 briefs; 3 news/community items; 4 original pipeline figures)."
+    },
+    {
+      "at": "2026-12-24T05:43:32+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-24",
+      "detail": "Published digests/2026-12-24.md covering 2026-12-23 arXiv & news (SplatAdam, Blue-Noise AO Reuse must-reads; TopoFT [ICLR 2027], CausalCache [ICLR 2027] optional; 4 briefs; 4 news/community items; 4 original pipeline figures)."
     }
   ],
   "claim_lease_minutes": 30,

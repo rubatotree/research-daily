@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-24",
+      "content_day": "2026-12-23",
+      "path": "digests/2026-12-24.md",
+      "title": "SplatAdam 以平衡坐标消除零梯度动量漂移实现 2,833 万高斯单卡省时 31.6% 省显存 20.3%，Blue-Noise AO Reuse 离线联合优化共享样本集与像素分组将降噪后 AO 均方误差从 8.96× 压至 0.79×；TRELLIS.2 拓扑在线微调 TopoFT（ICLR 2027）与真机 SO-101 实测扩散策略静态缓存 CausalCache（ICLR 2027）",
+      "figs": "digests/2026-12-24/figs/",
+      "subtitle": "3DGS平衡坐标与蓝噪AO复用"
+    },
+    {
       "date": "2026-12-23",
       "content_day": "2026-12-22",
       "path": "digests/2026-12-23.md",
