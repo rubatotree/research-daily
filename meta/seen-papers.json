@@ -5717,6 +5717,80 @@
       "content_day": "2026-12-23",
       "reappearances": [],
       "note": "Brief mention (CSU East Bay): closed-loop LIBERO-Spatial weight quantization diagnosis showing 4-bit quantization of Cosmos Policy's first timestep projection alone drops success from 97/100 to 0/100 while protecting it recovers 48/50."
+    },
+    "2612.39476": {
+      "title": "Glassmaker: Reconstructing Complex Transparent Objects From Images",
+      "short": "Glassmaker",
+      "first_seen": "2026-12-25",
+      "digest": "2026-12-25",
+      "content_day": "2026-12-24",
+      "reappearances": [],
+      "note": "Must-read. Silhouette SDF + Blender VLM agent interior/material parameterization + optical-flow-guided BOBYQA global search + differentiable ray-tracing vertex/normal refinement for complex transparent objects; RefRef CD 0.011 (5.7x lower than R3F), PSNR +2.26 dB; PDF Fig. 2 embedded."
+    },
+    "2612.39566": {
+      "title": "EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS",
+      "short": "EViL",
+      "first_seen": "2026-12-25",
+      "digest": "2026-12-25",
+      "content_day": "2026-12-24",
+      "reappearances": [],
+      "note": "Must-read. Online 3D tomographic error volume with surface weighting guides budgeted 3DGS densification without extra Gaussian parameters, enabled by sorting-free exact ellipsoidal cone-beam renderer Lagrangian-CT; beats 3DGS-MCMC on Mip-NeRF 360 and Zip-NeRF; code released; PDF Fig. 1 embedded."
+    },
+    "2612.37980": {
+      "title": "Unbiased Direct Transmittance Estimation for Gaussian Process Implicit Surfaces",
+      "short": "GPIS Unbiased Transmittance",
+      "first_seen": "2026-12-25",
+      "digest": "2026-12-25",
+      "content_day": "2026-12-24",
+      "reappearances": [],
+      "note": "Optional-read. First unbiased continuous-ray transmittance estimator for zero-mean GPISes via 3-site control variate + Rice formula single-term forced-crossing debiasing (O(L^6) short-ray variance) + deterministic parity bound & surface-launch estimators; Fig. 1 embedded."
+    },
+    "2612.38340": {
+      "title": "SelfFence: Training-Free, Self-Calibrated Filtering for Mesh Extraction from Gaussian Splatting",
+      "short": "SelfFence",
+      "venue": "VISAPP 2027",
+      "first_seen": "2026-12-25",
+      "digest": "2026-12-25",
+      "content_day": "2026-12-24",
+      "reappearances": [],
+      "note": "Optional-read (VISAPP 2027). Drop-in training-free per-image median+2sigma filter on depth-incidence and normal-consistency angles with 80-deg fallback for TSDF mesh extraction; improves 6/6 PGSR/2DGS/RaDe-GS x DTU/T&T combinations (59/63 scenes); code released; Fig. 3 embedded."
+    },
+    "2612.39461": {
+      "title": "S3C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes",
+      "short": "S3C-GS",
+      "venue": "AAAI 2027",
+      "first_seen": "2026-12-25",
+      "digest": "2026-12-25",
+      "content_day": "2026-12-24",
+      "reappearances": [],
+      "note": "Brief (AAAI 2027). Self-calibrates physical solar trajectory from albedo-invariant temporal shadow traces without GPS and fixes it for multi-time 2DGS decomposition and continuous novel-time relighting."
+    },
+    "2612.38456": {
+      "title": "VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting",
+      "short": "VCSplat",
+      "first_seen": "2026-12-25",
+      "digest": "2026-12-25",
+      "content_day": "2026-12-24",
+      "reappearances": [],
+      "note": "Brief. Embeds a parameter-free differentiable regularized least-squares PCG color solver into pose-free feed-forward 3DGS to improve context-view fidelity and geometry learning."
+    },
+    "2612.39768": {
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "short": "MimicNow",
+      "first_seen": "2026-12-25",
+      "digest": "2026-12-25",
+      "content_day": "2026-12-24",
+      "reappearances": [],
+      "note": "Brief. World-model screening curriculum, carried-state resets, and collision-geometry reliable-region barrier achieve 0/129,514 BONES-SEED failures in 15 min on one RTX 5090 with zero-shot Unitree G1 transfer."
+    },
+    "2612.39576": {
+      "title": "PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning",
+      "short": "PrintTac",
+      "first_seen": "2026-12-25",
+      "digest": "2026-12-25",
+      "content_day": "2026-12-24",
+      "reappearances": [],
+      "note": "Brief. Sub-$35 DIY 3D-printed monolithic compliant magnetic tactile fingertip with untethered iPhone UMI pipeline and cross-instance zero-shot policy transfer."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",

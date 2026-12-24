@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-25",
+      "content_day": "2026-12-24",
+      "path": "digests/2026-12-25.md",
+      "title": "Glassmaker 以轮廓外壳、Blender VLM 智能体内壁初始化与光流全局搜索/可微光追将复杂透明物体倒角距离压低 5.7 倍，EViL 借免排序精确体渲染器 Lagrangian-CT 在训中重建 3D 误差体同预算稳压 3DGS-MCMC；随机几何无偏强制穿越透过率估计器与 PGSR/2DGS 免训练网格滤波 SelfFence（VISAPP 2027）",
+      "figs": "digests/2026-12-25/figs/",
+      "subtitle": "透明逆渲染与3DGS误差体增密"
+    },
+    {
       "date": "2026-12-24",
       "content_day": "2026-12-23",
       "path": "digests/2026-12-24.md",
