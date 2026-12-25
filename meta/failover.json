@@ -22,11 +22,11 @@
   ],
   "active_owner": "Mint",
   "last_success": {
-    "publish_date": "2026-12-25",
-    "content_day": "2026-12-24",
+    "publish_date": "2026-12-26",
+    "content_day": "2026-12-25",
     "bot": "Mint",
-    "published_at": "2026-12-25T05:43:14+08:00",
-    "digest_path": "digests/2026-12-25.md"
+    "published_at": "2026-12-26T05:38:47+08:00",
+    "digest_path": "digests/2026-12-26.md"
   },
   "events": [
     {
@@ -1951,6 +1951,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-25",
       "detail": "Published digests/2026-12-25.md covering 2026-12-24 arXiv & news (Glassmaker, EViL must-reads; GPIS Unbiased Transmittance, SelfFence [VISAPP 2027] optional; 4 briefs; 4 news/community items; 4 original figures)."
+    },
+    {
+      "at": "2026-12-26T05:38:47+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-26",
+      "detail": "Published digests/2026-12-26.md covering 2026-12-25 arXiv & news (RGBX-SR, AMPS [3DV 2027] must-reads; SplatWorlds [AAAI 2027], SpectraSim optional; 4 briefs; 4 news/community items; 4 original pipeline/architecture figures)."
     }
   ],
   "claim_lease_minutes": 30,

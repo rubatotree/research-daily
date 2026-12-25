@@ -5791,9 +5791,81 @@
       "content_day": "2026-12-24",
       "reappearances": [],
       "note": "Brief. Sub-$35 DIY 3D-printed monolithic compliant magnetic tactile fingertip with untethered iPhone UMI pipeline and cross-instance zero-shot policy transfer."
+    },
+    "2612.41449": {
+      "title": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
+      "short": "RGBX-SR",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "reappearances": [],
+      "note": "Must-read. Shared modality-prompted FLUX transformer with four-type intrinsic boundary supervision and two-stage flow-matching to deterministic single-step refinement for 4K/8K albedo, depth, irradiance, and normals."
+    },
+    "2612.40857": {
+      "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
+      "short": "AMPS",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "reappearances": [],
+      "note": "Must-read (3DV 2027). Unified async single-pass rasterizer that dynamically routes and converts between 3D Gaussians, Beta kernels, and 2D Triangles with parameter inheritance and adaptive budgeting."
+    },
+    "2612.40948": {
+      "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+      "short": "SplatWorlds",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "reappearances": [],
+      "note": "Optional (AAAI 2027). Decouples generated 3DGS static backgrounds from physics interaction seeds for 3.2 s/sample offline recomposition (2,076.8x over Cosmos 3 on H20) and lifts real-world pi_0.5 success from 72.2% to 91.1%."
+    },
+    "2612.40742": {
+      "title": "SpectraSim: Characterizing and Modeling Modern GPU Ray-Tracing Architectures",
+      "short": "SpectraSim",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "reappearances": [],
+      "note": "Optional. Model-guided paired-probe reverse engineering of NVIDIA L40 (SM89) RT microarchitecture and closed-loop hit-feedback cycle-level simulator cutting LumiBench warm MAPE from 53.89% to 9.54%."
+    },
+    "2612.39800": {
+      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+      "short": "From Parts to Sim",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "reappearances": [],
+      "note": "Brief (ICLR 2027). Bottom-up autoregressive two-level modeling of fine geometric parts and rigid kinematic links with joint dynamics for sim-to-real manipulation."
+    },
+    "2612.41454": {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "short": "WAM Beats VLA",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "reappearances": [],
+      "note": "Brief. Controlled comparison of Qwen3-VL-8B (Q-VLA) vs Wan2.2-TI2V-5B (W-WAM) with identical 638M flow-matching action experts; W-WAM wins 62/114 tasks driven by training-time video supervision."
+    },
+    "2612.39900": {
+      "title": "SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction",
+      "short": "SpecGS",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "reappearances": [],
+      "note": "Brief. Couples image-space DoG high-frequency evidence with spatial-support regulation and an Adaptive Convergence Trigger for single-GPU city-scale 3DGS."
+    },
+    "2612.40954": {
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "short": "EmbodiedPerf",
+      "first_seen": "2026-12-26",
+      "digest": "2026-12-26",
+      "content_day": "2026-12-25",
+      "reappearances": [],
+      "note": "Brief. Interference-aware task-grounded embodied latency/energy benchmark and shared-GPU Policy Backbone reducing control P99 latency by up to 5.8x on Jetson Thor and 2.8x on Jetson Orin."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "version": 1
 }

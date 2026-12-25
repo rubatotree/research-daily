@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-26",
+      "content_day": "2026-12-25",
+      "path": "digests/2026-12-26.md",
+      "title": "RGBX-SR 借共享 FLUX 主干与四类本征边界监督单步确定性超分 4K/8K 深度、法向、反照率与辐照度，AMPS（3DV 2027）在单通异步光栅化器中动态互转高斯、Beta 与三角形以 1M 预算反超 3DGS-MCMC；3DGS 具身批量合成引擎 SplatWorlds（AAAI 2027）与 NVIDIA L40 光追微架构仿真器 SpectraSim",
+      "figs": "digests/2026-12-26/figs/",
+      "subtitle": "本征先验超分与异构原语泼溅"
+    },
+    {
       "date": "2026-12-25",
       "content_day": "2026-12-24",
       "path": "digests/2026-12-25.md",
