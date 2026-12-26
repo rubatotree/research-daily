@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-27",
+      "content_day": "2026-12-26",
+      "path": "digests/2026-12-27.md",
+      "title": "PriorGuard-GS 借低秩特征适配与冻结几何解码器在稀疏大基线 3DGS 全程护航并解耦外观残差，Group-Splat（AAAI 2027）以正交码本量化与射线范数守恒约束抗噪刷新 3DGS 实例分割；中科大朝向无关缺陷网格水密化 Single-Cross 与流匹配具身策略渐进 KV 刷新流水线 PipeKV",
+      "figs": "digests/2026-12-27/figs/",
+      "subtitle": "先验护航3DGS与射线一致分割"
+    },
+    {
       "date": "2026-12-26",
       "content_day": "2026-12-25",
       "path": "digests/2026-12-26.md",

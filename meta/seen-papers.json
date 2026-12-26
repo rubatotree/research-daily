@@ -5863,9 +5863,81 @@
       "content_day": "2026-12-25",
       "reappearances": [],
       "note": "Brief. Interference-aware task-grounded embodied latency/energy benchmark and shared-GPU Policy Backbone reducing control P99 latency by up to 5.8x on Jetson Thor and 2.8x on Jetson Orin."
+    },
+    "2612.34582": {
+      "title": "PriorGuard-GS: Continuous Prior Guidance for Sparse-View Reconstruction",
+      "short": "PriorGuard-GS",
+      "first_seen": "2026-12-27",
+      "digest": "2026-12-27",
+      "content_day": "2026-12-26",
+      "reappearances": [],
+      "note": "Must-read. Plug-and-play continuous prior guidance via low-rank feature adaptation through frozen pretrained geometry decoders plus per-Gaussian appearance compensation across 6 feed-forward 3DGS models."
+    },
+    "2612.41358": {
+      "title": "Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation",
+      "short": "Group-Splat",
+      "first_seen": "2026-12-27",
+      "digest": "2026-12-27",
+      "content_day": "2026-12-26",
+      "reappearances": [],
+      "note": "Must-read (AAAI 2027). Orthogonality-regularized vector quantization of per-Gaussian features, norm-preserving ray consistency loss, and symmetric cross-entropy for noise-robust 3DGS instance segmentation."
+    },
+    "2612.34364": {
+      "title": "Watertightization of Defective Mesh via Single-Cross Consistency",
+      "short": "Single-Cross",
+      "first_seen": "2026-12-27",
+      "digest": "2026-12-27",
+      "content_day": "2026-12-26",
+      "reappearances": [],
+      "note": "Optional (USTC GCL). Orientation-independent watertight mesh reconstruction via zero-offset single-cross Defect Evidence Energy, iterative graph cuts + group refinement, and conforming stellar subdivision."
+    },
+    "2612.37657": {
+      "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
+      "short": "PipeKV",
+      "first_seen": "2026-12-27",
+      "digest": "2026-12-27",
+      "content_day": "2026-12-26",
+      "reappearances": [],
+      "note": "Optional. Layer-wise progressive KV refresh overlapping VLM encoding with action-expert denoising on dual CUDA streams, cutting p95 latency by 27.9% (pi0.5) and 26.6% (Fast-WAM) on RTX 3090."
+    },
+    "2612.23577": {
+      "title": "PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views",
+      "short": "PivotSplat",
+      "first_seen": "2026-12-27",
+      "digest": "2026-12-27",
+      "content_day": "2026-12-26",
+      "reappearances": [],
+      "note": "Brief. Dense unposed feed-forward 3DGS with training-free 3D token merging, weight-shared decoupled decoders, and stochastic solid volume rendering depth supervision."
+    },
+    "2612.32675": {
+      "title": "Beyond the Captured Views: Angular Coverage and Regularization in Per-Texel Spherical Harmonic Textures",
+      "short": "Beyond the Captured Views",
+      "first_seen": "2026-12-27",
+      "digest": "2026-12-27",
+      "content_day": "2026-12-26",
+      "reappearances": [],
+      "note": "Brief. Evaluates per-texel SH texture generalization across held-out angular gaps with local leverage diagnostics and 3DGS-rendered gap supervision."
+    },
+    "2612.36361": {
+      "title": "Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs",
+      "short": "Raiden",
+      "first_seen": "2026-12-27",
+      "digest": "2026-12-27",
+      "content_day": "2026-12-26",
+      "reappearances": [],
+      "note": "Brief (TRI). Open-source bimanual YAM data & digital-twin evaluation suite validated across 3,150 real rollouts (r=0.82 ID / 0.86 OOD) and slow-agent-to-fast-VLA sim distillation."
+    },
+    "2612.34570": {
+      "title": "NeuralCut: Data-Free Learning of Neural Reduced-Order Cut Simulation",
+      "short": "NeuralCut",
+      "first_seen": "2026-12-27",
+      "digest": "2026-12-27",
+      "content_day": "2026-12-26",
+      "reappearances": [],
+      "note": "Brief (ICLR 2027). Data-free neural skinning reduced-order cut simulation via cut-dependent scalar lifting coordinates supporting both meshes and 3DGS."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "version": 1
 }
