@@ -5935,9 +5935,81 @@
       "content_day": "2026-12-26",
       "reappearances": [],
       "note": "Brief (ICLR 2027). Data-free neural skinning reduced-order cut simulation via cut-dependent scalar lifting coordinates supporting both meshes and 3DGS."
+    },
+    "2612.37777": {
+      "title": "Painter’s GS: Progressive Residual Learning for Gaussian Splatting",
+      "short": "Painter’s GS",
+      "first_seen": "2026-12-28",
+      "digest": "2026-12-28",
+      "content_day": "2026-12-27",
+      "reappearances": [],
+      "note": "Must-read. Image-space additive multi-layer residual 3DGS with zero-centered (-0.5,0.5) Scaffold-GS color MLP and error-driven anchor init, avoiding 49x 3D alpha-blending occlusion gradient decay and improving all 9 backbones in matched iterations."
+    },
+    "2612.20533": {
+      "title": "VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces",
+      "short": "VoxWeave",
+      "first_seen": "2026-12-28",
+      "digest": "2026-12-28",
+      "content_day": "2026-12-27",
+      "reappearances": [],
+      "note": "Must-read. Decouples watertight topology construction (rule-based bicubic Bezier patch stitching on occupied voxels) from Stage-2 differentiable control-point/texture refinement, achieving 100% strict watertight rate in 4.42 min on RTX 3080 10GB."
+    },
+    "2612.33031": {
+      "title": "BvhMesh: Face-First Mesh Generation on a Bounding Volume Hierarchy",
+      "short": "BvhMesh",
+      "first_seen": "2026-12-28",
+      "digest": "2026-12-28",
+      "content_day": "2026-12-27",
+      "reappearances": [],
+      "note": "Optional (PKU / HKUST / Robbyant). Face-first parallel mesh generation via OctBVH VAE and EdgeMatch constrained 1-to-1 half-edge stitching; 0% non-manifold edges/vertices, 100% winding-consistent, ~15s/mesh on RTX 5090."
+    },
+    "2612.40383": {
+      "title": "PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects",
+      "short": "PNEO",
+      "first_seen": "2026-12-28",
+      "digest": "2026-12-28",
+      "content_day": "2026-12-27",
+      "reappearances": [],
+      "note": "Optional (ICLR 2027, Cambridge / Oxford). Composable scalar potential and Rayleigh dissipation pairwise energy operators trained only at M=2 and zero-shot generalizing to M=50 3D deformable collisions (1.87s, 293 MB VRAM)."
+    },
+    "2612.34595": {
+      "title": "SampleSplat: Efficient Feed-Forward 3D Gaussian Splatting via Scene-Aware Spatial Sampling",
+      "short": "SampleSplat",
+      "first_seen": "2026-12-28",
+      "digest": "2026-12-28",
+      "content_day": "2026-12-27",
+      "reappearances": [],
+      "note": "Brief. Decouples feed-forward 3DGS from pixel grid via scene-aware probabilistic spatial sampling across monocular/sparse/dense variable resolutions (90.97 ms monocular at 540x960)."
+    },
+    "2612.41138": {
+      "title": "C3Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting",
+      "short": "C3Splat",
+      "first_seen": "2026-12-28",
+      "digest": "2026-12-28",
+      "content_day": "2026-12-27",
+      "reappearances": [],
+      "note": "Brief (ZJU). Causal cross-view entropy modeling for feed-forward 3DGS intermediate features using geometry-aligned decoded views (-21.26% PSNR BD-rate vs CodecSplat on 8-view DL3DV)."
+    },
+    "2612.39485": {
+      "title": "Upside-Down Craters and Inverted Mountains: A Light-from-Above Prior in Monocular Depth Foundation Models",
+      "short": "Upside-Down Craters",
+      "first_seen": "2026-12-28",
+      "digest": "2026-12-28",
+      "content_day": "2026-12-27",
+      "reappearances": [],
+      "note": "Brief. Shows 21/21 monocular depth foundation models exhibit a light-from-above shading bias on rendered terrain (17/21 on real Mars sites), inverting ridges and valleys under reversed lighting."
+    },
+    "2612.38437": {
+      "title": "NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency",
+      "short": "NUDGE",
+      "first_seen": "2026-12-28",
+      "digest": "2026-12-28",
+      "content_day": "2026-12-27",
+      "reappearances": [],
+      "note": "Brief (UMN). Lightweight per-step bounded action corrector for delayed VLA chunks without language/hidden features, validated on LIBERO and ALOHA2 real robot and composable with RTC."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "version": 1
 }

@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-28",
+      "content_day": "2026-12-27",
+      "path": "digests/2026-12-28.md",
+      "title": "Painter’s GS 以图像空间有符号残差层避开 49× 遮挡梯度衰减同迭代普涨 9 款 3DGS，VoxWeave 借体素规则缝合双三次 Bézier 曲面单卡 RTX 3080 4.4 分钟拿满 100% 严格水密；北大先面后边零非流形生成 BvhMesh 与仅训双物体即外推 50 柔体的 PNEO（ICLR 2027）",
+      "figs": "digests/2026-12-28/figs/",
+      "subtitle": "3DGS分层残差与严格水密重建"
+    },
+    {
       "date": "2026-12-27",
       "content_day": "2026-12-26",
       "path": "digests/2026-12-27.md",
