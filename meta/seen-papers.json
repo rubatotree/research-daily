@@ -6007,9 +6007,81 @@
       "content_day": "2026-12-27",
       "reappearances": [],
       "note": "Brief (UMN). Lightweight per-step bounded action corrector for delayed VLA chunks without language/hidden features, validated on LIBERO and ALOHA2 real robot and composable with RTC."
+    },
+    "2612.35454": {
+      "title": "Martel: A Persistent 3D World Generator",
+      "short": "Martel",
+      "first_seen": "2026-12-29",
+      "digest": "2026-12-29",
+      "content_day": "2026-12-28",
+      "reappearances": [],
+      "note": "Must-read (World Labs / Mainframe Industries). Native 3D world generator continuing from Atlas 14B with RICE 3D cell poses and unified truncated UDF across meshes + RGB-D; hierarchical 80m layout + 10m detail blocks producing 3DGS or 9-channel relightable PBR meshes with top-down map editing and outpainting."
+    },
+    "2612.34987": {
+      "title": "DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting",
+      "short": "DUET",
+      "first_seen": "2026-12-29",
+      "digest": "2026-12-29",
+      "content_day": "2026-12-28",
+      "reappearances": [],
+      "note": "Must-read (TU Berlin / Fraunhofer HHI). Post-hoc two-output framework on frozen dynamic 3DGS separating fused predictive error U_pred from occlusion-aware training-view support U_occ (0.85-0.91 AUROC) with Mondrian support-stratified conformal calibration; low-support regions gain 17.7e-3 more L1 reduction from added frames at matched error."
+    },
+    "2612.40376": {
+      "title": "PercepTune: Human-Perception-Guided Code Search for Graphics Programming",
+      "short": "PercepTune",
+      "first_seen": "2026-12-29",
+      "digest": "2026-12-29",
+      "content_day": "2026-12-28",
+      "reappearances": [],
+      "note": "Optional (University of Rochester / Meta). Decouples LLM hyperprogram structural search from TabPFN v2 cross-hyperprogram EHVI Bayesian parameter tuning with an 11-parameter 2-IFC learned perceptual JOD metric; beats ColorVideoVDP (82% Godot / 68% 3DGS.cpp) and black-box coding agents in subjective studies."
+    },
+    "2612.40013": {
+      "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion",
+      "short": "Virtual Hand",
+      "first_seen": "2026-12-29",
+      "digest": "2026-12-29",
+      "content_day": "2026-12-28",
+      "reappearances": [],
+      "note": "Optional (XJTLU / UNSW). Diagnoses gripper-aiming causal confusion in sim-trained VLAs; redraws arm at virtual TCP in nominal grasp via coupled SE(3) maps without retraining, lifting pi_0.5 real-robot 2.5mm insertion from 17.5% to 95% (90.8% across 120 episodes) and 99.8% in sim at 45 deg tilt."
+    },
+    "2612.12775": {
+      "title": "SDForcer: Cell-Local Surface-Distance Forcing for O-Voxel Shape Autoencoding",
+      "short": "SDForcer",
+      "first_seen": "2026-12-29",
+      "digest": "2026-12-29",
+      "content_day": "2026-12-28",
+      "reappearances": [],
+      "note": "Brief. Adds corner unsigned-distance query features into TRELLIS.2 O-Voxel decoder while preserving field-free extraction; cuts mesh distance by 4.4% on Toys4k-PBR 512 (96% of shapes) and transfers zero-shot to 1024."
+    },
+    "2612.19636": {
+      "title": "LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting",
+      "short": "LapDiGS",
+      "first_seen": "2026-12-29",
+      "digest": "2026-12-29",
+      "content_day": "2026-12-28",
+      "reappearances": [],
+      "note": "Brief (Vanderbilt University). Multi-control LTX-2.3 video diffusion initializes relightable mesh-bound 3DGS for interactive laparoscopic simulation (17.57 FPS on 1x A6000, 84.97% PCK@3px, 66.9% lower COLMAP Chamfer error)."
+    },
+    "2612.40976": {
+      "title": "eta_0: On the Emergence of Robot Use Capabilities in Agentic Models",
+      "short": "eta_0 (OpenETA)",
+      "first_seen": "2026-12-29",
+      "digest": "2026-12-29",
+      "content_day": "2026-12-28",
+      "reappearances": [],
+      "note": "Brief (OpenETA Team / OpenMOSS). Open-source 27B agentic model for robot use; sim-only fine-tuning on 2,083 LIBERO trajectories lifts RoboCasa from 25.0% to 50.4% and transfers to Franka, reaching 81.0% on LIBERO-Pro."
+    },
+    "2612.39999": {
+      "title": "What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing",
+      "short": "BudgetMix",
+      "first_seen": "2026-12-29",
+      "digest": "2026-12-29",
+      "content_day": "2026-12-28",
+      "reappearances": [],
+      "note": "Brief (Arizona State University). Surrogate-guided budget-aware adaptive data mixture across sim/real sources for policy hill climbing, cutting cumulative collection cost up to 50% across 5 sim settings and Unitree G1."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "version": 1
 }

@@ -22,11 +22,11 @@
   ],
   "active_owner": "Mint",
   "last_success": {
-    "publish_date": "2026-12-28",
-    "content_day": "2026-12-27",
+    "publish_date": "2026-12-29",
+    "content_day": "2026-12-28",
     "bot": "Mint",
-    "published_at": "2026-12-28T05:44:13+08:00",
-    "digest_path": "digests/2026-12-28.md"
+    "published_at": "2026-12-29T05:39:51+08:00",
+    "digest_path": "digests/2026-12-29.md"
   },
   "events": [
     {
@@ -1972,6 +1972,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-28",
       "detail": "Published digests/2026-12-28.md (Monday pre-announcement cross-category unseen scan: Painter’s GS, VoxWeave must-reads; BvhMesh, PNEO [ICLR 2027] optional; 4 briefs; 4 news/community items; 4 original pipeline/architecture figures)."
+    },
+    {
+      "at": "2026-12-29T05:39:51+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-29",
+      "detail": "Published digests/2026-12-29.md (Tuesday post-holiday cross-category unseen scan: Martel, DUET must-reads; PercepTune, Virtual Hand optional; 4 briefs; 4 news/community items; 5 original pipeline/architecture figures)."
     }
   ],
   "claim_lease_minutes": 30,

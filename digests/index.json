@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-29",
+      "content_day": "2026-12-28",
+      "path": "digests/2026-12-29.md",
+      "title": "World Labs 原生 3D 世界生成器 Martel 以统一截断 UDF 产出 80 m 持久 3DGS 与 9 通道可重光照 PBR 网格，DUET 在冻结动态 3DGS 上分离预测误差与遮挡感知观测支撑；人眼感知引导图形代码搜索 PercepTune 与零重训数字孪生抓取规范化 Virtual Hand",
+      "figs": "digests/2026-12-29/figs/",
+      "subtitle": "原生3D世界生成与动态高斯可信度"
+    },
+    {
       "date": "2026-12-28",
       "content_day": "2026-12-27",
       "path": "digests/2026-12-28.md",
