@@ -6079,9 +6079,83 @@
       "content_day": "2026-12-28",
       "reappearances": [],
       "note": "Brief (Arizona State University). Surrogate-guided budget-aware adaptive data mixture across sim/real sources for policy hill climbing, cutting cumulative collection cost up to 50% across 5 sim settings and Unitree G1."
+    },
+    "2612.43142": {
+      "title": "LaRenderer: Latent-Space Rendering for Physically-Based Scene Representation",
+      "short": "LaRenderer",
+      "first_seen": "2026-12-30",
+      "digest": "2026-12-30",
+      "content_day": "2026-12-29",
+      "reappearances": [],
+      "note": "Must-read (University of Toronto / Vector Institute). Sparse voxel latent compression (16x SC-VAE) + non-causal hybrid linear-softmax global transport encoder + 1-step distilled ray-conditioned flow decoder; renders 1M-tri CAD GI & caustics in 0.24-0.36 s/frame on H100 and supports differentiable latent inverse rendering."
+    },
+    "2612.41484": {
+      "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+      "short": "DEYES",
+      "first_seen": "2026-12-30",
+      "digest": "2026-12-30",
+      "content_day": "2026-12-29",
+      "venue": "ICLR 2027",
+      "reappearances": [],
+      "note": "Must-read (UIUC, ICLR 2027). Transfers DINOv3 ConvNeXt visual priors via 4x pixel-shuffle upsampling + auxiliary buffer tower to a radiance-conserving partitioning kernel pyramid; beats OIDN 2.5 & OptiX 9.1 across 1-512 spp on 39 unseen Mitsuba 3 scenes, saving 31-45% PSNR / 50-81% L1-LPIPS end-to-end wall time, deployed at 5/18 FPS INT8 on A40."
+    },
+    "2612.42598": {
+      "title": "Hybrid Mesh and Gaussian Representations for Efficient Rendering of Radiance Fields",
+      "short": "Hybrid Mesh-GS",
+      "first_seen": "2026-12-30",
+      "digest": "2026-12-30",
+      "content_day": "2026-12-29",
+      "reappearances": [],
+      "note": "Optional-read (University of Toronto / Meta). Differentiable soft-occlusion hybrid rendering equation jointly optimizing a lightweight (<1M faces) UV-textured mesh (20k surfels + shared 4D neural field) and sparse 3DGS; up to 0.1 better LPIPS at matched speed on consumer RTX 5090 Vulkan meshlet+splat rasterizer."
+    },
+    "2612.45358": {
+      "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+      "short": "MimicDuo",
+      "first_seen": "2026-12-30",
+      "digest": "2026-12-30",
+      "content_day": "2026-12-29",
+      "reappearances": [],
+      "note": "Optional-read (THU / SJTU / SII / HKUST(GZ) / NEU / Motphys / UC Berkeley). Co-designs fixed-topology differentiable CUDA rigid-body solver MotrixGrad (6.67M env steps/s, 0.74 GiB) with two-horizon training (full-library forward drift screening + 0.48 s SAPO + HL-Gauss value + block-diagonal mirror-equivariant network); 0 failures on 129,514 BONES-SEED motions in 15.3 min on 1x RTX 5090 under scON."
+    },
+    "2612.45159": {
+      "title": "SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds",
+      "short": "SPARSE",
+      "first_seen": "2026-12-30",
+      "digest": "2026-12-30",
+      "content_day": "2026-12-29",
+      "reappearances": [],
+      "note": "Brief (TUM / MCML). Ray and spatial error bounds motivating training-free 95% blending-weight coverage pruning followed by center-distance moment-matched merging; +1.1 to +1.6 dB PSNR over strongest training-free baseline at 10% retention on 3DGS-MCMC benchmarks."
+    },
+    "2612.45186": {
+      "title": "Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second",
+      "short": "FlashSfM",
+      "first_seen": "2026-12-30",
+      "digest": "2026-12-30",
+      "content_day": "2026-12-29",
+      "reappearances": [],
+      "note": "Brief (UBC / Columbia University). Classical batched GPU SfM computing Mip-NeRF 360 poses from JPEG files in 0.42 s on RTX 4090; coupled in-process with InstantGS reaches photo-to-trained-3DGS in 0.95 s (1.81 s Fine)."
+    },
+    "2612.44729": {
+      "title": "SemChartGS: Semantic Chart-Conditioned Reconstruction of Textured Mesh Assets from Gaussian Splatting",
+      "short": "SemChartGS",
+      "first_seen": "2026-12-30",
+      "digest": "2026-12-30",
+      "content_day": "2026-12-29",
+      "venue": "AAAI 2027",
+      "reappearances": [],
+      "note": "Brief (ZJU / SIAS-ZJU / SIMIS, AAAI 2027). Shared semantically guided surface charts (2DGS + PartField via Gaussian VSA) linking topology refinement and UV unwrapping; 64x fewer UV islands and 1.25 mean triangle aspect ratio."
+    },
+    "2612.43824": {
+      "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+      "short": "BlenderWorks",
+      "first_seen": "2026-12-30",
+      "digest": "2026-12-30",
+      "content_day": "2026-12-29",
+      "reappearances": [],
+      "note": "Brief (USTC / CUHK / FDU / THU / UESTC). 67 engineering-grounded Blender tasks (Build/Animate/Revise, 505 Bind-then-Probe world-space checks); top frontier model scores 81.4% mean but only 49.3% full pass and 0/8 on 3D clearance routing."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "version": 1
 }

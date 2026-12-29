@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-30",
+      "content_day": "2026-12-29",
+      "path": "digests/2026-12-30.md",
+      "title": "LaRenderer 以稀疏体素潜体积与非因果线性–Softmax 混合编码单步渲染百万面全局光照与焦散，DEYES（ICLR 2027）将 DINOv3 视觉先验迁入线性 HDR 蒙特卡洛降噪在未见 Mitsuba 3 上全档胜过 OIDN/OptiX；消费卡软遮挡混合网格–高斯光栅化 Hybrid Mesh-GS 与无世界模型单卡 15 分钟零摔倒人形控制 MimicDuo",
+      "figs": "digests/2026-12-30/figs/",
+      "subtitle": "潜空间物理光传输与蒙特卡洛降噪"
+    },
+    {
       "date": "2026-12-29",
       "content_day": "2026-12-28",
       "path": "digests/2026-12-29.md",

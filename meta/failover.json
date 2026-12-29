@@ -22,11 +22,11 @@
   ],
   "active_owner": "Mint",
   "last_success": {
-    "publish_date": "2026-12-29",
-    "content_day": "2026-12-28",
+    "publish_date": "2026-12-30",
+    "content_day": "2026-12-29",
     "bot": "Mint",
-    "published_at": "2026-12-29T05:39:51+08:00",
-    "digest_path": "digests/2026-12-29.md"
+    "published_at": "2026-12-30T05:43:04+08:00",
+    "digest_path": "digests/2026-12-30.md"
   },
   "events": [
     {
@@ -1979,6 +1979,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-29",
       "detail": "Published digests/2026-12-29.md (Tuesday post-holiday cross-category unseen scan: Martel, DUET must-reads; PercepTune, Virtual Hand optional; 4 briefs; 4 news/community items; 5 original pipeline/architecture figures)."
+    },
+    {
+      "at": "2026-12-30T05:43:04+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2026-12-30",
+      "detail": "Published digests/2026-12-30.md covering 2026-12-29 post-holiday arXiv wave & news (LaRenderer, DEYES [ICLR 2027] must-reads; Hybrid Mesh-GS, MimicDuo optional; 4 briefs: SPARSE, FlashSfM, SemChartGS [AAAI 2027], BlenderWorks; 4 news/community items; 5 original paper figures)."
     }
   ],
   "claim_lease_minutes": 30,
