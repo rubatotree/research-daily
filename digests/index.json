@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2026-12-31",
+      "content_day": "2026-12-30",
+      "path": "digests/2026-12-31.md",
+      "title": "北大 LumiField 以表面对齐辐照度场 E/π 解耦可控视频重光照并提 RPDE 破除调色作弊，Adaptive Worlds for WoS 借前向离散影响传播实现蒙特卡洛 PDE 按需 LoD 与百倍局域更新；30 FPS 表面对齐可编辑 3DGS SLAM（SurfInst-GS）与 RoboSynChallenge 2026 双冠报告 Failure-Driven Flywheel",
+      "figs": "digests/2026-12-31/figs/",
+      "subtitle": "表面辐照度重光照与WoS按需LoD"
+    },
+    {
       "date": "2026-12-30",
       "content_day": "2026-12-29",
       "path": "digests/2026-12-30.md",

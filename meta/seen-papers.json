@@ -6153,9 +6153,82 @@
       "content_day": "2026-12-29",
       "reappearances": [],
       "note": "Brief (USTC / CUHK / FDU / THU / UESTC). 67 engineering-grounded Blender tasks (Build/Animate/Revise, 505 Bind-then-Probe world-space checks); top frontier model scores 81.4% mean but only 49.3% full pass and 0/8 on 3D clearance routing."
+    },
+    "2612.46125": {
+      "title": "LumiField: Light Videos Like CG -- Video Relighting with Surface-Aligned Irradiance Fields",
+      "short": "LumiField",
+      "first_seen": "2026-12-31",
+      "digest": "2026-12-31",
+      "content_day": "2026-12-30",
+      "reappearances": [],
+      "note": "Must-read (PKU). Two-tower CG-style video relighting decoupling surface-aligned E/pi Light layer construction (3D octree cross-frame scene memory + visibility/illumination correction) from frozen Wan2.2-TI2V-5B generation; introduces RPDE metric; +5.41 dB PSNR and >50% RPDE reduction over baselines."
+    },
+    "2612.46517": {
+      "title": "Adaptive Worlds for Walk on Spheres: See Only What Matters by On-demand Level of Details",
+      "short": "Adaptive Worlds for WoS",
+      "first_seen": "2026-12-31",
+      "digest": "2026-12-31",
+      "content_day": "2026-12-30",
+      "reappearances": [],
+      "note": "Must-read (HIT Shenzhen). Query-dependent LoD for grid-free Monte Carlo PDE solvers via Discrete Influence Propagation (DIP) with octree spatial elimination, spectral slow-mode summation, dipole incremental updates, interval early stopping, and harmonic-extension local edits (63-338x faster local updates)."
+    },
+    "2612.45777": {
+      "title": "SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing",
+      "short": "SurfInst-GS",
+      "first_seen": "2026-12-31",
+      "digest": "2026-12-31",
+      "content_day": "2026-12-30",
+      "reappearances": [],
+      "note": "Optional read (Nankai University). Decoupled ~30 FPS RGB-D 3DGS SLAM with 2DGS flatness + 12-d hypersphere contrastive field + semantic-gradient splitting, 4.07 s MLLM-free SigLIP2/CRF purification, and 2-3 s 1-3 orthogonal support-plane editing (98.66% secondary-plane fill); 15.97 GB peak VRAM."
+    },
+    "2612.46009": {
+      "title": "Failure-Driven Flywheel",
+      "short": "Failure-Driven Flywheel",
+      "first_seen": "2026-12-31",
+      "digest": "2026-12-31",
+      "content_day": "2026-12-30",
+      "reappearances": [],
+      "note": "Optional read (FMC3 / SJTU / RUC; 1st place in NeurIPS 2026 RoboSynChallenge sim & real-robot finals). LLM-diagnosed 3-layer failure flywheel (80.8% official sim, 78.0% real robot across 10 bimanual tasks); highlights wrist-camera mount shift (20/20->1/20) and masked deliberate deviation for recovery."
+    },
+    "2612.45778": {
+      "title": "VDASplat: Feed-Forward Viewpoint-Guided Decoupled Adaptation and Rendering",
+      "short": "VDASplat",
+      "first_seen": "2026-12-31",
+      "digest": "2026-12-31",
+      "content_day": "2026-12-30",
+      "reappearances": [],
+      "note": "Brief (UC Davis). Decouples frozen 3D foundation model (WM2.0) adaptation via AMVA shared aggregation + VGM per-viewpoint Gaussian residual modulation; 5.4x faster than RDGSplat (4.12 s on DL3DV 16-view) and beats per-scene 3DGS on Mip-NeRF 360 32-view without GT poses."
+    },
+    "2612.45572": {
+      "title": "Agentic Interactive Real-to-Sim for Robotic Manipulation",
+      "short": "Agentic Interactive Real-to-Sim",
+      "first_seen": "2026-12-31",
+      "digest": "2026-12-31",
+      "content_day": "2026-12-30",
+      "reappearances": [],
+      "note": "Brief (UIC / UIUC / ASU). Introduces dynamic leakage-free Sim2SimBench and evaluates scaffold-free GPT-6.2 Astra active physical probing; accurate visual/mass recovery (0.5-12.9% weighed error) but poor friction identification and real held-out push generalization."
+    },
+    "2612.46813": {
+      "title": "Proxyboros: Motion-Faithful Dynamic Self-Intersection Repair for Rigged Mesh Animations",
+      "short": "Proxyboros",
+      "first_seen": "2026-12-31",
+      "digest": "2026-12-31",
+      "content_day": "2026-12-30",
+      "venue": "ICLR 2027",
+      "reappearances": [],
+      "note": "Brief (CityU HK, ICLR 2027). Progressive mesh-space collision-free proxy exploration coupled with rig-space pose adaptation to repair dynamic self-intersections while preserving original skeletal motion."
+    },
+    "2612.46019": {
+      "title": "Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning",
+      "short": "Idle-Frame Removal Pitfall",
+      "first_seen": "2026-12-31",
+      "digest": "2026-12-31",
+      "content_day": "2026-12-30",
+      "reappearances": [],
+      "note": "Brief (Northeastern University). Shows standard pause/idle-frame trimming in teleop exports cuts right at pre-grasp pauses, dropping or bordering 49% (stacking) and 29% (pouring) of gripper events and degrading pi0.5 gripper actuation."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "version": 1
 }
