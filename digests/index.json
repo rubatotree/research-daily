@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2027-01-01",
+      "content_day": "2026-12-31",
+      "path": "digests/2027-01-01.md",
+      "title": "清华 GaIR-Agent 以三 Agent 闭环按需调用材质先验并借 EAPO 发光体感知物理优化刷新室内外 3DGS 重光照，Stanford Patronus 用单侧阴影一致性在纯 RGB 室内场景砍半飘点质量；跨模态 Wi-Fi 逆渲染 WiGS 与单目视频 Agentic Real2Sim 框架 ActMirror",
+      "figs": "digests/2027-01-01/figs/",
+      "subtitle": "逆渲染闭环与阴影几何监督"
+    },
+    {
       "date": "2026-12-31",
       "content_day": "2026-12-30",
       "path": "digests/2026-12-31.md",

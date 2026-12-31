@@ -6226,9 +6226,82 @@
       "content_day": "2026-12-30",
       "reappearances": [],
       "note": "Brief (Northeastern University). Shows standard pause/idle-frame trimming in teleop exports cuts right at pre-grasp pauses, dropping or bordering 49% (stacking) and 29% (pouring) of gripper events and degrading pi0.5 gripper actuation."
+    },
+    "2612.48566": {
+      "title": "GaIR-Agent: Gaussian Inverse Rendering via Closed-Loop Reasoning and Physical Refinement",
+      "short": "GaIR-Agent",
+      "first_seen": "2027-01-01",
+      "digest": "2027-01-01",
+      "content_day": "2026-12-31",
+      "reappearances": [],
+      "note": "Must-read (Tsinghua AIR & Qiuzhen College). Multi-agent closed-loop Gaussian inverse rendering (Scene Analysis, Evaluator, Planner with Qwen3.8-27B) cutting Cosmos material-target generation time by 85.6% indoors / 90.2% outdoors, plus Emitter-Aware Physical Optimization (EAPO) separating visible emission from proxy illumination and adding one-bounce indoor / GGX-visibility outdoor transport. Full HTML read; Fig. 2 & Fig. 4 embedded."
+    },
+    "2612.47729": {
+      "title": "Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting",
+      "short": "Patronus",
+      "first_seen": "2027-01-01",
+      "digest": "2027-01-01",
+      "content_day": "2026-12-31",
+      "reappearances": [],
+      "note": "Must-read (Stanford University). Plug-and-play one-sided shadow-consistency loss using opacity shadow maps on gsplat and a DINOv3 shadow/light predictor trained solely on 411K ray-traced ProcTHOR renders; halves 3DGS floater mass across all 32 sim/real scenes and lowers depth error by 21% at unchanged PSNR, removing a further 35% floaters when plugged into Opacity L1 / Floaters No More / FSGS. Full HTML read; Fig. 2 & Fig. 4 embedded."
+    },
+    "2612.47329": {
+      "title": "WiGS: WiFi-Informed Gaussian Splatting for Physically Grounded Reconstruction and Relighting",
+      "short": "WiGS",
+      "first_seen": "2027-01-01",
+      "digest": "2027-01-01",
+      "content_day": "2026-12-31",
+      "reappearances": [],
+      "note": "Optional read (University of Alberta & Huawei Noah's Ark Lab). Joint optical-RF 2DGS inverse rendering coupling a unified conductor-dielectric Fresnel renderer, differentiable first-order facet Wi-Fi scattering forward model, and two-level RF-conditioned Stokes polarization gating to disambiguate metals and dielectrics under limited lighting. Full HTML read; Fig. 2 embedded."
+    },
+    "2612.48047": {
+      "title": "ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos",
+      "short": "ActMirror",
+      "first_seen": "2027-01-01",
+      "digest": "2027-01-01",
+      "content_day": "2026-12-31",
+      "reappearances": [],
+      "note": "Optional read (Nanjing University). Open-ended multimodal coding agent harness combining FAH-L hand estimation, hand-priority spatial anchoring, shared rigid tracking with independent editable Blender asset export, and MuJoCo cross-video grasp/policy reuse. Full HTML read; Fig. 2 embedded."
+    },
+    "2612.47553": {
+      "title": "What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry",
+      "short": "Honest Few-View GS Eval",
+      "first_seen": "2027-01-01",
+      "digest": "2027-01-01",
+      "content_day": "2026-12-31",
+      "reappearances": [],
+      "note": "Brief (UMass Amherst). 4,244 controlled runs on LLFF, Mip-NeRF 360, and DTU showing all-image COLMAP pose leakage hides up to 3.07 dB PSNR and 0.50 mm CD cost of training-only feedforward poses, while training-pose refinement recovers ~2/3 of the gap."
+    },
+    "2612.48844": {
+      "title": "CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction",
+      "short": "CoSplat",
+      "first_seen": "2027-01-01",
+      "digest": "2027-01-01",
+      "content_day": "2026-12-31",
+      "venue": "ICLR 2027",
+      "reappearances": [],
+      "note": "Brief (NWPU et al., ICLR 2027). Feed-forward 2DGS framework with Geometry-Calibrated Normal Supervision (GCNS) and Confidence-Guided Tangent-Plane Depth Propagation (TDP), reaching 0.92 mm mean CD on DTU 3-view in 0.6 s."
+    },
+    "2612.47350": {
+      "title": "ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models",
+      "short": "ShaderArt",
+      "first_seen": "2027-01-01",
+      "digest": "2027-01-01",
+      "content_day": "2026-12-31",
+      "reappearances": [],
+      "note": "Brief (The Hebrew University of Jerusalem). Releases 180K GLSL ShadeSet dataset and trains Qwen2.5-VL-7B with LoRA + edge-selection GRPO using render-and-compare CLIP reward, achieving 0.0158 CLIP dist (93.1% compile rate), outperforming GPT-5.5 and Gemini 3.1 Pro."
+    },
+    "2612.47436": {
+      "title": "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO",
+      "short": "Action Replay Audit in LIBERO",
+      "first_seen": "2027-01-01",
+      "digest": "2027-01-01",
+      "content_day": "2026-12-31",
+      "reappearances": [],
+      "note": "Brief. Paired replay audit of 4,500 VLA action sequences in WoVR/LIBERO showing 27.0% (865/3,207) of visually accepted rollouts fail upon simulator replay, whereas the same policy succeeds in 71.3% of those initial states with simulator feedback."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "version": 1
 }

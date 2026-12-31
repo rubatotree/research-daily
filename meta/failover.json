@@ -22,11 +22,11 @@
   ],
   "active_owner": "Mint",
   "last_success": {
-    "publish_date": "2026-12-31",
-    "content_day": "2026-12-30",
+    "publish_date": "2027-01-01",
+    "content_day": "2026-12-31",
     "bot": "Mint",
-    "published_at": "2026-12-31T05:38:29+08:00",
-    "digest_path": "digests/2026-12-31.md"
+    "published_at": "2027-01-01T05:37:32+08:00",
+    "digest_path": "digests/2027-01-01.md"
   },
   "events": [
     {
@@ -1993,6 +1993,13 @@
       "bot": "Mint",
       "publish_date": "2026-12-31",
       "detail": "Published digests/2026-12-31.md covering 2026-12-30 arXiv wave & news (LumiField, Adaptive Worlds for WoS must-reads; SurfInst-GS, Failure-Driven Flywheel optional; 4 briefs: VDASplat, Agentic Interactive Real-to-Sim, Proxyboros [ICLR 2027], Idle-Frame Removal Pitfall; 4 news/community items; 5 original paper figures)."
+    },
+    {
+      "at": "2027-01-01T05:37:32+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2027-01-01",
+      "detail": "Published digests/2027-01-01.md covering 2026-12-31 arXiv wave & news (GaIR-Agent, Patronus must-reads; WiGS, ActMirror optional; 4 briefs: Honest Few-View GS Eval, CoSplat [ICLR 2027], ShaderArt, Action Replay Audit in LIBERO; 4 news/community items; 6 original paper figures)."
     }
   ],
   "claim_lease_minutes": 30,
