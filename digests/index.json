@@ -3,6 +3,14 @@
   "dating": "digest_date = publish date (HKT morning); content covers previous calendar day new items",
   "digests": [
     {
+      "date": "2027-01-02",
+      "content_day": "2027-01-01",
+      "path": "digests/2027-01-02.md",
+      "title": "MatDuet（ICLR 2027）用冻结视频虚拟测角仪与 Agent—可微渲染交替闭环生成可编辑 Blender 程序化材质，CATCH 以单次查表 Minkowski 包络、解析冷路径与 89 条 Lean 4 证明取代 3DGUT 七点 UT 实现非线性 3DGS 零漏像素；出生朝向单面在线建图 Online-Instant2DGS 与单张 Intel Arc Pro B70 24 ms 混合量化部署 π0.5",
+      "figs": "digests/2027-01-02/figs/",
+      "subtitle": "程序化材质反演与非线性3DGS"
+    },
+    {
       "date": "2027-01-01",
       "content_day": "2026-12-31",
       "path": "digests/2027-01-01.md",

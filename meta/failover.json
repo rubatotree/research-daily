@@ -22,11 +22,11 @@
   ],
   "active_owner": "Mint",
   "last_success": {
-    "publish_date": "2027-01-01",
-    "content_day": "2026-12-31",
+    "publish_date": "2027-01-02",
+    "content_day": "2027-01-01",
     "bot": "Mint",
-    "published_at": "2027-01-01T05:37:32+08:00",
-    "digest_path": "digests/2027-01-01.md"
+    "published_at": "2027-01-02T05:38:24+08:00",
+    "digest_path": "digests/2027-01-02.md"
   },
   "events": [
     {
@@ -2000,6 +2000,13 @@
       "bot": "Mint",
       "publish_date": "2027-01-01",
       "detail": "Published digests/2027-01-01.md covering 2026-12-31 arXiv wave & news (GaIR-Agent, Patronus must-reads; WiGS, ActMirror optional; 4 briefs: Honest Few-View GS Eval, CoSplat [ICLR 2027], ShaderArt, Action Replay Audit in LIBERO; 4 news/community items; 6 original paper figures)."
+    },
+    {
+      "at": "2027-01-02T05:38:24+08:00",
+      "type": "publish",
+      "bot": "Mint",
+      "publish_date": "2027-01-02",
+      "detail": "Published digests/2027-01-02.md covering 2027-01-01 arXiv wave & news (MatDuet [ICLR 2027], CATCH must-reads; Online-Instant2DGS, pi0.5 on Arc Pro B70 optional; 4 briefs: PrefixSplat, Triangle Splatting Codec, WorldRW, Self-Teaching Robot in Sim; 4 news/community items: TRELLIS.3, Grok 5, Optimus Gen 3, Codex/Anthropic privacy follow-up; 5 original paper figures)."
     }
   ],
   "claim_lease_minutes": 30,

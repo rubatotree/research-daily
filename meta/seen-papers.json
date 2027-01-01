@@ -6299,9 +6299,82 @@
       "content_day": "2026-12-31",
       "reappearances": [],
       "note": "Brief. Paired replay audit of 4,500 VLA action sequences in WoVR/LIBERO showing 27.0% (865/3,207) of visually accepted rollouts fail upon simulator replay, whereas the same policy succeeds in 71.3% of those initial states with simulator feedback."
+    },
+    "2612.49288": {
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "short": "MatDuet",
+      "first_seen": "2027-01-02",
+      "digest": "2027-01-02",
+      "content_day": "2027-01-01",
+      "venue": "ICLR 2027",
+      "reappearances": [],
+      "note": "Must-read (Stanford/UCSD/NVIDIA, ICLR 2027). Frozen VideoNeuMat virtual gonioreflectometer (6 relightings + 6 oblique views) + 6-round interleaved Claude Code Opus 5 Blender shader writing & PyTorch differentiable proxy optimization (multiscale Gram + 16x16 tone loss) gated by Cycles LPIPS; reduces LPIPS 9.3%-26.1% across MatSynth/Blender/Substance/Real; original Fig. 2 embedded."
+    },
+    "2612.51075": {
+      "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+      "short": "CATCH",
+      "first_seen": "2027-01-02",
+      "digest": "2027-01-02",
+      "content_day": "2027-01-01",
+      "reappearances": [],
+      "note": "Must-read (Cosmin Bararu). Replaces 3DGUT 7-point UT with centered sum-of-squares pinhole dual conic, 1-load S^2 Rayleigh LUT + division-free Minkowski pad (+ Banach RS radius), analytic ColdEllipsoidSector, CenterSpan, affine 3D ray-patch Lagrange cones, and 8x8 subtiles; 0 missed tiles (PSNR=inf on exact-ray oracle), 89 Lean 4.37.1 theorems; original Fig. 2 and Fig. 9 embedded."
+    },
+    "2612.49609": {
+      "title": "Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping",
+      "short": "Online-Instant2DGS",
+      "first_seen": "2027-01-02",
+      "digest": "2027-01-02",
+      "content_day": "2027-01-01",
+      "reappearances": [],
+      "note": "Optional-read (UCAS). Birth-oriented one-sided 2DGS visibility cuts early-view drift 55%-74% across ScanNet+Replica, persistent CUDA Graph + shared geometry Jacobian reaches 23.59x-41.83x speedup (18.14/10.23 ms/frame on RTX 3090 vs 2DGS-SLAM), plus ray-depth dispersion sigma_z mesh readout and transactional edits with history invalidation; original Fig. 1 embedded."
+    },
+    "2612.50598": {
+      "title": "Serving pi0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+      "short": "pi0.5 on Arc Pro B70",
+      "first_seen": "2027-01-02",
+      "digest": "2027-01-02",
+      "content_day": "2027-01-01",
+      "reappearances": [],
+      "note": "Optional-read (Intel). Serves pi0.5 on single 230W Arc Pro B70 via vla.cpp SYCL graph replay + FoldQuant W4A4 prefix + INT8 ViT + 2-bit W2A8 action expert in 24.0 ms p50 (98.1% standard LIBERO, 5.5 J/call proxy), uncovers +15.0 pt normalization-stat mismatch in public vrfai/pi05-libero-gguf, and diagnoses moving-scene latency vs look-ahead/two-frame fine-tuning; original Fig. 1 embedded."
+    },
+    "2612.51054": {
+      "title": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
+      "short": "PrefixSplat",
+      "first_seen": "2027-01-02",
+      "digest": "2027-01-02",
+      "content_day": "2027-01-01",
+      "reappearances": [],
+      "note": "Brief (Cosmin Bararu). Training-free multi-camera shared LoD for 3DGS ordering splats once per spatial block so wide/telephoto lenses read prefixes from one list (with Lean 4 proofs), beating block-matched PRoGS with 25.7%-29.8% fewer stored original records."
+    },
+    "2612.51081": {
+      "title": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
+      "short": "Triangle Splatting Codec",
+      "first_seen": "2027-01-02",
+      "digest": "2027-01-02",
+      "content_day": "2027-01-01",
+      "reappearances": [],
+      "note": "Brief (Boise State University). Training-image-free, retraining-free codec for Triangle Splatting coding Morton-ordered geometry first and rebuilding an unstored octree on both ends for RAHT appearance coding; 21.2x average compression across 13 scenes at 0.28 dB PSNR drop."
+    },
+    "2612.51197": {
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "short": "WorldRW",
+      "first_seen": "2027-01-02",
+      "digest": "2027-01-02",
+      "content_day": "2027-01-01",
+      "reappearances": [],
+      "note": "Brief (UIUC/Google). Video world model maintaining one online differentiable 3DGS scene memory with a feed-forward updater that revises overlapping prior errors and a closed-loop generator that repairs local artifacts on DL3DV and RealEstate10K."
+    },
+    "2612.49850": {
+      "title": "What Can a Robot Teach Itself in Simulation Between Real-World Trials?",
+      "short": "Self-Teaching Robot in Sim",
+      "first_seen": "2027-01-02",
+      "digest": "2027-01-02",
+      "content_day": "2027-01-01",
+      "reappearances": [],
+      "note": "Brief (Motphys). Between physical trials, LLM agents design overhang block structures in a calibrated simulator, diagnose failures, and rewrite controller code without demonstrations (discovering early counterweights and relative placement tolerances), raising unfamiliar collapse-risk build success from 0/28 to 15/24."
     }
   },
   "notes": "Papers already covered in digests. Re-include only if new version, new acceptance, or notable new community discussion; always state why.",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "version": 1
 }
